@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-01",
+  "episode": 16,
+  "classic": true,
+  "title_zh": "打「皮蛇」疫苗，比較不會失智嗎？",
+  "title_en": "Does the Shingles Shot Mean Less Dementia?",
+  "youtube_title": "打皮蛇疫苗，比較不會失智？｜經典研究：28 萬位長輩追蹤 7 年 #Shorts #失智預防",
+  "youtube_description": "打皮蛇（帶狀疱疹）疫苗，比較不會失智嗎？答案：好像有幫助。英國威爾斯約 28 萬位長輩的病歷：79 歲左右才能打公費疫苗，以 1933 年 9 月 2 日出生為界，晚幾天出生的可以打、早幾天的一輩子不能打，追蹤 7 年：打了疫苗的人，新的失智診斷大約少 2 成（每 100 個打疫苗的人，大約少 3 到 4 個）。研究的是舊型（活性減毒）疫苗，新型疫苗和失智的關係還沒被這樣研究過。\n你可以做：想打皮蛇疫苗，先問醫師適不適合；它本來就是用來預防皮蛇。可信度：★★☆☆☆ 參考就好（不是真正抽籤分組的試驗）。\n\n【給醫療專業人員 For professionals】\n研究：自然實驗（regression discontinuity，以出生日期為斷點）。威爾斯自 2013-09-01 起提供活性減毒帶狀疱疹疫苗（Zostavax）；1933-09-02 以後出生者符合資格，之前出生者終身不符資格。資料：SAIL Databank（基層醫療電子病歷連結住院與死亡登記）。分析對象：1925-09-01 至 1942-09-01 出生、2013-09-01 時無失智的成人，共 282,541 人；主要分析頻寬內 56,098 人（接種效果）／83,167 人（資格效果）。\n接種率：差 1 週不符資格者 0.01%，差 1 週符合資格者 47.2%。\n主要結果（7 年內新的失智診斷，含死亡證明）：實際接種（2SLS）降低 3.5 個百分點（95% CI 0.6–7.1；P=0.019），相對降低 20.0%（95% CI 6.5–33.4）。符合資格（ITT）降低 1.3 個百分點（0.2–2.7；P=0.022），相對 8.5%（1.9–15.1）。作者指出女性效果較男性明顯。\n效度檢查：接種使帶狀疱疹降低 2.3 個百分點（0.5–3.9），相對 37.2%，與既有試驗相符；斷點兩側流感疫苗、肺炎鏈球菌疫苗、他汀使用與其他主要疾病無差異；差異中之差異（DiD-IV）結果相近（−3.1 個百分點，−5.8 to −0.4）；英格蘭與威爾斯合併的死亡證明資料也有一致結果。\n後續：澳洲同類自然實驗（Pomirchy et al., JAMA 2025, doi:10.1001/jama.2025.5013；101,219 人，2016-11 起 70–79 歲可接種）：符合資格者 7.4 年內新失智診斷降低 1.8 個百分點（95% CI 0.4–3.3）。同團隊 Cell 2025（doi:10.1016/j.cell.2025.11.007）在威爾斯資料發現接種也減少輕度認知障礙診斷，以及失智者因失智死亡。新型重組疫苗（Shingrix）不在本研究範圍，目前與失智的關係只有觀察性研究。\n不良事件：本研究未報告。\n\n證據等級 GRADE：本頻道評為低 Low（2 顆星）。理由：非隨機試驗（準實驗設計，雖然斷點兩側特性相近、多項效度檢查一致，並有澳洲重複結果，但仍可能有未測量的干擾）；失智診斷來自病歷，可能漏診；信賴區間寬；只評估約 79–80 歲接種、舊型活性疫苗；尚無以失智為主要結果的隨機試驗。\n\nIn Wales, a date-of-birth eligibility cutoff for the live zoster vaccine created a natural experiment among 282,541 older adults. Receiving the vaccine reduced new dementia diagnoses over 7 years by 3.5 percentage points (95% CI 0.6–7.1), a 20% relative reduction. Quasi-experimental evidence; certainty low.\n\n來源 Source: Nature, 2025;641(8062):438–446 · Eyting M, Xie M, et al.; Geldsetzer P. A natural experiment on the effect of herpes zoster vaccination on dementia. DOI: 10.1038/s41586-025-08800-x · PMID 40175543\n\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #皮蛇 #帶狀疱疹 #疫苗 #長輩健康 #經典研究 #dementia #shingles #vaccine #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "皮蛇",
+    "帶狀疱疹",
+    "帶狀疱疹疫苗",
+    "疫苗",
+    "失智症",
+    "長輩健康",
+    "經典研究",
+    "dementia prevention",
+    "shingles vaccine",
+    "Shorts"
+  ],
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "經典研究 · Classic study",
+      "zh": "打「皮蛇」疫苗\n比較不會\n失智嗎？",
+      "en": "The shingles shot:\nless dementia\nlater on?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "英國威爾斯\n約 28 萬位長輩\n追蹤 7 年",
+      "en": "Wales, UK\nAbout 280,000 older adults\nFollowed for 7 years",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "79 歲左右才能打公費疫苗\n生日晚幾天的可以打\n早幾天的一輩子不能打",
+      "en": "Free shot offered near age 79\nBorn days later: could get it\nDays earlier: never eligible",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：好像有幫助",
+      "bars_title": "打疫苗和沒打的長輩\n7 年內新得失智的機會",
+      "zh": "打了疫苗的長輩\n失智大約少 2 成\n每 100 人少 3 到 4 人",
+      "en": "Got the shot:\nabout 20% less dementia\n3 to 4 fewer per 100",
+      "secs": 10
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 不是真的抽籤分組\n• 舊型疫苗，新型還沒驗證\n• 失智是看病歷記錄",
+      "en": "• Not a true random trial\n• Newer shot not tested this way\n• Dementia from health records",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 2,
+      "zh": "想打皮蛇疫苗\n先問醫師適不適合\n它本來就能防皮蛇",
+      "en": "Thinking of a shingles shot?\nAsk your doctor first\nIt helps prevent shingles",
+      "source": "Nature, 2025 · Wales, UK",
+      "secs": 10
+    }
+  ]
+}
