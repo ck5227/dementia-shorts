@@ -2,5 +2,5 @@
 
 - 原始檔：`site/template.html`（版面，與「你的醫生」同風格）、`site/frontier.json`（新藥前線，手動維護並查核）、`site/meta.json`（舊集數的地圖標籤與主題）。
 - 產生：在 repo 根目錄執行 `python3 site/build_site.py`，輸出 `evidence/index.html`。
-- 網址：https://ck5227.github.io/dementia-shorts/evidence/ （GitHub Pages，main 分支）
+- 網址：https://ck5227.github.io/dementia-shorts/evidence/ 。GitHub Pages 發布的是 gh-pages 分支；`.github/workflows/publish-evidence.yml` 會在 main 的 evidence/index.html 改變時自動複製過去（gh-pages 上的 index.html、privacy.html、terms.html 是 Google OAuth 用的，不要動）。
 - 每日失智 Short 與《爭議醫學法庭》排程在 YouTube 上傳成功後會重建並 push。

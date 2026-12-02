@@ -1,0 +1,42 @@
+name: Publish 實證地圖 to GitHub Pages
+
+# GitHub Pages serves the gh-pages branch (which also holds the OAuth homepage,
+# privacy.html and terms.html - never touch those). Whenever evidence/index.html
+# changes on main, copy it to gh-pages:/evidence/index.html.
+on:
+  push:
+    branches: [main]
+    paths: ['evidence/index.html']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-evidence
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src
+          sparse-checkout: evidence
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: pages
+      - name: Copy and push
+        run: |
+          mkdir -p pages/evidence
+          cp src/evidence/index.html pages/evidence/index.html
+          cd pages
+          if git diff --quiet -- evidence; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/index.html
+          git commit -m "Publish 實證地圖 (${GITHUB_SHA::7})"
+          git push origin gh-pages
