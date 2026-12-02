@@ -1,0 +1,79 @@
+{
+ "as_of": "2026-12-01",
+ "items": [
+  {
+   "id": "diranersen",
+   "name": "Diranersen（BIIB080，Biogen）",
+   "target": "tau（反義寡核苷酸，減少 tau 蛋白製造）",
+   "stage": "第 2 期完成，計畫第 3 期",
+   "status": "mixed",
+   "headline": "腦中 tau 明顯下降、認知退化有變慢跡象，但主要終點未達標",
+   "plain": "每 3 到 6 個月經腰椎穿刺打進脊髓液，減少大腦製造 tau 蛋白。腦中 tau 明顯下降，認知退化也有變慢的跡象，但事先設定的主要指標沒有達到。延伸期的兩年數據顯示效益可能隨時間增加，但那已經不是隨機比較；最低劑量表現最好，還要第 3 期大型試驗確認。",
+   "facts": [
+    "CELIA 第 2 期試驗，416 位早期阿茲海默症病人；AAIC 2026（7 月 14 日，倫敦）公布詳細結果",
+    "主要終點（第 76 週 CDR-SB 的劑量反應）未達標：高劑量沒有比低劑量好；tau 大幅下降（脊髓液總 tau 降 50–65%）",
+    "CTAD 2026（11 月，波士頓）公布延伸期兩年數據：最低劑量（60 mg）CDR-SB 減緩幅度由 26% 增至 38%，但屬非隨機比較，需第 3 期確認",
+    "Biogen 計畫進入第 3 期，尚未公布啟動日期"
+   ],
+   "sources": [
+    "https://www.uclhospitals.brc.nihr.ac.uk/news/alzheimers-trial-drug-shows-promise-slowing-cognitive-decline",
+    "https://www.alzdiscovery.org/news-room/announcements/new-diranersen-data-at-ctad-mark-continued-progress-toward-combination-therapies-for-alzheimers-says-the-addf",
+    "https://www.alz.org/news/2026/phase-2-results-celia-clinical-trial-tau-targeting-therapy-diranersen",
+    "https://investors.biogen.com/node/30826"
+   ]
+  },
+  {
+   "id": "ar1001",
+   "name": "AR1001（AriBio，口服）",
+   "target": "PDE5 抑制劑（與威而鋼同類機轉）",
+   "stage": "第 3 期",
+   "status": "mixed",
+   "headline": "整體族群沒有比安慰劑好，只有「沒吃其他失智藥」的族群達標",
+   "plain": "每天一顆的口服藥。全部病人一起看，和假藥沒有差別；只看沒有同時吃其他失智藥的人，一年後退步比較少。這是事先設定的兩個主要分析族群之一，但整體族群結果是陰性，單看這個族群還不能說有效。",
+   "facts": [
+    "POLARIS-AD 第 3 期，1,535 人、13 國，隨機雙盲安慰劑對照，2022 年 12 月開始",
+    "整體族群未與安慰劑分開（CDR-SB 差 0.11 分，P = .4015）",
+    "預先設定的單一治療族群（604 人，基線未用乙醯膽鹼酶抑制劑或 memantine）：30 mg 組第 52 週 CDR-SB 較安慰劑少退步 0.44 分（P = .0266），公司稱減緩 31%",
+    "因副作用停藥 5.2%（安慰劑 1.7%），腹瀉、頭暈較多；於 CTAD 2026 公布"
+   ],
+   "sources": [
+    "https://www.psychiatrictimes.com/view/mixed-results-from-phase-3-data-for-ar1001-in-alzheimer-disease"
+   ]
+  },
+  {
+   "id": "sabirnetug",
+   "name": "Sabirnetug（ACU193，Acumen）",
+   "target": "類澱粉蛋白寡聚體（抗體）",
+   "stage": "第 2 期，已停止開發",
+   "status": "failed",
+   "headline": "類澱粉蛋白降了，認知沒有改善，公司停止開發",
+   "plain": "每 4 週打一次點滴的抗體。大腦裡的類澱粉蛋白有下降，但 18 個月後認知和生活功能沒有比假藥好，公司決定停止開發。",
+   "facts": [
+    "ALTITUDE-AD 第 2 期，542 位早期阿茲海默症病人，2024 年開始，每 4 週輸注",
+    "主要終點（iADRS，18 個月）兩個劑量都未達標",
+    "Acumen 於 2026 年 10 月 30 日宣布停止開發，包括開放標籤延伸試驗；CDR-SB 也沒有差異"
+   ],
+   "sources": [
+    "https://www.psychiatrictimes.com/view/sabirnetug-misses-primary-endpoint-in-phase-2-alzheimer-disease-trial"
+   ]
+  },
+  {
+   "id": "mevidalen",
+   "name": "Mevidalen（Eli Lilly）",
+   "target": "多巴胺 D1 受體正向異位調節劑",
+   "stage": "第 2 期，未達標",
+   "status": "failed",
+   "headline": "主要認知與功能指標未達標；先前路易氏體失智症試驗也失敗",
+   "plain": "想用加強多巴胺訊號的方法改善症狀，但在阿茲海默症病人身上，認知和日常功能沒有改善到預設標準。之前在路易氏體失智症的試驗也一樣沒有成功。",
+   "facts": [
+    "PRESENCE-ALZ 第 2 期，304 位輕中度病人、24 週；主要終點（iADRS，認知與功能合併指標）未達標",
+    "於 CTAD 2026 以海報公布完整結果",
+    "先前路易氏體失智症試驗亦未達主要終點"
+   ],
+   "sources": [
+    "https://www.neurologylive.com/view/mevidalen-misses-primary-endpoint-phase-2-alzheimer-trial"
+   ]
+  }
+ ],
+ "context": "目前已核准、可延緩早期阿茲海默症的藥物，都是針對類澱粉蛋白的抗體（lecanemab、donanemab），台灣也已核准上市。只適用於經類澱粉蛋白 PET 或腦脊髓液檢查確認的輕度認知障礙或輕度失智病人。需要定期打點滴（lecanemab 在美國另有可在家皮下注射的劑型），並要定期做腦部 MRI，監測類澱粉蛋白相關影像異常（ARIA，腦水腫或微出血）；帶有 APOE ε4 基因的人風險較高。2026 年的研究焦點轉向 tau 與合併治療。"
+}

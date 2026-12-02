@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="失智預防實證地圖：常聽到的防失智方法，依研究證據判決與可信度排好。繁體中文衛教，不能取代醫師診斷。">
+<title>顧好大腦實證地圖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE sister site of 你的醫生: calm, physician-made, monochrome warm grey; red is reserved for harm
+   IDEA an evidence map: each claim placed by verdict (left harm → right helps) and certainty (stars, up = surer)
+   PICTURE a 5×5 map drawn like the site's body map: soft grey tray, white cells, black-ink pins
+   COLOUR warm off-white #FAFAF8, white surfaces, ink #1C1B19, warm greys; red #C62828 only for 可能有害
+   TYPE Noto Sans TC throughout, 800–900 for titles with slight tracking, 17px body, tabular numbers
+   LAYOUT dotted hero with title + map; list as white level cards with an inset bar; dark ink footer */
+:root{--bg:#FAFAF8;--surface:#FFFFFF;--soft:#F2F1EE;--soft-2:#E9E7E3;--text:#191917;--muted:#64625D;--faint:#8F8C86;--line:#E4E2DD;--ink:#1C1B19;--em:#C62828;--em-dark:#9E1B1B;--em-soft:#FDF5F4;--em-line:#E9B9B5;--radius:16px;--shadow:0 0 0 1px rgba(25,25,23,.02),0 1px 1px rgba(25,25,23,.03),0 2px 4px rgba(25,25,23,.03),0 8px 20px -6px rgba(25,25,23,.06);--shadow-hover:0 0 0 1px rgba(25,25,23,.03),0 2px 4px rgba(25,25,23,.04),0 8px 16px rgba(25,25,23,.05),0 24px 40px -12px rgba(25,25,23,.14);--focus:0 0 0 2px #FFFFFF,0 0 0 4px #191917;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+[id]{scroll-margin-top:84px}
+::selection{background:var(--ink);color:#fff}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:17px;line-height:1.8;letter-spacing:.01em;-webkit-font-smoothing:antialiased;line-break:strict;font-variant-numeric:tabular-nums;overflow-x:clip}
+h1,h2,h3{text-wrap:balance;margin:0}
+p,li{text-wrap:pretty}
+a{color:var(--text);text-decoration:underline;text-decoration-color:#C4C1BA;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-color:var(--text)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:none;box-shadow:var(--focus);border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.site-header{background:rgba(250,250,248,.9);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--text);text-decoration:none;letter-spacing:.08em;line-height:1.25}
+.brand-dot{width:28px;height:28px;border-radius:9px;background:var(--ink);flex:none;display:grid;place-items:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 1px 2px rgba(25,25,23,.2)}
+.brand-dot i{width:12px;height:12px;border:2.5px solid #fff;border-radius:50%}
+.brand small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
+.nav{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+.nav a{padding:8px 12px;text-decoration:none;color:var(--muted);font-size:14.5px;letter-spacing:.06em;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{color:var(--text);background:var(--soft)}
+.nav a.out{color:var(--text);border:1px solid var(--line);background:var(--surface)}
+.hero{position:relative;padding:64px 0 48px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(25,25,23,.13) 1px,transparent 1.2px);background-size:18px 18px;background-position:-9px -9px;-webkit-mask-image:radial-gradient(120% 90% at 100% 0%,#000 0%,transparent 62%);mask-image:radial-gradient(120% 90% at 100% 0%,#000 0%,transparent 62%)}
+.hero .wrap{position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.8);color:var(--muted);letter-spacing:.12em;font-size:12.5px;margin-bottom:18px}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.hero h1{font-size:clamp(34px,5vw,50px);line-height:1.22;letter-spacing:.02em;font-weight:900;margin-bottom:14px}
+.lead{font-size:18px;color:var(--muted);max-width:36em;margin:0}
+.tray{margin-top:36px;padding:14px;background:var(--soft);border:1px solid var(--line);border-radius:22px}
+.map{display:grid;grid-template-columns:84px repeat(5,minmax(0,1fr));gap:6px}
+.yl{display:flex;flex-direction:column;justify-content:center;align-items:flex-end;padding-right:8px;font-size:13px;line-height:1.4;color:var(--faint);white-space:nowrap}
+.yl b{color:var(--text);letter-spacing:2px;font-size:13px}
+.cell{min-height:70px;padding:7px;background:var(--surface);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;justify-content:center;gap:5px}
+.cell.e{background:transparent;border-style:dashed}
+.xh{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding-top:8px;line-height:1.35}
+.xh b{font-size:15.5px;font-weight:800;letter-spacing:.04em}
+.xh small{font-size:12px;color:var(--faint)}
+.xh.harm b{color:var(--em-dark)}
+.corner{font-size:12px;color:var(--faint);text-align:right;padding:10px 8px 0 0;line-height:1.5}
+.pin{display:flex;align-items:center;gap:6px;width:100%;text-align:left;font-family:inherit;font-weight:700;font-size:14.5px;line-height:1.35;letter-spacing:.03em;color:var(--text);background:var(--surface);border:1px solid #D6D3CD;border-radius:10px;padding:7px 9px;cursor:pointer;min-height:40px;transition:background .15s,color .15s,border-color .15s,transform .15s}
+.pin .sy{flex:none;width:1.1em;text-align:center;color:var(--muted);font-weight:400}
+.pin:hover{background:var(--ink);color:#fff;border-color:var(--ink);transform:translateY(-1px)}
+.pin:hover .sy{color:#C9C6BF}
+.pin.harm{border-color:var(--em-line);background:var(--em-soft);color:var(--em-dark)}
+.pin.harm .sy{color:var(--em)}
+.pin.harm:hover{background:var(--em);color:#fff;border-color:var(--em)}
+.pin .ps{margin-left:auto;font-weight:400;font-size:13px;color:var(--faint);letter-spacing:1px;white-space:nowrap}
+.meta-line{display:flex;flex-wrap:wrap;gap:4px 20px;margin:16px 0 0;font-size:13.5px;color:var(--faint);letter-spacing:.02em}
+.mlist{display:none}
+.mgroup+.mgroup{margin-top:18px}
+.mgroup h3{font-size:16px;font-weight:800;letter-spacing:.06em;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.mgroup h3 small{font-weight:400;font-size:13px;color:var(--faint);letter-spacing:.02em}
+.mgroup.harm h3{color:var(--em-dark)}
+.mgroup .pins{display:grid;gap:6px}
+main{padding:20px 0 72px}
+.sec{padding-top:48px}
+h2{font-size:24px;line-height:1.4;font-weight:800;letter-spacing:.04em}
+.sub{color:var(--muted);margin:6px 0 18px;max-width:40em}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 6px}
+.search{display:flex;flex:1 1 280px;padding:6px;background:#fff;border:1px solid #D6D3CD;border-radius:18px;box-shadow:var(--shadow)}
+.search:focus-within{border-color:var(--ink);box-shadow:0 0 0 4px rgba(25,25,23,.08),var(--shadow)}
+.search input{flex:1;font:inherit;font-size:17px;padding:8px 12px;border:0;background:transparent;color:var(--text)}
+.search input:focus,.search input:focus-visible{outline:none;box-shadow:none}
+select{font:inherit;font-size:15px;color:var(--text);background:#fff;border:1px solid #D6D3CD;border-radius:14px;padding:10px 14px;min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.chips button{display:inline-flex;align-items:center;padding:8px 16px;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:999px;color:var(--text);font:inherit;font-size:15px;cursor:pointer}
+.chips button:hover{border-color:var(--text)}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.count{font-size:13.5px;color:var(--faint);margin:18px 0 8px;letter-spacing:.04em}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px 20px 30px;margin:0 0 14px;box-shadow:inset 4px 0 0 var(--bar),var(--shadow)}
+.card.hl{box-shadow:inset 4px 0 0 var(--bar),0 0 0 2px var(--ink),var(--shadow-hover)}
+.tagrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:13.5px;color:var(--faint);margin-bottom:10px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px;letter-spacing:.1em;white-space:nowrap}
+.t1{background:var(--ink);color:#fff}
+.t2{border:1px solid var(--ink);color:var(--text)}
+.t3{border:1px dashed #A8A59F;color:var(--muted)}
+.t4{background:var(--soft-2);color:var(--muted)}
+.t5{background:var(--em);color:#fff}
+.st{color:var(--text);letter-spacing:2px;white-space:nowrap}
+.st i{font-style:normal;color:#D6D3CD}
+.card h3{font-size:20px;letter-spacing:.03em;line-height:1.45;margin-bottom:6px}
+.card p{margin:0 0 12px;max-width:44em}
+.donow{background:var(--soft);border-radius:12px;padding:12px 16px;margin:4px 0 0;max-width:44em}
+.donow h4{margin:0 0 2px;font-size:14.5px;letter-spacing:.08em}
+.card.harm .donow{background:var(--em-soft);border:1px solid var(--em-line)}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:4px}
+summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;padding:10px 0;min-height:44px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}
+.g2 h4{font-size:14px;letter-spacing:.08em;color:var(--faint);margin:10px 0 2px}
+.g2 p{margin:0;font-size:15.5px}
+.g2 ul{margin:0;padding-left:18px;font-size:15.5px}
+.g2 li::marker{color:var(--faint)}
+.pro{white-space:pre-wrap;font-size:14px;line-height:1.75;background:var(--soft);border-radius:12px;padding:14px 16px;margin:6px 0 4px;overflow-wrap:anywhere;color:var(--muted)}
+.src{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;color:var(--muted);margin-top:10px}
+.drugs{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.drug{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow)}
+.drug h3{font-size:18px;letter-spacing:.03em;margin:8px 0 0}
+.drug .tg{font-size:13.5px;color:var(--faint);margin:0 0 10px}
+.drug p{margin:0 0 10px;font-size:16px}
+.drug ul{margin:4px 0 0;padding-left:18px;font-size:14.5px}
+.note{font-size:14.5px;color:var(--muted);background:var(--soft);border-radius:10px;padding:12px 16px;margin-top:14px}
+.ctx{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 18px 26px;margin-top:14px;box-shadow:inset 4px 0 0 var(--ink),var(--shadow)}
+.ctx h3{font-size:17px;letter-spacing:.06em;margin-bottom:4px}
+.ctx p{margin:0}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.box h3{font-size:16px;letter-spacing:.06em;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.box ul{list-style:none;padding:0;margin:0}
+.box li{display:grid;grid-template-columns:8.4em minmax(0,1fr);gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.box li:last-child{border-bottom:0}
+.xlink{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:40px;padding:18px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.xlink p{margin:0;flex:1 1 260px}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;padding:0 22px;border-radius:12px;background:var(--ink);color:#fff;min-height:48px;letter-spacing:.1em;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.btn:hover{background:#3A3936}
+.site-footer{background:var(--ink);color:#B9B6AF;padding:40px 0 48px;font-size:13.5px;line-height:1.8}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid #3A3936}
+.site-footer a{color:#F2F1EE;text-decoration-color:#5A5853}
+.site-footer p{margin:0 0 8px;max-width:52em}
+.empty{color:var(--muted);padding:24px 0}
+@media(max-width:820px){.drugs,.how,.g2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.tray{display:none}.mlist{display:block;margin-top:28px}}
+@media(max-width:520px){.nav a.hide-sm{display:none}.card{padding:20px 18px 16px 22px}.hero{padding:44px 0 36px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"><i></i></span><span>顧好大腦 · 實證地圖<small>失智預防，看證據說話</small></span></a>
+<nav class="nav" aria-label="主要導覽"><a class="hide-sm" href="#all">全部研究</a><a class="hide-sm" href="#drugs">新藥前線</a><a class="hide-sm" href="#how">怎麼看</a><a class="out" href="https://ck5227.github.io/your-doctor-site/">你的醫生</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+<span class="pill">失智預防實證整理</span>
+<h1>想預防失智，哪些方法真的有證據？</h1>
+<p class="lead">常聽到的說法，我們拿去和真正的研究對質。越往右越有幫助，越往上證據越可靠。點任何一項，看研究怎麼做、你今天可以做什麼。</p>
+<div class="tray" aria-label="實證地圖"><div class="map" id="map"></div></div>
+<div class="mlist" id="mlist"></div>
+<p class="meta-line"><span>共 <span id="n"></span> 項研究與說法</span><span>每項附原始研究出處</span><span>最後更新 <span id="upd"></span></span></p>
+</div></section>
+
+<main><div class="wrap">
+<section class="sec" id="all">
+<h2>全部研究</h2>
+<p class="sub">每天一則失智預防研究、影響深遠的經典研究，以及《爭議醫學法庭》審過的熱門說法。</p>
+<div class="filters">
+<label class="search"><input id="q" type="search" placeholder="搜尋：血壓、銀杏、運動…" aria-label="搜尋研究"></label>
+<select id="sort" aria-label="排序"><option value="date">最新的在前</option><option value="stars">證據最可靠的在前</option></select>
+</div>
+<div class="chips" id="kinds"></div>
+<div class="chips" id="topics"></div>
+<p class="count" id="cnt"></p>
+<div id="list"></div>
+</section>
+
+<section class="sec" id="drugs">
+<h2>新藥前線</h2>
+<p class="sub">2026 年阿茲海默症的「治療」藥物試驗，對象是已經失智或記憶開始退化的病人，不是預防。多數還在試驗中，一般人買不到。資料截至 <span id="fdate"></span>。</p>
+<div class="drugs" id="fr"></div>
+<div class="ctx"><h3>目前已經可以用的藥</h3><p id="ctx"></p></div>
+</section>
+
+<section class="sec" id="how">
+<h2>怎麼看這個網站</h2>
+<p class="sub">判決看「有沒有用」，星星看「這個結論有多可靠」，依國際通用的證據分級（GRADE）評估。</p>
+<div class="how">
+<div class="box"><h3>判決</h3><ul id="verd"></ul></div>
+<div class="box"><h3>可信度</h3><ul id="scale"></ul></div>
+</div>
+<p class="note">「只看到有關」的研究（追蹤很多人、沒有分組比較）不能證明是它造成的，所以星星通常比較少。本站內容由 AI 協助整理並經獨立查核，不是逐頁由醫師簽核；就醫決定請和你的醫師討論。</p>
+<div class="xlink"><p><b>記性變差、常忘東忘西？</b>先看看該不該就醫、醫師會考慮哪些原因。</p><a class="btn" href="https://ck5227.github.io/your-doctor-site/symptom.html?slug=memory-loss">看「記憶力變差」</a></div>
+</section>
+</div></main>
+
+<footer class="site-footer"><div class="wrap">
+<nav aria-label="頁尾"><a href="#top">實證地圖</a><a href="#all">全部研究</a><a href="#drugs">新藥前線</a><a href="#how">怎麼看</a><a href="https://ck5227.github.io/your-doctor-site/">你的醫生：依症狀了解可能疾病</a></nav>
+<p>本網站為衛教資訊，不能取代醫師診斷。吃藥、停藥、吃保健品或做任何療程前，請先和醫師或藥師討論，尤其正在吃其他藥的人。危急時請撥打 119。</p>
+<p>內容來自 YouTube 頻道「顧好大腦 · 每日一分鐘」與《爭議醫學法庭》系列。For education only; not medical advice.</p>
+</div></footer>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const S=D.studies,F=D.frontier;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V=[['可能有害','⚠','t5','跟失智變多有關'],['沒有幫助','✕','t4','好研究顯示沒效'],['還不確定','△','t3','證據不夠或結果打平'],['好像有幫助','○','t2','有支持，還不夠確定'],['有幫助','◎','t1','多個好研究都支持']];
+const vi=v=>{const i=V.findIndex(x=>x[0]===v);return i<0?2:i};
+const BAR=['var(--em)','#B5B2AB','#D6D3CD','#6E6C67','var(--ink)'];
+const SL=['','還很初步','參考就好','還算可靠','可靠','很可靠'];
+const SD=['','只有小研究、動物研究，或還沒有人研究','多半只看到「有關」，不能證明因果','單一好試驗，或有明顯限制','好的分組比較試驗，結果一致','多個大型分組比較試驗，結果一致'];
+const stars=n=>`<span class="st" aria-label="可信度 ${n} 顆星">${'★'.repeat(n)}<i>${'★'.repeat(5-n)}</i></span>`;
+const KIND={new:'最新研究',classic:'經典研究',court:'爭議醫學法庭'};
+document.getElementById('n').textContent=S.length;
+document.getElementById('upd').textContent=D.updated;
+const pin=(s,withStars)=>{const i=vi(s.verdict);return `<button class="pin${i===0?' harm':''}" data-id="${esc(s.id)}"><span class="sy" aria-hidden="true">${V[i][1]}</span><span>${esc(s.chip)}</span>${withStars?`<span class="ps">${'★'.repeat(s.stars)}</span>`:''}</button>`};
+let h='';
+for(let r=5;r>=1;r--){
+  h+=`<div class="yl"><b>${'★'.repeat(r)}</b>${SL[r]}</div>`;
+  for(let c=0;c<5;c++){const it=S.filter(s=>s.stars===r&&vi(s.verdict)===c);h+=`<div class="cell${it.length?'':' e'}">${it.map(s=>pin(s)).join('')}</div>`}
+}
+h+='<div class="corner">↑ 可靠度<br>判決 →</div>'+V.map(([v,sy,,m],i)=>`<div class="xh${i===0?' harm':''}"><b>${sy} ${v}</b><small>${m}</small></div>`).join('');
+document.getElementById('map').innerHTML=h;
+document.getElementById('mlist').innerHTML=[...V].reverse().map(([v,sy,,m])=>{const it=S.filter(s=>s.verdict===v).sort((a,b)=>b.stars-a.stars);return `<div class="mgroup${v==='可能有害'?' harm':''}"><h3>${sy} ${v}<small>${m} · ${it.length} 項</small></h3><div class="pins">${it.length?it.map(s=>pin(s,1)).join(''):'<span class="empty" style="padding:0;font-size:14px">目前沒有</span>'}</div></div>`}).join('');
+let kind='all',topic='all';
+const topics=[...new Set(S.map(s=>s.topic))];
+const chips=(el,opts,set)=>{el.innerHTML=opts.map(([k,l])=>`<button data-k="${esc(k)}" aria-pressed="${k==='all'}">${esc(l)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
+chips(document.getElementById('kinds'),[['all','全部類型'],...Object.entries(KIND)],k=>kind=k);
+chips(document.getElementById('topics'),[['all','全部主題'],...topics.map(t=>[t,t])],k=>topic=k);
+const card=s=>{const i=vi(s.verdict),ct=s.kind==='court';return `<article class="card${i===0?' harm':''}" id="s-${esc(s.id)}" style="--bar:${BAR[i]}">
+<div class="tagrow"><span class="tag ${V[i][2]}"><span aria-hidden="true">${V[i][1]}</span>${esc(s.verdict)}</span>${stars(s.stars)}<span>${esc(KIND[s.kind])}・${esc(s.topic)}・${esc(s.date)}</span></div>
+<h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p>
+<div class="donow"><h4>你可以做</h4>${esc(s.todo)}</div>
+<details><summary>研究怎麼做、要注意什麼</summary>
+<div class="g2"><div><h4>${ct?'被告主張':'誰、多少人'}</h4><p>${esc(s.who)}</p><h4>${ct?'呈堂證據':'做了什麼'}</h4><p>${esc(s.how)}</p></div><div><h4>要注意</h4><ul>${s.caveats.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
+${s.pro?`<details><summary>給醫療專業人員：原始數字與證據等級</summary><div class="pro">${esc(s.pro)}</div></details>`:''}
+</details>
+<div class="src"><span>出處：${esc(s.source)}</span>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">看 1 分鐘影片</a>`:''}</div>
+</article>`};
+const render=()=>{
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const so=document.getElementById('sort').value;
+  const it=S.filter(s=>(kind==='all'||s.kind===kind)&&(topic==='all'||s.topic===topic)&&(!q||[s.title,s.summary,s.todo,s.topic,s.chip,s.source].join(' ').toLowerCase().includes(q)));
+  it.sort(so==='stars'?(a,b)=>b.stars-a.stars||b.date.localeCompare(a.date):(a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
+  document.getElementById('cnt').textContent=`顯示 ${it.length} 項`;
+  document.getElementById('list').innerHTML=it.length?it.map(card).join(''):'<p class="empty">找不到符合的研究。試試別的關鍵字，或選「全部主題」。</p>';
+};
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('sort').addEventListener('change',render);
+document.getElementById('top').addEventListener('click',e=>{
+  const b=e.target.closest('.pin');if(!b)return;
+  kind='all';topic='all';document.getElementById('q').value='';
+  document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==='all'));
+  render();const c=document.getElementById('s-'+b.dataset.id);if(!c)return;
+  c.classList.add('hl');c.querySelector('details').open=true;c.scrollIntoView({block:'start'});
+});
+render();
+const ST={failed:['✕ 未達標','t5'],mixed:['○ 有訊號，未確定','t2'],positive:['◎ 有進展','t1']};
+document.getElementById('fdate').textContent=F.as_of;
+document.getElementById('fr').innerHTML=F.items.map(f=>{const [l,c]=ST[f.status]||ST.mixed;return `<article class="drug">
+<div class="tagrow"><span class="tag ${c}">${esc(l)}</span><span>${esc(f.stage)}</span></div>
+<h3>${esc(f.name)}</h3><p class="tg">作用目標：${esc(f.target)}</p>
+<p><b>${esc(f.headline)}</b></p><p>${esc(f.plain)}</p>
+<details><summary>重點數字與出處</summary><ul>${f.facts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+<div class="src">${f.sources.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">來源 ${i+1}</a>`).join('')}</div></details></article>`}).join('');
+document.getElementById('ctx').textContent=F.context;
+document.getElementById('verd').innerHTML=[...V].reverse().map(([v,sy,c,m])=>`<li><span><span class="tag ${c}">${sy} ${v}</span></span><span>${m}</span></li>`).join('');
+document.getElementById('scale').innerHTML=[5,4,3,2,1].map(n=>`<li>${stars(n)}<span><b>${SL[n]}</b>：${SD[n]}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
