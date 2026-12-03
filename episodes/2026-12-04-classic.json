@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-04",
+  "episode": 18,
+  "classic": true,
+  "title_zh": "每天喝咖啡，比較不會失智嗎？喝幾杯剛好？",
+  "title_en": "Coffee Every Day: Less Dementia Later?",
+  "youtube_title": "每天喝咖啡，比較不會失智？｜美國 13 萬人追蹤最久 43 年 #Shorts #失智預防",
+  "youtube_description": "每天喝咖啡，比較不會失智嗎？答案：好像有幫助，但只看到「有關」，不能證明是咖啡造成的。美國 13 萬多人追蹤最久 43 年：常喝有咖啡因咖啡的人，和幾乎不喝的人比，失智少了將近 2 成（約 18%）；每天 2 到 3 杯最明顯，喝更多沒有更好；去咖啡因咖啡則看不出差別。\n你可以做：本來就習慣喝咖啡，每天 2、3 小杯（研究的 1 杯約 240 毫升，超商大杯常比這多）；沒在喝的人，不必為了防失智開始喝；睡不好、心跳很快、胃不舒服，先問醫師。可信度：★★☆☆☆ 參考就好。\n\n【給醫療專業人員 For professionals】\n研究：前瞻性世代研究，美國 Nurses' Health Study（女性，1980–2023，86,606 人）與 Health Professionals Follow-up Study（男性，1986–2023，45,215 人），共 131,821 人，追蹤最長 43 年；收案時無癌症、巴金森氏症、失智；收案平均年齡 46.2 歲（NHS）與 53.8 歲（HPFS）。以經驗證的食物頻率問卷每 2–4 年評估咖啡與茶攝取（1 杯 = 8 oz）。\n主要結果（失智，共 11,033 例）：有咖啡因咖啡最高 vs 最低四分位（各世代中位數約 2.5–4.5 vs 0 杯/天），HR 0.82（95% CI 0.76–0.89），趨勢 P<.001；粗發生率 141 vs 330／10 萬人年。劑量反應為非線性，約每天 2–3 杯咖啡或 1–2 杯茶時關聯最強，更高攝取未見額外好處。\n次要結果：茶最高 vs 最低 HR 0.86（0.83–0.90）；去咖啡因咖啡最高組 HR 0.97（0.93–1.01），P=.34；中間組 HR 0.93（0.87–0.99），Model 1 最高組 HR 1.05（1.00–1.09），各組結果不一致，整體看不出關聯。主觀認知退化 7.8% vs 9.5%（PR 0.85，0.78–0.93）。客觀認知（僅 NHS、>70 歲）：TICS 差 0.11（0.01–0.21）；整體認知分數 0.02（−0.01 to 0.04），未達顯著。不良事件：觀察性研究，未報告。\n證據等級 GRADE：低 Low（2 顆星）。理由：觀察性研究，作者自述效果量小（effect size is small）；可能有殘餘干擾與反向因果；飲食為自述問卷，未細分茶種與咖啡沖法；對象為美國醫療專業人員，推論到一般長輩有限；失智可能誤分類。目前沒有以失智為結果、比較喝不喝咖啡的分組試驗。其他研究（如 UK Biobank）提示每天 4 杯以上不一定較好。\n\nIn two US cohorts (131,821 health professionals, up to 43 years), the highest vs lowest caffeinated coffee intake was associated with lower dementia risk (HR 0.82, 95% CI 0.76–0.89), strongest at about 2–3 cups/day; decaffeinated coffee was not associated. Observational; certainty low.\n\n來源 Source: JAMA, 2026;335(11):961–974 (published online Feb 9, 2026) · Zhang Y, Liu Y, Li Y, et al. Coffee and Tea Intake, Dementia Risk, and Cognitive Function. DOI: 10.1001/jama.2025.27259 · PMID 41661604\n\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #咖啡 #喝茶 #阿茲海默 #長輩健康 #經典研究 #dementia #coffee #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "咖啡",
+    "喝咖啡",
+    "喝茶",
+    "阿茲海默症",
+    "長輩健康",
+    "經典研究",
+    "dementia prevention",
+    "coffee",
+    "brain health",
+    "Shorts"
+  ],
+  "web_chip": "每天喝咖啡",
+  "web_topic": "生活習慣",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "經典研究 · Classic study",
+      "zh": "每天喝咖啡\n比較不會失智嗎？\n喝幾杯剛好？",
+      "en": "Coffee every day:\nless dementia later?\nHow many cups?",
+      "secs": 5
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "美國 13 萬多人\n多是護理師和醫療人員\n追蹤最久 43 年",
+      "en": "131,000+ people in the US\nMostly nurses, health workers\nFollowed up to 43 years",
+      "secs": 7
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "每 2 到 4 年填問卷\n記下喝幾杯咖啡和茶\n比較常喝和不喝的人",
+      "en": "A survey every 2-4 years:\ncups of coffee and tea\nRegular drinkers vs none",
+      "secs": 7
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：好像有幫助",
+      "bars_title": "常喝和不喝的人比：\n幾十年內得失智的機會",
+      "zh": "有咖啡因的咖啡\n喝比較多的人\n失智少了將近 2 成",
+      "en": "Top coffee drinkers:\nabout 18% less dementia",
+      "secs": 9
+    },
+    {
+      "kind": "result",
+      "label": "意外發現 A surprise",
+      "bars_title": "去咖啡因咖啡和不喝比\n（還要再研究）",
+      "zh": "去咖啡因的咖啡\n看不出差別",
+      "en": "Decaf coffee:\nno difference seen",
+      "secs": 7
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 只看到有關，不是證明\n• 開始時多是中年人\n• 喝超過 3 杯沒有更好",
+      "en": "• Linked, not proven cause\n• Most started in midlife\n• Over 3 cups: no extra gain",
+      "secs": 8
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 2,
+      "zh": "已習慣喝，每天 2、3 小杯\n不必為防失智開始喝\n睡不好、心跳快先問醫師",
+      "en": "Already drink? 2-3 small cups\nNo need to start for this\nPoor sleep? Racing heart? Ask",
+      "source": "JAMA, 2026 · NHS & HPFS",
+      "secs": 9
+    }
+  ]
+}
