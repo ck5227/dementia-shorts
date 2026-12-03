@@ -158,7 +158,7 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 <main><div class="wrap">
 <section class="sec" id="all">
 <h2>全部研究</h2>
-<p class="sub">每天一則失智預防研究、影響深遠的經典研究，以及《爭議醫學法庭》審過的熱門說法。</p>
+<p class="sub">每天一則失智預防研究、影響深遠的經典研究、《爭議醫學法庭》審過的熱門說法，以及每週整理的文獻速報。</p>
 <div class="filters">
 <label class="search"><input id="q" type="search" placeholder="搜尋：血壓、銀杏、運動…" aria-label="搜尋研究"></label>
 <select id="sort" aria-label="排序"><option value="date">最新的在前</option><option value="stars">證據最可靠的在前</option></select>
@@ -206,7 +206,7 @@ const BAR=['var(--em)','#B5B2AB','#D6D3CD','#6E6C67','var(--ink)'];
 const SL=['','還很初步','參考就好','還算可靠','可靠','很可靠'];
 const SD=['','只有小研究、動物研究，或還沒有人研究','多半只看到「有關」，不能證明因果','單一好試驗，或有明顯限制','好的分組比較試驗，結果一致','多個大型分組比較試驗，結果一致'];
 const stars=n=>`<span class="st" aria-label="可信度 ${n} 顆星">${'★'.repeat(n)}<i>${'★'.repeat(5-n)}</i></span>`;
-const KIND={new:'最新研究',classic:'經典研究',court:'爭議醫學法庭'};
+const KIND={new:'最新研究',classic:'經典研究',court:'爭議醫學法庭',brief:'文獻速報',landmark:'經典研究（網站整理）'};
 document.getElementById('n').textContent=S.length;
 document.getElementById('upd').textContent=D.updated;
 const pin=(s,withStars)=>{const i=vi(s.verdict);return `<button class="pin${i===0?' harm':''}" data-id="${esc(s.id)}"><span class="sy" aria-hidden="true">${V[i][1]}</span><span>${esc(s.chip)}</span>${withStars?`<span class="ps">${'★'.repeat(s.stars)}</span>`:''}</button>`};
@@ -231,7 +231,7 @@ const card=s=>{const i=vi(s.verdict),ct=s.kind==='court';return `<article class=
 <div class="g2"><div><h4>${ct?'被告主張':'誰、多少人'}</h4><p>${esc(s.who)}</p><h4>${ct?'呈堂證據':'做了什麼'}</h4><p>${esc(s.how)}</p></div><div><h4>要注意</h4><ul>${s.caveats.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
 ${s.pro?`<details><summary>給醫療專業人員：原始數字與證據等級</summary><div class="pro">${esc(s.pro)}</div></details>`:''}
 </details>
-<div class="src"><span>出處：${esc(s.source)}</span>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">看 1 分鐘影片</a>`:''}</div>
+<div class="src"><span>出處：${esc(s.source)}</span>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">看 1 分鐘影片</a>`:''}${s.link?`<a href="${esc(s.link)}" target="_blank" rel="noopener">原始論文</a>`:''}</div>
 </article>`};
 const render=()=>{
   const q=document.getElementById('q').value.trim().toLowerCase();
