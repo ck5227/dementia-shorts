@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-03",
  "items": [
   {
    "id": "diranersen",
@@ -12,14 +12,34 @@
    "facts": [
     "CELIA 第 2 期試驗，416 位早期阿茲海默症病人；AAIC 2026（7 月 14 日，倫敦）公布詳細結果",
     "主要終點（第 76 週 CDR-SB 的劑量反應）未達標：高劑量沒有比低劑量好；tau 大幅下降（脊髓液總 tau 降 50–65%）",
-    "CTAD 2026（11 月，波士頓）公布延伸期兩年數據：最低劑量（60 mg）CDR-SB 減緩幅度由 26% 增至 38%，但屬非隨機比較，需第 3 期確認",
+    "CTAD 2026（11 月，波士頓）公布延伸期兩年（第 96 週）數據：最低劑量（60 mg，每半年一次，60 人）CDR-SB 減緩幅度由 26% 增至 38%；但比較的對象是原本打假藥（安慰劑）、進入延伸期後才開始用藥的 115 人（到第 96 週只打過 0 或 1 劑），已不是雙盲隨機比較，公司也沒有公布統計檢定，需第 3 期確認",
     "Biogen 計畫進入第 3 期，尚未公布啟動日期"
    ],
    "sources": [
     "https://www.uclhospitals.brc.nihr.ac.uk/news/alzheimers-trial-drug-shows-promise-slowing-cognitive-decline",
     "https://www.alzdiscovery.org/news-room/announcements/new-diranersen-data-at-ctad-mark-continued-progress-toward-combination-therapies-for-alzheimers-says-the-addf",
     "https://www.alz.org/news/2026/phase-2-results-celia-clinical-trial-tau-targeting-therapy-diranersen",
-    "https://investors.biogen.com/node/30826"
+    "https://investors.biogen.com/node/30826",
+    "https://investors.biogen.com/node/31166"
+   ]
+  },
+  {
+   "id": "emestedastat",
+   "name": "Emestedastat（Xanamem，Actinogen，口服）",
+   "target": "11β-HSD1 抑制劑（減少腦內壓力荷爾蒙皮質醇）",
+   "stage": "第 2b/3 期，主要終點未達標",
+   "status": "failed",
+   "headline": "整體和假藥沒有明顯差別；75 歲以上族群的好訊號還不能算有效",
+   "plain": "每天吃一顆的口服藥，想減少大腦裡的壓力荷爾蒙。吃 36 週後，整體來看退步程度和吃假藥的人差不多。公司說 75 歲以上的人似乎比較好，但這只是其中一部分人，而且用主要指標看也沒有明顯差別，還不能說有效。公司暫停第 3 期的花費，在找合作夥伴。",
+   "facts": [
+    "XanaMIA 第 2b/3 期，隨機雙盲安慰劑對照，247 位輕中度阿茲海默症病人（血中 pTau181 偏高），澳洲與美國，每天 10 mg、36 週；2026 年 11 月 19 日公布",
+    "主要終點（第 36 週 CDR-SB）未達標：差 0.10 分（P = 0.65）",
+    "事先設定的 75 歲以上族群：完全沒退步的比例 40% vs 22%（P = 0.02），但同族群 CDR-SB 差 0.39 分（P = 0.22）不顯著，只能當假設",
+    "沒有嚴重不良事件被認為與藥物有關；開放標籤延伸期持續，公司暫停第 3 期支出、尋求合作開發"
+   ],
+   "sources": [
+    "https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf",
+    "https://www.psychiatrictimes.com/view/emestedastat-for-alzheimer-disease-falls-short-overall-signals-subgroup-benefit"
    ]
   },
   {
@@ -37,6 +57,8 @@
     "因副作用停藥 5.2%（安慰劑 1.7%），腹瀉、頭暈較多；於 CTAD 2026 公布"
    ],
    "sources": [
+    "https://via.ritzau.dk/pressemeddelelse/15292840/aribio-co-ltd?lang=en",
+    "https://classic.clinicaltrials.gov/show/NCT05531526",
     "https://www.psychiatrictimes.com/view/mixed-results-from-phase-3-data-for-ar1001-in-alzheimer-disease"
    ]
   },
@@ -54,6 +76,7 @@
     "Acumen 於 2026 年 10 月 30 日宣布停止開發，包括開放標籤延伸試驗；CDR-SB 也沒有差異"
    ],
    "sources": [
+    "https://finviz.com/news/412461/acumen-pharmaceuticals-announces-topline-results-from-phase-2-altitude-ad-clinical-trial-of-sabirnetug-acu193-for-the-treatment-of-early-alzheimers-disease-trial-did-not-meet-primary-endpoint",
     "https://www.psychiatrictimes.com/view/sabirnetug-misses-primary-endpoint-in-phase-2-alzheimer-disease-trial"
    ]
   },
@@ -66,12 +89,13 @@
    "headline": "主要認知與功能指標未達標；先前路易氏體失智症試驗也失敗",
    "plain": "想用加強多巴胺訊號的方法改善症狀，但在阿茲海默症病人身上，認知和日常功能沒有改善到預設標準。之前在路易氏體失智症的試驗也一樣沒有成功。",
    "facts": [
-    "PRESENCE-ALZ 第 2 期，304 位輕中度病人、24 週；主要終點（iADRS，認知與功能合併指標）未達標",
+    "PRESENCE-ALZ 第 2 期（NCT06538116），304 位輕中度病人（美國、日本）、24 週；主要終點（iADRS，認知與功能合併指標）未達標",
     "於 CTAD 2026 以海報公布完整結果",
     "先前路易氏體失智症試驗亦未達主要終點"
    ],
    "sources": [
-    "https://www.neurologylive.com/view/mevidalen-misses-primary-endpoint-phase-2-alzheimer-trial"
+    "https://www.neurologylive.com/view/mevidalen-misses-primary-endpoint-phase-2-alzheimer-trial",
+    "https://ctv.veeva.com/study/a-study-of-mevidalen-ly3154207-in-participants-with-alzheimers-disease"
    ]
   }
  ],

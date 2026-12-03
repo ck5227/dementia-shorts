@@ -1,0 +1,24 @@
+# 新藥前線查核紀錄（2026-12-03）
+
+本週（2026-11-19 至 12-03）搜尋：Eisai 新聞頁、Lilly、ALZFORUM、NIHR Dementia Researcher 的 CTAD 2026 整理、FDA/EMA/台灣食藥署與健保的相關消息。CTAD 之後沒有新的第 2／3 期結果、試驗中止、核准或拒絕，也沒有已核准藥物的新安全性或給付消息。12/1 Annovis 只是小鼠研究，不列入。as_of 改為 2026-12-03。
+
+## AR1001：核對原始新聞稿
+- AriBio 新聞稿（GlobeNewswire 2026-11-16，Ritzau 轉載 https://via.ritzau.dk/pressemeddelelse/15292840/aribio-co-ltd?lang=en）：1,535 人、約 230 個試驗點、13 國，30 mg 每天一次，52 週。單一治療族群（n=604）：CDR-SB −0.44（p=0.0266），減緩 31%。整體族群：−0.11（p=0.4015），未達顯著。因不良事件停藥 5.2% vs 1.7%；腹瀉 7.7% vs 4.4%，頭暈 6.1% vs 3.1%。數字與 frontier.json 相符。
+- ClinicalTrials.gov NCT05531526：實際開始日 2022-12-23，與「2022 年 12 月開始」相符。
+
+## Sabirnetug：核對 Acumen 新聞稿（2026-10-30，Finviz 轉載）
+- 542 人，每 4 週輸注 35 或 50 mg/kg；主要終點 iADRS 18 個月兩個劑量都和安慰劑沒有差異；CDR-SB 沒有顯著差異；類澱粉蛋白 PET 第 36、76 週顯著下降；停止開發，包括開放標籤延伸試驗。數字相符。
+
+## Mevidalen
+- NeurologyLive（2026-11-18）：PRESENCE-ALZ（NCT06538116），304 人（美國、日本），1:1:1 隨機分到安慰劑、25 mg、50 mg，24 週；主要終點 iADRS（貝氏分析，事先定的門檻是「好 ≥2 分的機率 >60%」）。實際機率 14.0%（25 mg）、21.2%（50 mg），未達標。CTAD 海報 P-029。
+- ctv.veeva 試驗登錄頁：輕中度阿茲海默症失智，MMSE 13–24，304 人。
+- facts 第 1 條補上試驗編號和「美國、日本」。找不到 Lilly 的新聞稿或海報原文。
+
+## Diranersen：未改動（已有 Biogen 與 Alzheimer's Association 的原始來源）
+
+## diranersen（2026-12-03 補充）
+- Biogen 新聞稿 2026-11-17 https://investors.biogen.com/node/31166 ："Diranersen slowed clinical decline by 38% on CDR-SB at two years (Week 96) with the 60 mg twice-yearly regimen"；60 mg 組 60 人 vs "originally randomized to placebo" 115 人，延伸期後 "either no doses or a single dose of diranersen"；Phase 3 "designed to confirm its efficacy and safety"。
+
+## emestedastat（2026-12-03 新增）
+- Actinogen ASX 公告 2026-11-19 https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf ："randomized (1:1), double-blind, placebo-controlled phase 2b/3 trial"；247 participants（Australia, US），mild to moderate AD, elevated pTau181；10 mg daily, 36 weeks；"mean Xanamem benefit compared with placebo of 0.10 CDR-SB points at Week 36 (p = 0.65)"；age > median 75: zero progression 40% vs 22%, p=0.02；CDR-SB 0.39, p=0.22；"no serious adverse events were attributed to Xanamem"；Phase 3 spending suspended, exploring co-development partners。
+- 更正：先前寫「CTAD 之後沒有新的第 2／3 期結果」不正確，XanaMIA 於 11-19 公布。

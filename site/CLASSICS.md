@@ -6,16 +6,16 @@
 已做成影片的不要再補：ACTIVE、SPRINT MIND、GEM、FINGER、COSMOS 綜合維他命、白內障 ACT、CRHCP 村醫控血壓、Statin Cochrane、皮蛇疫苗（Wales）、ASPREE 基因分析。
 
 ## 多重介入與生活型態
-1. U.S. POINTER（JAMA 2025）：結構化 vs 自主多重生活型態介入
-2. preDIVA（Lancet 2016）：家醫科護理師管理心血管風險
-3. MAPT（Lancet Neurol 2017）：多重介入＋omega-3
-4. LIFE study（JAMA 2015）：長者規律走路運動與認知
-5. Look AHEAD 認知追蹤（Diabetes Care / J Am Geriatr Soc）：糖尿病減重介入
+1. U.S. POINTER（JAMA 2025）：結構化 vs 自主多重生活型態介入　略過：已在 FINGER 影片（2026-11-10）說明欄引用為後續研究（DOI 相同，網站會自動略過）
+2. preDIVA（Lancet 2016）：家醫科護理師管理心血管風險　略過：已在 FINGER 影片（2026-11-10）說明欄引用為後續研究（DOI 相同，網站會自動略過）
+3. MAPT（Lancet Neurol 2017）：多重介入＋omega-3　略過：已在 FINGER 影片（2026-11-10）說明欄引用為後續研究（DOI 相同，網站會自動略過）
+4. LIFE study（JAMA 2015）：長者規律走路運動與認知　已補（2026-12-03）
+5. Look AHEAD 認知追蹤（Diabetes Care / J Am Geriatr Soc）：糖尿病減重介入　待補：2026 有新的長期結果（Alzheimers Dement, DOI 10.1002/alz.71668），本週讀不到原文，下週先讀這篇再寫
 
 ## 血壓、血糖、血脂
-6. 降壓藥與失智的個人資料統合分析（Lancet Neurol 2020，Ding 等）
-7. HYVET-COG（Lancet Neurol 2008）：80 歲以上降血壓
-8. ACCORD-MIND（Lancet Neurol 2011）：嚴格控血糖與大腦
+6. 降壓藥與失智的個人資料統合分析（Lancet Neurol 2020，Ding 等）　已補（2026-12-03）
+7. HYVET-COG（Lancet Neurol 2008）：80 歲以上降血壓　已補（2026-12-03）
+8. ACCORD-MIND（Lancet Neurol 2011）：嚴格控血糖與大腦　已補（2026-12-03）
 9. HOPE-3 認知（Lancet Neurol 2019）：降壓＋statin
 
 ## 藥物與荷爾蒙
