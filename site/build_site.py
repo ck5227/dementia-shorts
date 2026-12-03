@@ -59,9 +59,32 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'episodes', '*.json'))):
         caveats=[c.strip('•· ').strip() for c in slide(sl, 'caveat').get('zh', '').split('\n') if c.strip()],
         source=tk.get('source', ''), pro=pro, url=url))
 
+# Site-only entries (weekly 文獻速報 and backfilled landmark studies), see site/UPDATE.md.
+# An entry is dropped when an episode already covers the same DOI (the video version wins).
+ep_text = ' '.join(open(f, encoding='utf-8').read().lower() for f in glob.glob(os.path.join(ROOT, 'episodes', '*.json')) if not f.endswith('.youtube.json'))
+REQ = ['id', 'date', 'kind', 'topic', 'chip', 'title', 'verdict', 'stars', 'summary', 'todo', 'who', 'how', 'caveats', 'source']
+for f in sorted(glob.glob(os.path.join(SITE, 'entries', '*.json'))):
+    x = json.load(open(f, encoding='utf-8'))
+    miss = [k for k in REQ if k not in x]
+    if miss:
+        raise SystemExit(f'{f}: missing {miss}')
+    if x['kind'] not in ('brief', 'landmark'):
+        raise SystemExit(f'{f}: kind must be brief or landmark')
+    doi = (x.get('doi') or '').lower().strip()
+    if doi and doi in ep_text:
+        print(f'skip {os.path.basename(f)}: covered by an episode ({doi})')
+        continue
+    if x['topic'] not in TOPICS:
+        x['topic'] = '其他'
+    x['stars'] = int(x['stars'])
+    x.setdefault('pro', '')
+    x.setdefault('url', None)
+    x.setdefault('link', f'https://doi.org/{doi}' if doi else None)
+    out.append(x)
+
 F = json.load(open(os.path.join(SITE, 'frontier.json'), encoding='utf-8'))
 data = json.dumps({"updated": max(s['date'] for s in out), "studies": out, "frontier": F}, ensure_ascii=False).replace('</', '<\\/')
 html = open(os.path.join(SITE, 'template.html'), encoding='utf-8').read().replace('__DATA__', data)
 os.makedirs(os.path.join(ROOT, 'evidence'), exist_ok=True)
 open(os.path.join(ROOT, 'evidence', 'index.html'), 'w', encoding='utf-8').write(html)
-print(f'evidence/index.html: {len(out)} studies, updated {max(s["date"] for s in out)}')
+print(f'evidence/index.html: {len(out)} studies ({sum(1 for x in out if x["kind"] in ("brief","landmark"))} site-only), updated {max(s["date"] for s in out)}')

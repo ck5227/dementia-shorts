@@ -1,0 +1,43 @@
+# 實證地圖：待補的經典研究
+
+每週「實證地圖更新」排程從上往下，每次補 5 篇（做成 `site/entries/landmark-<短名>.json`）。
+做完在該行後面標「已補（日期）」；查不到可靠原文或已經被影片做過就標「略過：原因」。
+**判決與星數一律以製作當天查到的原文為準**，這裡只是題目，不代表結論。
+已做成影片的不要再補：ACTIVE、SPRINT MIND、GEM、FINGER、COSMOS 綜合維他命、白內障 ACT、CRHCP 村醫控血壓、Statin Cochrane、皮蛇疫苗（Wales）、ASPREE 基因分析。
+
+## 多重介入與生活型態
+1. U.S. POINTER（JAMA 2025）：結構化 vs 自主多重生活型態介入
+2. preDIVA（Lancet 2016）：家醫科護理師管理心血管風險
+3. MAPT（Lancet Neurol 2017）：多重介入＋omega-3
+4. LIFE study（JAMA 2015）：長者規律走路運動與認知
+5. Look AHEAD 認知追蹤（Diabetes Care / J Am Geriatr Soc）：糖尿病減重介入
+
+## 血壓、血糖、血脂
+6. 降壓藥與失智的個人資料統合分析（Lancet Neurol 2020，Ding 等）
+7. HYVET-COG（Lancet Neurol 2008）：80 歲以上降血壓
+8. ACCORD-MIND（Lancet Neurol 2011）：嚴格控血糖與大腦
+9. HOPE-3 認知（Lancet Neurol 2019）：降壓＋statin
+
+## 藥物與荷爾蒙
+10. WHIMS（JAMA 2003）：停經後荷爾蒙療法與失智
+11. ADAPT（Neurology 2007）：消炎止痛藥（NSAID）預防阿茲海默症
+12. ASPREE 主要結果（Neurology 2020）：低劑量阿斯匹靈與失智
+13. 抗膽鹼藥物與失智（JAMA Intern Med 2019，Coupland 等）
+14. 苯二氮平類安眠藥與失智（BMJ 2016，Gray 等；及後續統合分析）
+
+## 營養與保健品
+15. VITAL omega-3／維生素 D 與認知（相關次研究）
+16. DO-HEALTH（JAMA 2020）：維生素 D、omega-3、運動
+17. 地中海／MIND 飲食試驗（NEJM 2023，Barnes 等）
+18. VITACOG（B 群）與認知的後續試驗與統合分析
+
+## 感官、睡眠、社交、腦力
+19. ACHIEVE（Lancet 2023）：助聽器介入與認知
+20. 社交孤立與失智的統合分析（Lancet Commission 2024 引用的主要證據）
+21. 睡眠時間與失智（Nature Communications 2021，Whitehall II）
+22. 電腦化腦力訓練統合分析（Am J Psychiatry 2017 或之後更新）
+
+## 環境與總結
+23. 空氣污染與失智的統合分析（BMJ 2023，Wilker 等）
+24. Lancet Commission 2024：14 個可改變的失智危險因子（指引，做成總覽一則）
+25. WHO 2019 降低認知退化與失智風險指引（指引，做成總覽一則）
