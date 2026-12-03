@@ -1,0 +1,23 @@
+{
+  "id": "landmark-adapt",
+  "date": "2026-12-03",
+  "kind": "landmark",
+  "topic": "藥物與疫苗",
+  "chip": "吃消炎止痛藥",
+  "title": "常吃消炎止痛藥，能預防阿茲海默症嗎？",
+  "verdict": "沒有幫助",
+  "stars": 3,
+  "summary": "2 千 5 百多位家裡有人失智的長輩，吃兩種常見的消炎止痛藥或假藥。追到大約 7 年，每 100 人都有大約 6 到 7 人得到阿茲海默症，三組差不多；剛開始的 2 年，吃藥的兩組反而稍微多一點。",
+  "todo": "不要為了防失智去吃消炎止痛藥；這類藥可能傷胃、傷腎，其中一種還可能傷心臟，要吃多久、吃多少，先問醫師。",
+  "who": "美國 2 千 5 百多位 70 歲以上、家裡有親人得過失智的長輩",
+  "how": "一組吃一種新型的消炎止痛藥，一組吃一種傳統的消炎止痛藥，一組吃假藥，每天 2 次；大多只吃了 1 到 2 年就停藥，之後繼續追蹤到大約 7 年",
+  "caveats": [
+    "另一個研究發現其中一種藥可能傷心臟，所以這個研究提早停藥，吃藥的時間不到原本計畫",
+    "剛開始 2 年吃藥組阿茲海默症比較多，後來追久了差別就不見了，這個訊號不確定是真的還是巧合",
+    "7 年的結果是打電話追蹤的，只聯絡到大約 6 成的人，數字可能不夠準",
+    "研究的是預防，不是在說平常因為關節痛照醫師指示吃這些藥會害失智"
+  ],
+  "source": "Neurology, 2007；Alzheimers Dement, 2013 · ADAPT",
+  "doi": "10.1212/01.wnl.0000260269.93245.d2",
+  "pro": "設計：Alzheimer's Disease Anti-inflammatory Prevention Trial（ADAPT），隨機、雙盲、安慰劑對照多中心初級預防試驗（ADAPT Research Group／Lyketsos 等，Neurology 2007;68:1800–1808；NCT00007189）。對象：美國 6 個中心、≥70 歲且有阿茲海默樣失智家族史者，中位年齡 74 歲。隨機 2,528 人：celecoxib 200 mg bid（726）、naproxen sodium 220 mg bid（719）、安慰劑（1,083），比例 1:1:1.5。2001 年 3 月開始；2004 年 12 月 17 日因 APC 試驗顯示 celecoxib 心血管風險而暫停治療，2005 年 3 月 31 日永久停止。中位追蹤約 734 天。早期結果：AD 例數 安慰劑 9、celecoxib 11、naproxen 12；celecoxib HR 1.99（95% CI 0.80–4.97），naproxen HR 2.35（0.95–5.77）；排除 7 名入組時已失智者後 HR 4.11（1.30–13.0）與 3.57（1.09–11.7）。作者結論：不支持兩藥可預防 AD，且有傷害的趨勢。延伸追蹤（ADAPT Research Group, Alzheimers Dement 2011）：2,071 人，早期傷害訊號整體不再明顯；作者提出「無症狀者服用 naproxen 2–3 年後 AD 可能較少」的假說（事後觀察）。後續 INTREPAD 試驗（Neurology 2019，主要結果為綜合進展分數而非失智發生；195 位有家族史、平均 63 歲者，naproxen 220 mg bid 2 年）未證實益處，進展比值 1.16（0.64–1.96），不良反應較多。ADAPT-FS（ADAPT Research Group, Alzheimers Dement 2013，PMID 23562431）：2010–2011 電話篩檢 1,537 人，總追蹤約 7 年（治療中位數不到 1.5 年）；兩研究合計 AD 161 例：celecoxib 48（6.6%）、naproxen 43（6.0%）、安慰劑 70（6.5%）；celecoxib HR 1.03（0.72–1.50），naproxen HR 0.92（0.62–1.35）；死亡 naproxen HR 0.99（0.76–1.28），celecoxib HR 1.15（0.90–1.48）。Cochrane 2020（Jordan 等，CD011459）：本試驗 AD RR 1.91（0.89–4.10），中等確定性；結論為無證據顯示任何 NSAID 可預防失智。證據等級 GRADE（NSAID 對 AD 發生）：中等 Moderate（3 星）。理由：雙盲 RCT，但提前停藥、實際治療期短、早期事件數少（不精確）降一級。資金：National Institute on Aging（U01 AG15477）；Pfizer 提供 celecoxib 與安慰劑，Bayer Consumer Healthcare 提供 naproxen 與安慰劑。"
+}
