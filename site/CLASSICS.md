@@ -10,7 +10,7 @@
 2. preDIVA（Lancet 2016）：家醫科護理師管理心血管風險　略過：已在 FINGER 影片（2026-11-10）說明欄引用為後續研究（DOI 相同，網站會自動略過）
 3. MAPT（Lancet Neurol 2017）：多重介入＋omega-3　略過：已在 FINGER 影片（2026-11-10）說明欄引用為後續研究（DOI 相同，網站會自動略過）
 4. LIFE study（JAMA 2015）：長者規律走路運動與認知　已補（2026-12-03）
-5. Look AHEAD 認知追蹤（Diabetes Care / J Am Geriatr Soc）：糖尿病減重介入　待補：2026 有新的長期結果（Alzheimers Dement, DOI 10.1002/alz.71668），12/3 兩次都讀不到原文（PubMed、PMC、Wiley、Ovid 皆被擋），下週再試
+5. Look AHEAD 認知追蹤（Diabetes Care / J Am Geriatr Soc）：糖尿病減重介入　已補（2026-12-04，以 2026 Alzheimers Dement 長期結果為主）
 
 ## 血壓、血糖、血脂
 6. 降壓藥與失智的個人資料統合分析（Lancet Neurol 2020，Ding 等）　已補（2026-12-03）
@@ -23,12 +23,12 @@
 11. ADAPT（Neurology 2007）：消炎止痛藥（NSAID）預防阿茲海默症　已補（2026-12-03）
 12. ASPREE 主要結果（Neurology 2020）：低劑量阿斯匹靈與失智　已補（2026-12-03）
 13. 抗膽鹼藥物與失智（JAMA Intern Med 2019，Coupland 等）　已補（2026-12-03）
-14. 苯二氮平類安眠藥與失智（BMJ 2016，Gray 等；及後續統合分析）
+14. 苯二氮平類安眠藥與失智（BMJ 2016，Gray 等；及後續統合分析）　已補（2026-12-04）
 
 ## 營養與保健品
-15. VITAL omega-3／維生素 D 與認知（相關次研究）
-16. DO-HEALTH（JAMA 2020）：維生素 D、omega-3、運動
-17. 地中海／MIND 飲食試驗（NEJM 2023，Barnes 等）
+15. VITAL omega-3／維生素 D 與認知（相關次研究）　已補（2026-12-04）
+16. DO-HEALTH（JAMA 2020）：維生素 D、omega-3、運動　已補（2026-12-04）
+17. 地中海／MIND 飲食試驗（NEJM 2023，Barnes 等）　已補（2026-12-04）
 18. VITACOG（B 群）與認知的後續試驗與統合分析
 
 ## 感官、睡眠、社交、腦力

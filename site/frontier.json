@@ -1,6 +1,26 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "items": [
+  {
+   "id": "ono-2020",
+   "name": "ONO-2020（小野藥品，口服）",
+   "target": "表觀遺傳調節（調控神經細胞基因表現，改善能量與突觸功能；目前只有動物與實驗室資料）",
+   "stage": "第 2 期，整體族群未達標；公司計畫第 3 期",
+   "status": "failed",
+   "headline": "全部病人一起看沒有達到預設標準；公司說有幾小群人看起來較好，仍要做第 3 期",
+   "plain": "每天吃一次的口服藥。吃 26 週後，全部病人一起看，沒有達到公司事先設定、可以往下做的標準。公司說，把病人分成幾小群來看時，有幾群人的記性和日常生活能力看起來比較好，所以打算做第 3 期大型試驗；但這只是部分人的結果，公司也還沒公布數字，目前不能說有效。",
+   "facts": [
+    "ONO-2020-02 第 2 期（NCT06881836），隨機雙盲、和假藥比較，日本與美國，輕中度阿茲海默症病人，每天 20 mg 或 60 mg，26 週；2026 年 12 月 3 日公布；登錄資料顯示收案 260 人、55–85 歲",
+    "主要指標：60 mg 組第 26 週 ADAS-Cog12 變化；整體族群未達進入下一期的預設標準（新聞稿未公布數字與人數）",
+    "公司表示多個事先設定的次族群在認知與日常生活功能上達到其內部進入下一期的標準，據此規劃第 3 期；未公布數字，只能當假設",
+    "沒有發現與藥物有關的安全疑慮；詳細結果預計 2027 年 3 月 20 日在 AD/PD 2027（巴塞隆納）發表"
+   ],
+   "sources": [
+    "https://www.biospace.com/press-releases/ono-pharma-announces-efficacy-signals-for-ono-2020-in-a-phase-2-clinical-study-in-alzheimers-disease",
+    "https://clinicaltrials.gov/study/NCT06881836",
+    "https://ctv.veeva.com/study/a-study-of-ono-2020-in-participants-with-mild-to-moderate-alzheimers-disease"
+   ]
+  },
   {
    "id": "diranersen",
    "name": "Diranersen（BIIB080，Biogen）",
