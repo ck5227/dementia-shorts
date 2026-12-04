@@ -29,13 +29,13 @@
 15. VITAL omega-3／維生素 D 與認知（相關次研究）　已補（2026-12-04）
 16. DO-HEALTH（JAMA 2020）：維生素 D、omega-3、運動　已補（2026-12-04）
 17. 地中海／MIND 飲食試驗（NEJM 2023，Barnes 等）　已補（2026-12-04）
-18. VITACOG（B 群）與認知的後續試驗與統合分析
+18. VITACOG（B 群）與認知的後續試驗與統合分析　已補（2026-12-04）
 
 ## 感官、睡眠、社交、腦力
-19. ACHIEVE（Lancet 2023）：助聽器介入與認知
-20. 社交孤立與失智的統合分析（Lancet Commission 2024 引用的主要證據）
-21. 睡眠時間與失智（Nature Communications 2021，Whitehall II）
-22. 電腦化腦力訓練統合分析（Am J Psychiatry 2017 或之後更新）
+19. ACHIEVE（Lancet 2023）：助聽器介入與認知　已補（2026-12-04）
+20. 社交孤立與失智的統合分析（Lancet Commission 2024 引用的主要證據）　已補（2026-12-04）
+21. 睡眠時間與失智（Nature Communications 2021，Whitehall II）　已補（2026-12-04）
+22. 電腦化腦力訓練統合分析（Am J Psychiatry 2017 或之後更新）　已補（2026-12-04）
 
 ## 環境與總結
 23. 空氣污染與失智的統合分析（BMJ 2023，Wilker 等）
