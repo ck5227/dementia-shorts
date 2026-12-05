@@ -61,6 +61,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .pin.harm{border-color:var(--em-line);background:var(--em-soft);color:var(--em-dark)}
 .pin.harm .sy{color:var(--em)}
 .pin.harm:hover{background:var(--em);color:#fff;border-color:var(--em)}
+.pin.proven{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--ink)}
+.pin.proven .sy{color:#fff}
+.proven-tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;letter-spacing:.1em;background:var(--ink);color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink);white-space:nowrap}
+.card.proven{box-shadow:inset 4px 0 0 var(--ink),0 0 0 2px var(--ink),var(--shadow)}
+.maph{font-size:19px;letter-spacing:.05em;margin:40px 0 0}
+.maph+.tray{margin-top:14px}
+.vcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.vcol h3{font-size:17px;letter-spacing:.06em;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.vcol.skip h3{border-bottom-color:#B5B2AB}
+.lvl{font-size:13px;font-weight:700;letter-spacing:.04em;white-space:nowrap;justify-self:start}
+.lvl.pv{background:var(--ink);color:#fff;border-radius:999px;padding:1px 10px}
+.vcol.skip .vnote{font-size:13.5px!important}
+.vnote{font-size:14px!important;margin:12px 0 0!important}
+@media(max-width:760px){.vcols{grid-template-columns:minmax(0,1fr)}}
+.verdict-box{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px 18px 26px;box-shadow:inset 4px 0 0 var(--ink),var(--shadow)}
+.verdict-box h2{font-size:19px;letter-spacing:.05em;margin-bottom:4px}
+.verdict-box p{margin:0 0 10px;color:var(--muted);max-width:46em}
+.verdict-box ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.verdict-box li{display:grid;grid-template-columns:6.4em minmax(0,1fr);align-items:baseline;gap:4px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.verdict-box li .it{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.verdict-box li .it small{flex-basis:100%;color:var(--faint);font-size:13.5px}
+.verdict-box li button{text-align:left;font:inherit;font-weight:700;color:var(--text);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:#C4C1BA;text-underline-offset:4px;min-height:32px}
+.verdict-box li small{color:var(--faint);font-size:13.5px}
 .pin .ps{margin-left:auto;font-weight:400;font-size:13px;color:var(--faint);letter-spacing:1px;white-space:nowrap}
 .meta-line{display:flex;flex-wrap:wrap;gap:4px 20px;margin:16px 0 0;font-size:13.5px;color:var(--faint);letter-spacing:.02em}
 .mlist{display:none}
@@ -148,8 +171,10 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 
 <section class="hero" id="top"><div class="wrap">
 <span class="pill">失智預防實證整理</span>
-<h1>想預防失智，哪些方法真的有證據？</h1>
-<p class="lead">常聽到的說法，我們拿去和真正的研究對質。越往右越有幫助，越往上證據越可靠。點任何一項，看研究怎麼做、你今天可以做什麼。</p>
+<h1>想預防失智，現在可以做什麼？</h1>
+<p class="lead">常聽到的方法，我們都拿去和真正的研究對質。先看「值得做」和「別為了防失智去吃」的；想深入，下面的地圖和每一項研究都有完整說明。</p>
+<div class="verdict-box" id="proven"></div>
+<h2 class="maph">實證地圖：每個說法的判決</h2>
 <div class="tray" aria-label="實證地圖"><div class="map" id="map"></div></div>
 <div class="mlist" id="mlist"></div>
 <p class="meta-line"><span>共 <span id="n"></span> 項研究與說法</span><span>每項附原始研究出處</span><span>最後更新 <span id="upd"></span></span></p>
@@ -206,10 +231,11 @@ const BAR=['var(--em)','#B5B2AB','#D6D3CD','#6E6C67','var(--ink)'];
 const SL=['','還很初步','參考就好','還算可靠','可靠','很可靠'];
 const SD=['','只有小研究、動物研究，或還沒有人研究','多半只看到「有關」，不能證明因果','單一好試驗，或有明顯限制','好的分組比較試驗，結果一致','多個大型分組比較試驗，結果一致'];
 const stars=n=>`<span class="st" aria-label="可信度 ${n} 顆星">${'★'.repeat(n)}<i>${'★'.repeat(5-n)}</i></span>`;
+const PROVEN=s=>s.verdict==='有幫助'&&s.stars>=4;
 const KIND={new:'最新研究',classic:'經典研究',court:'爭議醫學法庭',brief:'文獻速報',landmark:'經典研究（網站整理）'};
 document.getElementById('n').textContent=S.length;
 document.getElementById('upd').textContent=D.updated;
-const pin=(s,withStars)=>{const i=vi(s.verdict);return `<button class="pin${i===0?' harm':''}" data-id="${esc(s.id)}"><span class="sy" aria-hidden="true">${V[i][1]}</span><span>${esc(s.chip)}</span>${withStars?`<span class="ps">${'★'.repeat(s.stars)}</span>`:''}</button>`};
+const pin=(s,withStars)=>{const i=vi(s.verdict);return `<button class="pin${i===0?' harm':''}${PROVEN(s)?' proven':''}" data-id="${esc(s.id)}"><span class="sy" aria-hidden="true">${V[i][1]}</span><span>${PROVEN(s)?'證實：':''}${esc(s.chip)}</span>${withStars?`<span class="ps">${'★'.repeat(s.stars)}</span>`:''}</button>`};
 let h='';
 for(let r=5;r>=1;r--){
   h+=`<div class="yl"><b>${'★'.repeat(r)}</b>${SL[r]}</div>`;
@@ -218,13 +244,31 @@ for(let r=5;r>=1;r--){
 h+='<div class="corner">↑ 可靠度<br>判決 →</div>'+V.map(([v,sy,,m],i)=>`<div class="xh${i===0?' harm':''}"><b>${sy} ${v}</b><small>${m}</small></div>`).join('');
 document.getElementById('map').innerHTML=h;
 document.getElementById('mlist').innerHTML=[...V].reverse().map(([v,sy,,m])=>{const it=S.filter(s=>s.verdict===v).sort((a,b)=>b.stars-a.stars);return `<div class="mgroup${v==='可能有害'?' harm':''}"><h3>${sy} ${v}<small>${m} · ${it.length} 項</small></h3><div class="pins">${it.length?it.map(s=>pin(s,1)).join(''):'<span class="empty" style="padding:0;font-size:14px">目前沒有</span>'}</div></div>`}).join('');
+{
+const byId=Object.fromEntries(S.map(s=>[s.id,s]));
+const grp=(g)=>{const it=g.ids.map(i=>byId[i]).filter(Boolean);if(!it.length)return null;it.sort((a,b)=>Number(PROVEN(b))-Number(PROVEN(a))||vi(b.verdict)-vi(a.verdict)||b.stars-a.stars);return {...g,best:it[0],n:it.length}};
+const used=new Set([...(D.do||[]),...(D.skip||[])].flatMap(g=>g.ids));
+let doG=(D.do||[]).map(grp).filter(g=>g&&(g.best.verdict==='有幫助'||g.best.verdict==='好像有幫助'));
+S.filter(s=>!used.has(s.id)&&(s.verdict==='有幫助'||s.verdict==='好像有幫助')).forEach(s=>doG.push({label:s.chip,note:'',best:s,n:1}));
+doG.sort((a,b)=>Number(PROVEN(b.best))-Number(PROVEN(a.best))||vi(b.best.verdict)-vi(a.best.verdict)||b.best.stars-a.best.stars);
+let skG=(D.skip||[]).map(grp).filter(g=>g&&g.best.verdict==='沒有幫助');
+S.filter(s=>!used.has(s.id)&&s.verdict==='沒有幫助'&&s.stars>=3&&['保健品','藥物與疫苗','抗老療法'].includes(s.topic)).forEach(s=>skG.push({label:s.chip,best:s,n:1}));
+skG.sort((a,b)=>b.best.stars-a.best.stars);
+const LV=s=>PROVEN(s)?'✓ 證實可預防':s.verdict==='有幫助'?'最有根據':'可能有幫助';
+const sm=(note,g)=>{const t=[note,g.n>1?`${g.n} 項研究`:''].filter(Boolean).join('・');return t?`<small>${esc(t)}</small>`:''};
+const anyProven=doG.some(g=>PROVEN(g.best));
+document.getElementById('proven').innerHTML=`<div class="vcols">
+<div class="vcol"><h3>值得做</h3><ul>${doG.map(g=>`<li><span class="lvl${PROVEN(g.best)?' pv':''}">${esc(LV(g.best))}</span><span class="it"><button class="go" data-id="${esc(g.best.id)}">${esc(g.label)}</button>${stars(g.best.stars)}${sm(g.note,g)}</span></li>`).join('')}</ul></div>
+<div class="vcol skip"><h3>別為了防失智去吃</h3><ul>${skG.map(g=>`<li><span class="lvl">沒效</span><span class="it"><button class="go" data-id="${esc(g.best.id)}">${esc(g.label)}</button>${stars(g.best.stars)}${sm('',g)}</span></li>`).join('')}</ul><p class="vnote">好研究顯示這些不能預防失智。但醫師為了心臟、中風或其他疾病開給你的藥（例如阿斯匹靈、降膽固醇藥），請照常吃，不要自己停。</p></div></div>
+<p class="vnote">${anyProven?'標「✓ 證實可預防」的，有多個好的試驗一致證實。':'老實說：目前還沒有任何方法被高品質研究「證實」能預防失智（以後有，會標「✓ 證實可預防」）。「值得做」的這些大多對心臟、血管和整體健康本來就有好處。星星代表證據有多可靠。'}</p>`;
+}
 let kind='all',topic='all';
 const topics=[...new Set(S.map(s=>s.topic))];
 const chips=(el,opts,set)=>{el.innerHTML=opts.map(([k,l])=>`<button data-k="${esc(k)}" aria-pressed="${k==='all'}">${esc(l)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
 chips(document.getElementById('kinds'),[['all','全部類型'],...Object.entries(KIND)],k=>kind=k);
 chips(document.getElementById('topics'),[['all','全部主題'],...topics.map(t=>[t,t])],k=>topic=k);
-const card=s=>{const i=vi(s.verdict),ct=s.kind==='court';return `<article class="card${i===0?' harm':''}" id="s-${esc(s.id)}" style="--bar:${BAR[i]}">
-<div class="tagrow"><span class="tag ${V[i][2]}"><span aria-hidden="true">${V[i][1]}</span>${esc(s.verdict)}</span>${stars(s.stars)}<span>${esc(KIND[s.kind])}・${esc(s.topic)}・${esc(s.date)}</span></div>
+const card=s=>{const i=vi(s.verdict),ct=s.kind==='court';return `<article class="card${i===0?' harm':''}${PROVEN(s)?' proven':''}" id="s-${esc(s.id)}" style="--bar:${BAR[i]}">
+<div class="tagrow">${PROVEN(s)?'<span class="proven-tag">✓ 證實可預防</span>':''}<span class="tag ${V[i][2]}"><span aria-hidden="true">${V[i][1]}</span>${esc(s.verdict)}</span>${stars(s.stars)}<span>${esc(KIND[s.kind])}・${esc(s.topic)}・${esc(s.date)}</span></div>
 <h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p>
 <div class="donow"><h4>你可以做</h4>${esc(s.todo)}</div>
 <details><summary>研究怎麼做、要注意什麼</summary>
@@ -244,7 +288,7 @@ const render=()=>{
 document.getElementById('q').addEventListener('input',render);
 document.getElementById('sort').addEventListener('change',render);
 document.getElementById('top').addEventListener('click',e=>{
-  const b=e.target.closest('.pin');if(!b)return;
+  const b=e.target.closest('.pin,.go');if(!b)return;
   kind='all';topic='all';document.getElementById('q').value='';
   document.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==='all'));
   render();const c=document.getElementById('s-'+b.dataset.id);if(!c)return;

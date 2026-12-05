@@ -34,5 +34,101 @@
   "2026-11-26-classic": "藥物與疫苗",
   "2026-12-01-classic": "藥物與疫苗",
   "2026-12-01-court": "生活習慣"
- }
+ },
+ "do": [
+  {
+   "label": "把血壓控制好",
+   "ids": [
+    "2026-11-20-classic",
+    "landmark-bp-drugs-ipd",
+    "2026-11-02-classic"
+   ],
+   "note": "量血壓、照醫師指示吃藥"
+  },
+  {
+   "label": "運動、飲食、練腦、顧三高一起做",
+   "ids": [
+    "2026-11-10-classic",
+    "landmark-who-guidelines",
+    "2026-12-03"
+   ],
+   "note": "多管齊下比只做一樣好"
+  },
+  {
+   "label": "白內障該開就開",
+   "ids": [
+    "2026-11-18-classic"
+   ],
+   "note": "看不清楚就去眼科"
+  },
+  {
+   "label": "打帶狀疱疹（皮蛇）疫苗",
+   "ids": [
+    "2026-12-01-classic"
+   ],
+   "note": "50 歲以上可問醫師"
+  },
+  {
+   "label": "養成運動習慣",
+   "ids": [
+    "2026-11-30"
+   ],
+   "note": "空閒時動一動"
+  },
+  {
+   "label": "做電腦腦力練習",
+   "ids": [
+    "landmark-brain-training"
+   ],
+   "note": "效果小，當作輔助"
+  },
+  {
+   "label": "愛喝咖啡的人可以繼續喝",
+   "ids": [
+    "2026-12-04-classic"
+   ],
+   "note": "適量，不必為此開始喝"
+  }
+ ],
+ "skip": [
+  {
+   "label": "每天吃阿斯匹靈",
+   "ids": [
+    "landmark-aspree-dementia",
+    "2026-10-29"
+   ]
+  },
+  {
+   "label": "吃 B 群",
+   "ids": [
+    "landmark-b-vitamins"
+   ]
+  },
+  {
+   "label": "吃銀杏",
+   "ids": [
+    "2026-11-26-court",
+    "2026-11-03-classic"
+   ]
+  },
+  {
+   "label": "吃魚油、維生素 D",
+   "ids": [
+    "landmark-vital-cog",
+    "landmark-do-health"
+   ]
+  },
+  {
+   "label": "吃消炎止痛藥",
+   "ids": [
+    "landmark-adapt"
+   ]
+  },
+  {
+   "label": "吃降膽固醇藥",
+   "ids": [
+    "2026-11-26-classic"
+   ]
+  }
+ ]
 }
