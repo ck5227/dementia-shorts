@@ -65,6 +65,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .pin.proven .sy{color:#fff}
 .proven-tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;padding:3px 12px;border-radius:999px;letter-spacing:.1em;background:var(--ink);color:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink);white-space:nowrap}
 .card.proven{box-shadow:inset 4px 0 0 var(--ink),0 0 0 2px var(--ink),var(--shadow)}
+.top3{margin-top:28px}
+.top3>h2{font-size:21px;letter-spacing:.05em;margin-bottom:12px}
+.tops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tops article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.tops article:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tops .no{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--faint)}
+.tops article:first-child .no{color:#B9B6AF}
+.tops h3{font-size:21px;letter-spacing:.04em;margin:2px 0 6px}
+.tops .str{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;border:1px solid currentColor;border-radius:999px;padding:1px 10px;margin-bottom:10px;width:max-content}
+.tops p{margin:0 0 12px;font-size:15.5px;line-height:1.75;flex:1}
+.tops article:first-child p{color:#E9E7E3}
+.tops .refs{display:flex;flex-wrap:wrap;gap:6px}
+.tops .refs button{font:inherit;font-size:13.5px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer;opacity:.85}
+.tops .refs button:hover{opacity:1}
+@media(max-width:820px){.tops{grid-template-columns:minmax(0,1fr)}}
 .maph{font-size:19px;letter-spacing:.05em;margin:40px 0 0}
 .maph+.tray{margin-top:14px}
 .vcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
@@ -172,7 +187,8 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 <section class="hero" id="top"><div class="wrap">
 <span class="pill">失智預防實證整理</span>
 <h1>想預防失智，現在可以做什麼？</h1>
-<p class="lead">常聽到的方法，我們都拿去和真正的研究對質。先看「值得做」和「別為了防失智去吃」的；想深入，下面的地圖和每一項研究都有完整說明。</p>
+<p class="lead">常聽到的方法，我們都拿去和真正的研究對質。先看證據最強的三個方向，再看完整的「值得做」和「別為了防失智去吃」；想深入，下面的地圖和每一項研究都有完整說明。</p>
+<section class="top3" id="top3" aria-label="目前證據最強的方向"></section>
 <div class="verdict-box" id="proven"></div>
 <h2 class="maph">實證地圖：每個說法的判決</h2>
 <div class="tray" aria-label="實證地圖"><div class="map" id="map"></div></div>
@@ -245,6 +261,10 @@ h+='<div class="corner">↑ 可靠度<br>判決 →</div>'+V.map(([v,sy,,m],i)=>
 document.getElementById('map').innerHTML=h;
 document.getElementById('mlist').innerHTML=[...V].reverse().map(([v,sy,,m])=>{const it=S.filter(s=>s.verdict===v).sort((a,b)=>b.stars-a.stars);return `<div class="mgroup${v==='可能有害'?' harm':''}"><h3>${sy} ${v}<small>${m} · ${it.length} 項</small></h3><div class="pins">${it.length?it.map(s=>pin(s,1)).join(''):'<span class="empty" style="padding:0;font-size:14px">目前沒有</span>'}</div></div>`}).join('');
 {
+const byId0=Object.fromEntries(S.map(s=>[s.id,s]));
+document.getElementById('top3').innerHTML=(D.top||[]).length?`<h2>目前證據最強的方向</h2><div class="tops">${D.top.map((t,i)=>`<article><span class="no">第 ${i+1}</span><h3>${esc(t.title)}</h3><span class="str">${esc(t.strength)}</span><p>${esc(t.plain)}</p><div class="refs">${t.ids.filter(x=>byId0[x]).map(x=>`<button class="go" data-id="${esc(x)}">${esc(byId0[x].chip)}</button>`).join('')}</div></article>`).join('')}</div>`:'';
+}
+{
 const byId=Object.fromEntries(S.map(s=>[s.id,s]));
 const grp=(g)=>{const it=g.ids.map(i=>byId[i]).filter(Boolean);if(!it.length)return null;it.sort((a,b)=>Number(PROVEN(b))-Number(PROVEN(a))||vi(b.verdict)-vi(a.verdict)||b.stars-a.stars);return {...g,best:it[0],n:it.length}};
 const used=new Set([...(D.do||[]),...(D.skip||[])].flatMap(g=>g.ids));
@@ -258,7 +278,7 @@ const LV=s=>PROVEN(s)?'✓ 證實可預防':s.verdict==='有幫助'?'最有根�
 const sm=(note,g)=>{const t=[note,g.n>1?`${g.n} 項研究`:''].filter(Boolean).join('・');return t?`<small>${esc(t)}</small>`:''};
 const anyProven=doG.some(g=>PROVEN(g.best));
 document.getElementById('proven').innerHTML=`<div class="vcols">
-<div class="vcol"><h3>值得做</h3><ul>${doG.map(g=>`<li><span class="lvl${PROVEN(g.best)?' pv':''}">${esc(LV(g.best))}</span><span class="it"><button class="go" data-id="${esc(g.best.id)}">${esc(g.label)}</button>${stars(g.best.stars)}${sm(g.note,g)}</span></li>`).join('')}</ul></div>
+<div class="vcol"><h3>值得做（完整清單）</h3><ul>${doG.map(g=>`<li><span class="lvl${PROVEN(g.best)?' pv':''}">${esc(LV(g.best))}</span><span class="it"><button class="go" data-id="${esc(g.best.id)}">${esc(g.label)}</button>${stars(g.best.stars)}${sm(g.note,g)}</span></li>`).join('')}</ul></div>
 <div class="vcol skip"><h3>別為了防失智去吃</h3><ul>${skG.map(g=>`<li><span class="lvl">沒效</span><span class="it"><button class="go" data-id="${esc(g.best.id)}">${esc(g.label)}</button>${stars(g.best.stars)}${sm('',g)}</span></li>`).join('')}</ul><p class="vnote">好研究顯示這些不能預防失智。但醫師為了心臟、中風或其他疾病開給你的藥（例如阿斯匹靈、降膽固醇藥），請照常吃，不要自己停。</p></div></div>
 <p class="vnote">${anyProven?'標「✓ 證實可預防」的，有多個好的試驗一致證實。':'老實說：目前還沒有任何方法被高品質研究「證實」能預防失智（以後有，會標「✓ 證實可預防」）。「值得做」的這些大多對心臟、血管和整體健康本來就有好處。星星代表證據有多可靠。'}</p>`;
 }

@@ -83,7 +83,7 @@ for f in sorted(glob.glob(os.path.join(SITE, 'entries', '*.json'))):
     out.append(x)
 
 F = json.load(open(os.path.join(SITE, 'frontier.json'), encoding='utf-8'))
-data = json.dumps({"updated": max(s['date'] for s in out), "studies": out, "frontier": F, "do": META.get("do", []), "skip": META.get("skip", [])}, ensure_ascii=False).replace('</', '<\\/')
+data = json.dumps({"updated": max(s['date'] for s in out), "studies": out, "frontier": F, "top": META.get("top", []), "do": META.get("do", []), "skip": META.get("skip", [])}, ensure_ascii=False).replace('</', '<\\/')
 html = open(os.path.join(SITE, 'template.html'), encoding='utf-8').read().replace('__DATA__', data)
 os.makedirs(os.path.join(ROOT, 'evidence'), exist_ok=True)
 open(os.path.join(ROOT, 'evidence', 'index.html'), 'w', encoding='utf-8').write(html)
