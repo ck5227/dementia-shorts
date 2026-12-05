@@ -22,3 +22,7 @@
 ## emestedastat（2026-12-03 新增）
 - Actinogen ASX 公告 2026-11-19 https://announcements.asx.com.au/asxpdf/20261119/pdf/076s82q9dnvg97.pdf ："randomized (1:1), double-blind, placebo-controlled phase 2b/3 trial"；247 participants（Australia, US），mild to moderate AD, elevated pTau181；10 mg daily, 36 weeks；"mean Xanamem benefit compared with placebo of 0.10 CDR-SB points at Week 36 (p = 0.65)"；age > median 75: zero progression 40% vs 22%, p=0.02；CDR-SB 0.39, p=0.22；"no serious adverse events were attributed to Xanamem"；Phase 3 spending suspended, exploring co-development partners。
 - 更正：先前寫「CTAD 之後沒有新的第 2／3 期結果」不正確，XanaMIA 於 11-19 公布。
+
+# 新藥前線查核紀錄（2026-12-05）
+搜尋 2026-11-21 至 12-05：FDA 決定（lifesciencedaily 12 月–2027 年 3 月 PDUFA 清單無阿茲海默症／失智藥）、EMA CHMP、台灣健保／食藥署、ALZFORUM、各公司新聞稿與 SEC 8-K（Acadia remlifanserin RADIANT 為 11 月初財報內容，屬失智精神病症狀、非新消息）。12-03 ONO-2020 已於前次加入；本次沒有新的第 2／3 期結果、試驗中止、核准或拒絕，也沒有已核准藥物的新安全性或給付消息。as_of 改為 2026-12-05。
+- 查核員另提：PRI-002（Priavoid）第 2 期 PRImus-AD 於 2026-11-18 公布未達主要終點（Fierce 報導，NCT06182085）；Cognito Spectris 40 Hz 裝置第 3 期 HOPE（CTAD 11-16）未達主要終點。兩者超出本週 7–14 天範圍、且尚未讀到公司原始新聞稿，本週未收錄，留待之後確認。
