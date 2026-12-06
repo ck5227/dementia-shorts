@@ -26,3 +26,18 @@
 # 新藥前線查核紀錄（2026-12-05）
 搜尋 2026-11-21 至 12-05：FDA 決定（lifesciencedaily 12 月–2027 年 3 月 PDUFA 清單無阿茲海默症／失智藥）、EMA CHMP、台灣健保／食藥署、ALZFORUM、各公司新聞稿與 SEC 8-K（Acadia remlifanserin RADIANT 為 11 月初財報內容，屬失智精神病症狀、非新消息）。12-03 ONO-2020 已於前次加入；本次沒有新的第 2／3 期結果、試驗中止、核准或拒絕，也沒有已核准藥物的新安全性或給付消息。as_of 改為 2026-12-05。
 - 查核員另提：PRI-002（Priavoid）第 2 期 PRImus-AD 於 2026-11-18 公布未達主要終點（Fierce 報導，NCT06182085）；Cognito Spectris 40 Hz 裝置第 3 期 HOPE（CTAD 11-16）未達主要終點。兩者超出本週 7–14 天範圍、且尚未讀到公司原始新聞稿，本週未收錄，留待之後確認。
+
+# 新藥前線查核紀錄（2026-12-07）
+搜尋 2026-11-23 至 12-07：FDA 12 月 CRL／核准（pdufa.bio：無失智藥）、Eisai／Lilly／Biogen 新聞、ALZFORUM、各公司新聞稿、台灣健保／食藥署中文搜尋。沒有新的第 2／3 期結果、試驗中止、核准或拒絕，也沒有 lecanemab／donanemab 的新安全性或給付消息。as_of 改為 2026-12-07。
+- Annovis buntanetap（12-03，npj Dementia）：巴金森病第 3 期的認知分析，主要動作指標未達標，類澱粉陽性次族群為事後分析、每組約 10 人；不是阿茲海默症試驗，不列入。
+- 西班牙公衛體系不給付 lecanemab／donanemab（新聞線索，未找到原始公告；與台灣讀者關係小）：不列入。
+
+## PRI-002（2026-12-07 新增；前兩次留待確認，本週找到公司原始新聞稿）
+- Priavoid 新聞稿（GlobeNewswire 2026-11-17）https://www.globenewswire.com/news-release/2026/11/17/3404867/0/en/priavoid-announces-topline-phase-2-data-for-oral-all-d-peptide-pri-002-in-alzheimer-s-disease-at-ctad-2026.html ：randomized, double-blind, placebo-controlled Phase 2，PRImus-AD（NCT06182085），1:1:1，304 位 55–80 歲 MCI 或輕度失智（AD），38 sites in six European countries；300 mg 或 600 mg daily，48–96 週（common-close）；兩劑量合併分析療效。"the primary efficacy endpoint, measured by change from baseline in CDR-SB at Week 48, was not met"。第 72 週（exploratory）ADAS-Cog13：mITT 26.7%（p=0.102）、per-protocol 35.9%（p=0.022）；CDR-SB：mITT 12%（p=0.459）、per-protocol 18.8%（p=0.266）。"met the primary safety endpoint"；ARIA-E 2% / 0% / 1%，ARIA-H 8% / 11.7% / 5%（300 mg / 600 mg / 安慰劑）。完整資料 2027 年發表。
+- Fierce Biotech 報導為輔助。status = failed。
+
+## 查核員修正（2026-12-07）
+- emestedastat：原文為「年齡超過中位數 75 歲」，改為「超過 75 歲」。
+- 第二輪查核：PRI-002 headline／plain 改為只限「依計畫書族群、ADAS-Cog13、第 72 週」一格顯著，補劑量合併與 ARIA-H，2027 年為學術會議公布；diranersen plain 改正「延伸期改打真藥、未公布統計」的說法。
+- AR1001 headline「安慰劑」改「假藥」；diranersen 的 headline／plain、mevidalen 的 plain 改得更白話（數字不變）。
+- Cognito Spectris（HOPE，40 Hz 裝置）主要終點未達標：是裝置不是藥，不列入新藥前線。Acadia remlifanserin（RADIANT，失智精神病症狀）11-17 CTAD 公布差一點未達主要終點：屬症狀治療、非延緩病程，本次不列入。
