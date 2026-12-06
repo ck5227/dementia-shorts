@@ -82,6 +82,22 @@ for f in sorted(glob.glob(os.path.join(SITE, 'entries', '*.json'))):
     x.setdefault('link', f'https://doi.org/{doi}' if doi else None)
     out.append(x)
 
+# Sanity checks for the curated front-page groups in meta.json (warnings only, so a video
+# run never fails because of them; the weekly update task fixes what they report).
+ids = {x['id']: x for x in out}
+grouped = set()
+for key, ok in (('top', None), ('do', ('有幫助', '好像有幫助')), ('skip', ('沒有幫助',))):
+    for g in META.get(key, []):
+        for i in g.get('ids', []):
+            grouped.add(i)
+            if i not in ids:
+                print(f'WARN meta.{key} "{g.get("label") or g.get("title")}": id {i} not found')
+            elif ok and ids[i]['verdict'] not in ok:
+                print(f'WARN meta.{key} "{g.get("label")}": {i} verdict is {ids[i]["verdict"]}')
+for x in out:
+    if x['id'] not in grouped and (x['verdict'] in ('有幫助', '好像有幫助') or (x['verdict'] == '沒有幫助' and x['stars'] >= 3 and x['topic'] in ('保健品', '藥物與疫苗', '抗老療法'))):
+        print(f'NOTE ungrouped front-page item: {x["id"]} ({x["verdict"]} {x["stars"]}★ {x["chip"]}) - add it to meta.json do/skip')
+
 F = json.load(open(os.path.join(SITE, 'frontier.json'), encoding='utf-8'))
 data = json.dumps({"updated": max(s['date'] for s in out), "studies": out, "frontier": F, "top": META.get("top", []), "do": META.get("do", []), "skip": META.get("skip", [])}, ensure_ascii=False).replace('</', '<\\/')
 html = open(os.path.join(SITE, 'template.html'), encoding='utf-8').read().replace('__DATA__', data)

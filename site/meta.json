@@ -40,8 +40,7 @@
    "label": "把血壓控制好",
    "ids": [
     "2026-11-20-classic",
-    "landmark-bp-drugs-ipd",
-    "2026-11-02-classic"
+    "landmark-bp-drugs-ipd"
    ],
    "note": "量血壓、照醫師指示吃藥"
   },
@@ -94,8 +93,7 @@
   {
    "label": "每天吃阿斯匹靈",
    "ids": [
-    "landmark-aspree-dementia",
-    "2026-10-29"
+    "landmark-aspree-dementia"
    ]
   },
   {
