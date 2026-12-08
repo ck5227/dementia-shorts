@@ -41,3 +41,7 @@
 - 第二輪查核：PRI-002 headline／plain 改為只限「依計畫書族群、ADAS-Cog13、第 72 週」一格顯著，補劑量合併與 ARIA-H，2027 年為學術會議公布；diranersen plain 改正「延伸期改打真藥、未公布統計」的說法。
 - AR1001 headline「安慰劑」改「假藥」；diranersen 的 headline／plain、mevidalen 的 plain 改得更白話（數字不變）。
 - Cognito Spectris（HOPE，40 Hz 裝置）主要終點未達標：是裝置不是藥，不列入新藥前線。Acadia remlifanserin（RADIANT，失智精神病症狀）11-17 CTAD 公布差一點未達主要終點：屬症狀治療、非延緩病程，本次不列入。
+
+## 2026-12-08 每週查核
+- 查 2026-11-24 至 12-08 新藥消息（公司新聞稿、Eisai 新聞列表、FDA/EMA、ClinicalTrials.gov）：無需新增或更新的重大消息，只更新 as_of。
+- 獨立查核員（Fable）重核 ONO-2020（Business Wire 轉載 https://finance.yahoo.com/healthcare/articles/ono-pharma-announces-efficacy-signals-233000880.html ）與 context 皮下劑型（https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-home-starting-dose-alzheimers-disease-treatment ），通過。
