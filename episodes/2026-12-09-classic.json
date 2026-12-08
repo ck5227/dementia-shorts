@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "episode": 19,
+  "classic": true,
+  "title_zh": "糖尿病血糖壓很低，腦力比較好嗎？",
+  "title_en": "Diabetes: Does Very Low Blood Sugar Protect the Brain?",
+  "youtube_title": "糖尿病血糖壓很低，腦力比較好嗎？｜經典研究：近 3 千人分兩組比較 #Shorts #失智預防",
+  "youtube_description": "有糖尿病，把血糖壓得很低，腦力會比較好嗎？答案：沒有幫助。美國、加拿大近 3 千位糖尿病人分兩組比較：一組用藥，目標把糖化血色素（約 3 個月的平均血糖）壓到 6 以下（實際約 6.6），另一組目標 7 到 7.9；40 個月後兩組腦力測驗分數幾乎一樣，約 7 年後再看也一樣。同一個大研究裡，壓很低的那組嚴重低血糖是 3 倍（每 100 人 10 人 vs 3 人），死亡也比較多。\n你可以做：血糖照醫師訂的目標控制，不要自己加藥壓更低；常頭暈、冒冷汗、發抖，可能是低血糖，要告訴醫師。可信度：★★★☆☆ 還算可靠。\n\n【給醫療專業人員 For professionals】\n研究：ACCORD MIND，ACCORD 試驗中的認知與 MRI 子研究，雙 2×2 析因隨機對照試驗；血糖治療為開放標籤（病人與醫療人員都知道組別）。美國與加拿大 52 個診所，2,977 位第 2 型糖尿病、心血管高風險者（平均 62.3 歲；基線 HbA1c 平均 8.3%）。強化組 1,469 人（目標 HbA1c <6.0%），標準組 1,508 人（目標 7.0–7.9%）；達到的中位數 HbA1c 6.6% vs 7.5%。認知於基線、20、40 個月評估；MRI 子研究 614 人。強化治療於 2008 年 2 月因 ACCORD 死亡率增加提前終止（認知參與者治療中位數 39 個月），之後改為標準治療並繼續追蹤。\n主要結果（40 個月）：DSST 50.93 vs 50.61，差 0.32（95% CI −0.28 to 0.91；p=0.30），無差異。另一主要結果全腦體積：強化組較大 4.62 cm³（2.0–7.3；p=0.0007），作者認為差距小、臨床意義不明。次要結果：RAVLT 差 −0.01（−0.14 to 0.12）、Stroop 差 −0.61（−1.62 to 0.40）、MMSE 差 −0.01（−0.18 to 0.16），均無差異。未以失智發生為結果。\n後續追蹤 ACCORDION MIND（Diabetologia 2017）：1,328 人於隨機分組後平均約 86 個月再評估（強化治療停止約 47 個月後），DSST 差 0.32（−0.52 to 1.15；p=0.46）；全腦體積差 0.2 cm³（−3.4 to 3.8；p=0.91），40 個月時的腦體積差異未持續。限制：此時兩組血糖差距已未持續（最後一次訪視兩組 HbA1c 皆 7.6%）；1,328 人為符合資格者的 68%、原樣本的約 52%。\n不良事件（ACCORD 全體 10,251 人，NEJM 2008；BMJ 2010 分析）：需醫療協助的低血糖 528/5,106（10.3%）vs 175/5,088（3.4%）；全死因死亡 HR 1.22（95% CI 1.01–1.46），每年 1.42% vs 1.14%；體重增加 >10 kg 28% vs 14%。MIND 子研究死亡 47 vs 39（HR 1.27，0.83–1.93）。\n證據等級 GRADE（認知結果）：中等 Moderate（3 顆星）。理由：大型隨機試驗、結果精確且長期追蹤一致；但為單一試驗、開放標籤、40 個月資料有缺失、強化治療提前終止；對象為平均 62 歲、心血管高風險的糖尿病人，推論到更年長或低風險者有限；未直接評估失智發生。\n\nIn ACCORD MIND (2,977 adults with type 2 diabetes, mean age 62), targeting HbA1c <6% vs 7.0–7.9% did not change cognitive decline at 40 months (DSST difference 0.32, 95% CI −0.28 to 0.91), and no long-term cognitive effect was seen at ~7 years (ACCORDION MIND). Intensive control increased severe hypoglycaemia and mortality in ACCORD.\n\n來源 Source: Lancet Neurology, 2011;10(11):969–977 · Launer LJ, Miller ME, Williamson JD, et al. Effects of intensive glucose lowering on brain structure and function in people with type 2 diabetes (ACCORD MIND): a randomised open-label substudy. DOI: 10.1016/S1474-4422(11)70188-0 · PMID 21958949｜後續：Murray AM, et al. Diabetologia. 2017;60(1):69–80. PMID 27766347｜ACCORD: N Engl J Med. 2008;358:2545–2559. DOI: 10.1056/NEJMoa0802743\n\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #糖尿病 #血糖 #低血糖 #阿茲海默 #長輩健康 #經典研究 #dementia #diabetes #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "糖尿病",
+    "血糖",
+    "低血糖",
+    "糖化血色素",
+    "阿茲海默症",
+    "長輩健康",
+    "經典研究",
+    "dementia prevention",
+    "diabetes",
+    "Shorts"
+  ],
+  "web_chip": "血糖不必壓太低",
+  "web_topic": "血糖與體重",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "經典研究 · Classic study",
+      "zh": "有糖尿病\n血糖壓得很低\n腦力比較好嗎？",
+      "en": "Diabetes: does very low\nblood sugar help\nthe brain?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "美加近 3 千位糖尿病人\n平均 62 歲\n分兩組比較 40 個月",
+      "en": "Nearly 3,000 with diabetes\nAverage age 62, US & Canada\nTwo groups, 40 months",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "一組目標壓很低：\n糖化血色素 6 以下\n另一組：7 到 7.9",
+      "en": "Group 1 aimed very low:\nA1C goal under 6%\nGroup 2: goal 7 to 7.9%",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：沒有幫助",
+      "bars_title": "40 個月後\n兩組的腦力測驗分數",
+      "zh": "兩組分數\n幾乎一樣",
+      "en": "Memory and thinking scores:\nabout the same",
+      "secs": 9
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 約 7 年後再看也一樣\n• 壓太低：低血糖、死亡變多\n• 研究的人心臟血管風險高",
+      "en": "• Same result at ~7 years\n• Too low: more lows, deaths\n• All had high heart risk",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 3,
+      "zh": "血糖照醫師訂的目標\n不要自己加藥壓更低\n常頭暈冒冷汗告訴醫師",
+      "en": "Follow your doctor's A1C goal\nDon't push it lower yourself\nDizzy, cold sweats? Tell them",
+      "source": "Lancet Neurol, 2011 · ACCORD MIND",
+      "secs": 10
+    }
+  ]
+}
