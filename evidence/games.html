@@ -90,6 +90,26 @@ h1{font-size:clamp(30px,4.6vw,44px);font-weight:900;letter-spacing:.02em;line-he
 .pads button{aspect-ratio:1;border-radius:22px;border:0;background:var(--c);opacity:.32;cursor:pointer;font-size:24px;font-weight:800;color:#fff;transition:opacity .12s,transform .12s}
 .pads button.lit{opacity:1;transform:scale(1.04)}
 .pads button:disabled{cursor:default}
+.holes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:480px;margin:0 auto}
+.hole{aspect-ratio:1;border-radius:50%;border:0;padding:0;background:radial-gradient(ellipse at 50% 70%,#5A4632 0 46%,#7A6248 47% 58%,var(--soft) 59%);cursor:pointer;position:relative;overflow:hidden}
+.hole .m{position:absolute;left:18%;right:18%;bottom:-70%;height:64%;border-radius:50% 50% 38% 38%;transition:bottom .12s;display:block}
+.hole.up .m{bottom:22%}
+.hole .m.mole{background:#8D6E57;box-shadow:inset 0 -6px 0 rgba(0,0,0,.15)}
+.hole .m.mole::before{content:"";position:absolute;left:24%;right:24%;top:28%;height:14%;background:radial-gradient(circle at 20% 50%,#191917 0 22%,transparent 24%),radial-gradient(circle at 80% 50%,#191917 0 22%,transparent 24%)}
+.hole .m.mole::after{content:"";position:absolute;left:40%;right:40%;top:48%;height:14%;border-radius:50%;background:#F5B8C8}
+.hole .m.chick{background:#F9D648;box-shadow:inset 0 -6px 0 rgba(0,0,0,.08)}
+.hole .m.chick::before{content:"";position:absolute;left:28%;right:28%;top:30%;height:14%;background:radial-gradient(circle at 20% 50%,#191917 0 22%,transparent 24%),radial-gradient(circle at 80% 50%,#191917 0 22%,transparent 24%)}
+.hole .m.chick::after{content:"";position:absolute;left:42%;right:42%;top:50%;height:12%;background:#F08A24;clip-path:polygon(0 0,100% 0,50% 100%)}
+.hole.hit .m{filter:brightness(1.3)}
+.legend{display:flex;gap:18px;justify-content:center;font-size:16px;color:var(--muted);margin:0 0 12px}
+.legend i{display:inline-block;width:18px;height:18px;border-radius:50%;vertical-align:-3px;margin-right:6px}
+.things{display:grid;gap:10px;margin:0 auto 14px;max-width:640px}
+.thing{border-radius:14px;padding:16px 6px;text-align:center;font-size:clamp(20px,4.8vw,28px);font-weight:800;background:var(--c);color:#191917}
+.cover{display:grid;place-items:center;min-height:180px;border-radius:14px;background:var(--soft);font-size:22px;font-weight:700;color:var(--muted);margin:0 auto 14px;max-width:640px}
+.slide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:360px;margin:0 auto;touch-action:manipulation}
+.slide button{aspect-ratio:1;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:clamp(34px,9vw,52px);font-weight:900;cursor:pointer}
+.slide button.blank{background:var(--soft);cursor:default}
+.slide button.ok{background:#2E7D32}
 .say{text-align:center;font-size:20px;font-weight:700;margin:0 0 12px;min-height:34px}
 footer{background:var(--ink);color:#B9B6AF;padding:32px 0 40px;font-size:14px}
 footer a{color:#F2F1EE}
@@ -106,7 +126,7 @@ footer p{margin:0 0 6px}
 
 <main><div class="wrap">
 <h1>每天動動腦，玩一下</h1>
-<p class="lead">六個簡單的小遊戲，練記性、專注、反應和心算。可以自己玩，也很適合和孫子一起比賽。</p>
+<p class="lead">九個簡單的小遊戲，練記性、專注、反應和心算。老人小孩都能玩，祖孫一起比賽最好玩。</p>
 
 <div class="daily" id="daily"><span class="streak">已經連續玩<b id="streak">0</b>天</span><ul id="today"></ul></div>
 <div class="tabs" role="tablist">
@@ -116,6 +136,9 @@ footer p{margin:0 0 6px}
 <button role="tab" id="t-mkt" aria-selected="false" aria-controls="p-mkt">菜市場算一算<small>練心算</small></button>
 <button role="tab" id="t-odd" aria-selected="false" aria-controls="p-odd">找不一樣的字<small>練眼力</small></button>
 <button role="tab" id="t-sim" aria-selected="false" aria-controls="p-sim">跟著亮燈<small>練記憶</small></button>
+<button role="tab" id="t-whk" aria-selected="false" aria-controls="p-whk">打地鼠<small>練反應</small></button>
+<button role="tab" id="t-mis" aria-selected="false" aria-controls="p-mis">少了哪一個<small>練記性</small></button>
+<button role="tab" id="t-sld" aria-selected="false" aria-controls="p-sld">數字滑塊<small>練思考</small></button>
 </div>
 
 <section class="panel" id="p-mem" role="tabpanel" aria-labelledby="t-mem">
@@ -174,6 +197,34 @@ footer p{margin:0 0 6px}
 <p class="msg" id="sim-msg" role="status"></p>
 </section>
 
+<section class="panel hide" id="p-whk" role="tabpanel" aria-labelledby="t-whk">
+<div class="bar"><p class="how">地鼠冒出來就打牠，但是<b>不要打到小雞</b>！30 秒內看能打幾隻。</p>
+<div class="lv" id="whk-lv"><button data-n="1100" aria-pressed="true">慢慢來</button><button data-n="800" aria-pressed="false">普通</button><button data-n="600" aria-pressed="false">快</button></div>
+<button class="go" id="whk-go">開始</button></div>
+<p class="stats"><span>分數<b id="whk-score">0</b></span><span>剩下<b id="whk-time">30</b> 秒</span><span>最佳<b id="whk-best">—</b></span></p>
+<p class="legend"><span><i style="background:#8D6E57"></i>地鼠 +1</span><span><i style="background:#F9D648"></i>小雞 −2</span></p>
+<div class="holes" id="whk-board"></div>
+<p class="msg" id="whk-msg" role="status"></p>
+</section>
+
+<section class="panel hide" id="p-mis" role="tabpanel" aria-labelledby="t-mis">
+<div class="bar"><p class="how">先記住畫面上有哪些東西，蓋起來後會少一樣，猜猜看少了什麼。一共 8 題。</p>
+<div class="lv" id="mis-lv"><button data-n="4" aria-pressed="true">4 樣</button><button data-n="6" aria-pressed="false">6 樣</button><button data-n="8" aria-pressed="false">8 樣</button></div>
+<button class="go" id="mis-go">開始</button></div>
+<p class="stats"><span>第<b id="mis-q">0</b> / 8 題</span><span>答對<b id="mis-ok">0</b></span><span>最佳<b id="mis-best">—</b></span></p>
+<div id="mis-area"><div class="cover">按「開始」</div></div>
+<p class="msg" id="mis-msg" role="status"></p>
+</section>
+
+<section class="panel hide" id="p-sld" role="tabpanel" aria-labelledby="t-sld">
+<div class="bar"><p class="how">點空格旁邊的數字就能滑過去。把 1 到 8 排回順序（空格在右下角），步數越少越厲害。</p>
+<div class="lv" id="sld-lv"><button data-n="12" aria-pressed="true">簡單</button><button data-n="30" aria-pressed="false">普通</button><button data-n="80" aria-pressed="false">挑戰</button></div>
+<button class="go" id="sld-go">重新洗牌</button></div>
+<p class="stats"><span>步數<b id="sld-moves">0</b></span><span>最佳<b id="sld-best">—</b></span></p>
+<div class="slide" id="sld-board"></div>
+<p class="msg" id="sld-msg" role="status"></p>
+</section>
+
 <p class="note"><b>老實說：</b>研究顯示電腦腦力練習能讓思考分數小幅進步，但還沒有證明能預防失智。把它當成每天好玩的動腦時間就好；想顧好大腦，最有根據的還是控制血壓、顧好聽力和視力，以及運動、飲食、練腦、多和人來往一起做。<a href="./#all">看實證地圖</a></p>
 </div></main>
 
@@ -189,7 +240,7 @@ const store={get(k){try{return JSON.parse(localStorage.getItem('gb-'+k))}catch(e
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const cheer=['太厲害了！','做得很好！','腦筋真靈光！','漂亮！'];
 /* daily record: which games were finished today, and the streak of consecutive days */
-const GAMES=[['mem','翻牌'],['num','數字'],['col','顏色'],['mkt','算錢'],['odd','找字'],['sim','亮燈']];
+const GAMES=[['mem','翻牌'],['num','數字'],['col','顏色'],['mkt','算錢'],['odd','找字'],['sim','亮燈'],['whk','地鼠'],['mis','少了誰'],['sld','滑塊']];
 const dkey=d=>`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;
 const today=dkey(new Date());const yest=(()=>{const d=new Date();d.setDate(d.getDate()-1);return dkey(d)})();
 const drawDaily=()=>{const rec=store.get('daily')||{};const done=rec.day===today?rec.games||[]:[];
@@ -203,9 +254,9 @@ const pick=a=>a[Math.floor(Math.random()*a.length)];
 const lvSel=(id,cb)=>{const el=$(id);el.onclick=e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(+b.dataset.n)};return()=>+el.querySelector('[aria-pressed=true]').dataset.n};
 
 /* tabs */
-const tabs=[['t-mem','p-mem'],['t-num','p-num'],['t-col','p-col'],['t-mkt','p-mkt'],['t-odd','p-odd'],['t-sim','p-sim']];
+const tabs=[['t-mem','p-mem'],['t-num','p-num'],['t-col','p-col'],['t-mkt','p-mkt'],['t-odd','p-odd'],['t-sim','p-sim'],['t-whk','p-whk'],['t-mis','p-mis'],['t-sld','p-sld']];
 tabs.forEach(([t,p])=>$(t).onclick=()=>{tabs.forEach(([t2,p2])=>{$(t2).setAttribute('aria-selected',t2===t);$(p2).classList.toggle('hide',p2!==p)});try{history.replaceState(null,'','#'+p.slice(2))}catch(e){}});
-const h=location.hash.slice(1);if(['num','col','mkt','odd','sim'].includes(h))$('t-'+h).click();
+const h=location.hash.slice(1);if(['num','col','mkt','odd','sim','whk','mis','sld'].includes(h))$('t-'+h).click();
 
 /* 1. memory cards */
 const SYM=[['茶','#F6D58E'],['魚','#A9D3F2'],['花','#F5B8C8'],['山','#B8DDB0'],['月','#E2D3F5'],['米','#F3E3C3'],['雨','#B9E3E0'],['竹','#CFE8A9'],['鳥','#FAD0B0'],['福','#F7C3B5']];
@@ -355,6 +406,63 @@ $('sim-pads').onclick=async e=>{const b=e.target.closest('button');if(!b||!sim.i
     $('sim-msg').innerHTML=`<b>${got>=5?pick(cheer):'再試一次！'}</b> 你記住了 ${got} 個燈的順序。${nb&&got>0?'這是你的新紀錄！':''}`;$('sim-msg').className='msg show';$('sim-go').textContent='再玩一次';return}
   sim.pos++;if(sim.pos===sim.seq.length){sim.input=false;$('sim-say').textContent='答對了！';sim.seq.push(Math.floor(Math.random()*4));setTimeout(simPlay,700)}};
 {const b=store.get('sim');$('sim-best').textContent=b?b+' 個':'—'}
+
+/* 7. whack-a-mole (don't hit the chick) */
+$('whk-board').innerHTML=[...Array(9)].map((_,i)=>`<button class="hole" data-i="${i}" aria-label="第 ${i+1} 個洞"><span class="m"></span></button>`).join('');
+let whk={};let whkT=null,whkClock=null;
+const whkLv=lvSel('whk-lv',()=>{});
+const holes=()=>[...$('whk-board').children];
+const whkPop=()=>{if(!whk.running)return;const free=holes().map((h,i)=>i).filter(i=>!holes()[i].classList.contains('up'));if(!free.length)return;
+  const i=free[Math.floor(Math.random()*free.length)];const h=holes()[i];const chick=Math.random()<.22;
+  const tok=String(Math.random());h.dataset.tok=tok;h.querySelector('.m').className='m '+(chick?'chick':'mole');h.dataset.k=chick?'c':'m';h.classList.remove('hit');h.classList.add('up');
+  setTimeout(()=>{if(h.dataset.tok!==tok)return;h.classList.remove('up');h.dataset.k=''},whk.ms*1.4);whkT=setTimeout(whkPop,whk.ms*(.55+Math.random()*.5))};
+const whkEnd=()=>{whk.running=false;clearTimeout(whkT);clearInterval(whkClock);holes().forEach(h=>{h.classList.remove('up');h.dataset.k=''});played('whk');
+  const k='whk'+whk.ms;const best=store.get(k);const nb=best==null||whk.score>best;if(nb)store.set(k,whk.score);$('whk-best').textContent=nb?whk.score:best;
+  $('whk-msg').innerHTML=`<b>${whk.score>=15?pick(cheer):'好玩吧？再來一次！'}</b> 打到 ${whk.hits} 隻地鼠${whk.chicks?`、不小心打到 ${whk.chicks} 隻小雞`:''}，得 ${whk.score} 分。${nb?'這是你的新紀錄！':''}`;$('whk-msg').className='msg show';$('whk-go').textContent='再玩一次'};
+$('whk-go').onclick=()=>{clearTimeout(whkT);clearInterval(whkClock);whk={running:true,score:0,hits:0,chicks:0,ms:whkLv(),left:30};$('whk-score').textContent=0;$('whk-time').textContent=30;$('whk-msg').className='msg';$('whk-go').textContent='重新開始';
+  whkClock=setInterval(()=>{whk.left--;$('whk-time').textContent=whk.left;if(whk.left<=0)whkEnd()},1000);whkPop()};
+$('whk-board').onpointerdown=e=>{const h=e.target.closest('.hole');if(!h||!whk.running||!h.dataset.k)return;
+  if(h.dataset.k==='m'){whk.score++;whk.hits++;beep(523)}else{whk.score-=2;whk.chicks++;beep(196)}
+  h.dataset.k='';h.classList.add('hit');$('whk-score').textContent=whk.score;const tk=h.dataset.tok;setTimeout(()=>{if(h.dataset.tok===tk)h.classList.remove('up')},120)};
+{const b=store.get('whk1100');$('whk-best').textContent=b!=null?b:'—'}
+
+/* 8. what's missing */
+const THINGS=[['雨傘','#B9E3E0'],['眼鏡','#E2D3F5'],['鑰匙','#F6D58E'],['茶壺','#B8DDB0'],['時鐘','#F5B8C8'],['帽子','#FAD0B0'],['皮鞋','#E7D7C9'],['手機','#A9D3F2'],['腳踏車','#CFE8A9'],['書本','#F3E3C3'],['椅子','#F7C3B5'],['西瓜','#C8E6C9'],['風箏','#FFE0A3'],['蘋果','#F8BBBB']];
+let mis={};
+const misLv=lvSel('mis-lv',()=>{});
+const grid=n=>`repeat(${n<=4?2:n<=6?3:4},minmax(0,1fr))`;
+const misRound=()=>{
+  if(mis.q>=8){mis.running=false;played('mis');const k='mis'+mis.n;const best=store.get(k);const nb=best==null||mis.ok>best;if(nb)store.set(k,mis.ok);$('mis-best').textContent=(nb?mis.ok:best)+' 題';
+    $('mis-area').innerHTML='<div class="cover">完成！</div>';$('mis-msg').innerHTML=`<b>${mis.ok>=6?pick(cheer):'記性不錯，再來一次！'}</b> 8 題答對 ${mis.ok} 題。${nb?'這是你的新紀錄！':''}`;$('mis-msg').className='msg show';$('mis-go').textContent='再玩一次';return}
+  mis.q++;$('mis-q').textContent=mis.q;mis.lock=true;
+  const set=shuffle([...THINGS]).slice(0,mis.n);const gone=set[Math.floor(Math.random()*set.length)];mis.ans=gone[0];
+  const show=t=>`<div class="thing" style="--c:${t[1]}">${t[0]}</div>`;
+  $('mis-area').innerHTML=`<p class="say">記住這些東西</p><div class="things" style="grid-template-columns:${grid(mis.n)}">${set.map(show).join('')}</div>`;
+  setTimeout(()=>{if(!mis.running)return;$('mis-area').innerHTML='<div class="cover">蓋起來囉…</div>';
+    setTimeout(()=>{if(!mis.running)return;const left=shuffle(set.filter(t=>t!==gone));const opts=shuffle([gone,...shuffle(THINGS.filter(t=>!set.includes(t))).slice(0,3)]);
+      $('mis-area').innerHTML=`<p class="say">少了哪一個？</p><div class="things" style="grid-template-columns:${grid(mis.n)}">${left.map(show).join('')}</div><div class="opts">${opts.map(t=>`<button data-v="${t[0]}">${t[0]}</button>`).join('')}</div>`;mis.lock=false;try{$('mis-area').querySelector('.opts').scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}},900)},1800+mis.n*450)};
+$('mis-go').onclick=()=>{mis={q:0,ok:0,n:misLv(),running:true};$('mis-ok').textContent=0;$('mis-msg').className='msg';$('mis-go').textContent='重新開始';misRound()};
+$('mis-area').onclick=e=>{const b=e.target.closest('.opts button');if(!b||mis.lock||!mis.running)return;mis.lock=true;const right=b.dataset.v===mis.ans;
+  if(right){mis.ok++;$('mis-ok').textContent=mis.ok;b.classList.add('right')}else{b.classList.add('wrong');$('mis-area').querySelector(`[data-v="${mis.ans}"]`).classList.add('right')}
+  setTimeout(misRound,right?700:1500)};
+{const b=store.get('mis4');$('mis-best').textContent=b!=null?b+' 題':'—'}
+
+/* 9. sliding number puzzle (3x3) */
+let sld={};
+const sldLv=lvSel('sld-lv',()=>sldNew());
+const sldDraw=()=>{$('sld-board').innerHTML=sld.t.map((v,i)=>v?`<button data-i="${i}" class="${sld.done?'ok':''}">${v}</button>`:`<button class="blank" data-i="${i}" aria-label="空格" disabled></button>`).join('');$('sld-moves').textContent=sld.moves};
+const nb4=i=>[i-3,i+3,i%3?i-1:-1,i%3<2?i+1:-1].filter(j=>j>=0&&j<9);
+const sldNew=()=>{const n=sldLv();let t=[1,2,3,4,5,6,7,8,0],e=8,prev=-1;
+  for(let k=0;k<n;k++){const c=nb4(e).filter(j=>j!==prev);const j=c[Math.floor(Math.random()*c.length)];[t[e],t[j]]=[t[j],t[e]];prev=e;e=j}
+  if(t.join()==='1,2,3,4,5,6,7,8,0')return sldNew();
+  sld={t,moves:0,done:false,n};$('sld-msg').className='msg';sldDraw();const b=store.get('sld'+n);$('sld-best').textContent=b?b+' 步':'—'};
+$('sld-go').onclick=sldNew;
+$('sld-board').onclick=e=>{const b=e.target.closest('button');if(!b||sld.done||b.classList.contains('blank'))return;const i=+b.dataset.i;const e0=sld.t.indexOf(0);
+  if(!nb4(e0).includes(i))return;[sld.t[e0],sld.t[i]]=[sld.t[i],sld.t[e0]];sld.moves++;
+  if(sld.t.join()==='1,2,3,4,5,6,7,8,0'){sld.done=true;played('sld');const k='sld'+sld.n;const best=store.get(k);const nbst=!best||sld.moves<best;if(nbst)store.set(k,sld.moves);$('sld-best').textContent=(nbst?sld.moves:best)+' 步';
+    $('sld-msg').innerHTML=`<b>${pick(cheer)}</b> 用 ${sld.moves} 步排好了。${nbst?'這是你的新紀錄！':`你的最佳是 ${best} 步。`}`;$('sld-msg').className='msg show'}
+  sldDraw()};
+sldNew();
 }
 </script>
 </body>
