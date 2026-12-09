@@ -109,7 +109,7 @@ import shutil, html as H, datetime
 shutil.copyfile(os.path.join(SITE, 'games.html'), os.path.join(ROOT, 'evidence', 'games.html'))
 
 # ---- Search-engine pages: one static page per study, plus sitemap.xml ----
-BASE = 'https://ck5227.github.io/dementia-shorts/evidence/'
+BASE = 'https://ck5227.github.io/dementia/'
 VMAP = {'可能有害': ('⚠', 't5'), '沒有幫助': ('✕', 't4'), '還不確定': ('△', 't3'), '好像有幫助': ('○', 't2'), '有幫助': ('◎', 't1')}
 KINDZ = {'new': '最新研究', 'classic': '經典研究', 'court': '爭議醫學法庭', 'brief': '文獻速報', 'landmark': '經典研究（網站整理）'}
 tpl = open(os.path.join(SITE, 'study.html'), encoding='utf-8').read()

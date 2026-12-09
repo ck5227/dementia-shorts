@@ -85,5 +85,5 @@
 
 ## 說明欄附上實證地圖連結（每集都要）
 youtube_description 的免責聲明那一行之前，加一行：
-`完整整理與更多研究：https://ck5227.github.io/dementia-shorts/evidence/s/NAME.html`（NAME 換成這集的檔名，例如 2026-12-10 或 2026-12-10-court）。
+`完整整理與更多研究：https://ck5227.github.io/dementia/s/NAME.html`（NAME 換成這集的檔名，例如 2026-12-10 或 2026-12-10-court）。
 這一頁會在影片上傳成功、實證地圖重建後自動出現；這個連結能讓 Google 找到網站。
