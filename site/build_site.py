@@ -103,4 +103,6 @@ data = json.dumps({"updated": max(s['date'] for s in out), "studies": out, "fron
 html = open(os.path.join(SITE, 'template.html'), encoding='utf-8').read().replace('__DATA__', data)
 os.makedirs(os.path.join(ROOT, 'evidence'), exist_ok=True)
 open(os.path.join(ROOT, 'evidence', 'index.html'), 'w', encoding='utf-8').write(html)
+import shutil
+shutil.copyfile(os.path.join(SITE, 'games.html'), os.path.join(ROOT, 'evidence', 'games.html'))
 print(f'evidence/index.html: {len(out)} studies ({sum(1 for x in out if x["kind"] in ("brief","landmark"))} site-only), updated {max(s["date"] for s in out)}')
