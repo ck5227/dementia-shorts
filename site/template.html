@@ -76,6 +76,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .tops .str{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;border:1px solid currentColor;border-radius:999px;padding:1px 10px;margin-bottom:10px;width:max-content}
 .tops p{margin:0 0 12px;font-size:15.5px;line-height:1.75;flex:1}
 .tops article:first-child p{color:#E9E7E3}
+.tops .todo3{flex:0 0 auto;font-size:15px;border-top:1px solid var(--line);padding-top:10px;margin-top:-2px}
+.tops .todo3 b{display:block;font-size:13.5px;letter-spacing:.08em;margin-bottom:2px}
+.tops article:first-child .todo3{border-top-color:#3A3936;color:#fff}
 .tops .refs{display:flex;flex-wrap:wrap;gap:6px}
 .tops .refs button{font:inherit;font-size:13.5px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer;opacity:.85}
 .tops .refs button:hover{opacity:1}
@@ -262,7 +265,7 @@ document.getElementById('map').innerHTML=h;
 document.getElementById('mlist').innerHTML=[...V].reverse().map(([v,sy,,m])=>{const it=S.filter(s=>s.verdict===v).sort((a,b)=>b.stars-a.stars);return `<div class="mgroup${v==='可能有害'?' harm':''}"><h3>${sy} ${v}<small>${m} · ${it.length} 項</small></h3><div class="pins">${it.length?it.map(s=>pin(s,1)).join(''):'<span class="empty" style="padding:0;font-size:14px">目前沒有</span>'}</div></div>`}).join('');
 {
 const byId0=Object.fromEntries(S.map(s=>[s.id,s]));
-document.getElementById('top3').innerHTML=(D.top||[]).length?`<h2>目前證據最強的方向</h2><div class="tops">${D.top.map((t,i)=>`<article><span class="no">第 ${i+1}</span><h3>${esc(t.title)}</h3><span class="str">${esc(t.strength)}</span><p>${esc(t.plain)}</p><div class="refs">${t.ids.filter(x=>byId0[x]).map(x=>`<button class="go" data-id="${esc(x)}">${esc(byId0[x].chip)}</button>`).join('')}</div></article>`).join('')}</div>`:'';
+document.getElementById('top3').innerHTML=(D.top||[]).length?`<h2>目前證據最強的方向</h2><div class="tops">${D.top.map((t,i)=>`<article><span class="no">第 ${i+1}</span><h3>${esc(t.title)}</h3><span class="str">${esc(t.strength)}</span><p>${esc(t.plain)}</p>${t.todo?`<p class="todo3"><b>你可以這樣做</b>${esc(t.todo)}</p>`:''}<div class="refs">${t.ids.filter(x=>byId0[x]).map(x=>`<button class="go" data-id="${esc(x)}">${esc(byId0[x].chip)}</button>`).join('')}</div></article>`).join('')}</div>`:'';
 }
 {
 const byId=Object.fromEntries(S.map(s=>[s.id,s]));
