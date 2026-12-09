@@ -83,6 +83,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .tops .refs button{font:inherit;font-size:13.5px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer;opacity:.85}
 .tops .refs button:hover{opacity:1}
 @media(max-width:820px){.tops{grid-template-columns:minmax(0,1fr)}}
+.gamecta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:14px;padding:18px 22px;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--text)}
+.gamecta>span:first-child{flex:1 1 280px;color:var(--muted);font-size:15.5px}
+.gamecta b{display:block;color:var(--text);font-size:18px;letter-spacing:.04em}
+.gamecta:hover .btn{background:#3A3936}
 .maph{font-size:19px;letter-spacing:.05em;margin:40px 0 0}
 .maph+.tray{margin-top:14px}
 .vcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
@@ -184,7 +188,7 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 <body>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"><i></i></span><span>顧好大腦 · 實證地圖<small>失智預防，看證據說話</small></span></a>
-<nav class="nav" aria-label="主要導覽"><a class="hide-sm" href="#all">全部研究</a><a class="hide-sm" href="#drugs">新藥前線</a><a class="hide-sm" href="#how">怎麼看</a><a class="out" href="https://ck5227.github.io/your-doctor-site/">你的醫生</a></nav>
+<nav class="nav" aria-label="主要導覽"><a class="hide-sm" href="#all">全部研究</a><a class="hide-sm" href="#drugs">新藥前線</a><a class="hide-sm" href="#how">怎麼看</a><a href="games.html">動腦遊戲</a><a class="out" href="https://ck5227.github.io/your-doctor-site/">你的醫生</a></nav>
 </div></header>
 
 <section class="hero" id="top"><div class="wrap">
@@ -193,6 +197,7 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 <p class="lead">常聽到的方法，我們都拿去和真正的研究對質。先看證據最強的三個方向，再看完整的「值得做」和「別為了防失智去吃」；想深入，下面的地圖和每一項研究都有完整說明。</p>
 <section class="top3" id="top3" aria-label="目前證據最強的方向"></section>
 <div class="verdict-box" id="proven"></div>
+<a class="gamecta" href="games.html"><span><b>每天動動腦，玩一下</b>記憶翻牌、數字找找看、顏色字，大字大按鈕，和孫子一起比賽也很好玩。</span><span class="btn">開始玩</span></a>
 <h2 class="maph">實證地圖：每個說法的判決</h2>
 <div class="tray" aria-label="實證地圖"><div class="map" id="map"></div></div>
 <div class="mlist" id="mlist"></div>

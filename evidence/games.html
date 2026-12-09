@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="顧好大腦動腦遊戲：記憶翻牌、數字找找看、顏色字。大字大按鈕，長輩也好上手。">
+<title>顧好大腦動腦遊戲</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, encouraging game room for elders; same monochrome warm-grey world as 實證地圖
+   IDEA a tabletop of three classic paper games: memory cards, number hunt, colour words
+   PICTURE the live game board itself, large, right under a modest title
+   COLOUR off-white #FAFAF8, white cards, ink #1C1B19; game colours only where the game needs them
+   TYPE Noto Sans TC, 900 titles, very large numerals and characters on the boards
+   LAYOUT title, game tabs, then the board full width; phone: same order, board fills the width */
+:root{--bg:#FAFAF8;--surface:#FFFFFF;--soft:#F2F1EE;--soft-2:#E9E7E3;--text:#191917;--muted:#64625D;--faint:#8F8C86;--line:#E4E2DD;--ink:#1C1B19;--ok:#2E7D32;--bad:#C62828;--radius:16px;--shadow:0 0 0 1px rgba(25,25,23,.02),0 1px 1px rgba(25,25,23,.03),0 2px 4px rgba(25,25,23,.03),0 8px 20px -6px rgba(25,25,23,.06);--focus:0 0 0 2px #FFFFFF,0 0 0 4px #191917;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:18px;line-height:1.7;letter-spacing:.01em;-webkit-font-smoothing:antialiased;overflow-x:clip;font-variant-numeric:tabular-nums}
+a{color:var(--text);text-decoration-color:#C4C1BA;text-underline-offset:4px}
+button{font-family:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:none;box-shadow:var(--focus);border-radius:10px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.site-header{background:rgba(250,250,248,.92);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--text);text-decoration:none;letter-spacing:.08em;line-height:1.25}
+.brand-dot{width:28px;height:28px;border-radius:9px;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand-dot i{width:12px;height:12px;border:2.5px solid #fff;border-radius:50%}
+.brand small{display:block;font-weight:400;font-size:11.5px;color:var(--muted);letter-spacing:.12em;margin-top:2px}
+.back{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+main{padding:36px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);font-weight:900;letter-spacing:.02em;line-height:1.25;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 22px;max-width:36em}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.tabs button{min-height:64px;border:1px solid var(--line);background:var(--surface);border-radius:14px;font-size:18px;font-weight:700;letter-spacing:.06em;color:var(--text);cursor:pointer;box-shadow:var(--shadow);line-height:1.3;padding:8px}
+.tabs button small{display:block;font-weight:400;font-size:13px;color:var(--faint);letter-spacing:.04em}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tabs button[aria-selected=true] small{color:#C9C6BF}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:16px}
+.bar .how{flex:1 1 260px;margin:0;color:var(--muted);font-size:16.5px}
+.lv{display:flex;gap:6px}
+.lv button{min-height:48px;min-width:64px;padding:0 14px;border:1px solid var(--line);background:#fff;border-radius:999px;font-size:16px;cursor:pointer;color:var(--text)}
+.lv button[aria-pressed=true]{background:var(--soft-2);border-color:var(--ink);font-weight:700}
+.go{min-height:52px;padding:0 24px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:18px;font-weight:700;letter-spacing:.1em;cursor:pointer}
+.go:hover{background:#3A3936}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:16px;color:var(--muted);margin:0 0 14px}
+.stats b{color:var(--text);font-size:22px;font-weight:800;margin-left:4px}
+.board{display:grid;gap:10px;margin:0 auto;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.card{aspect-ratio:3/4;border:0;border-radius:14px;cursor:pointer;font-size:clamp(30px,7vw,54px);font-weight:900;color:#fff;background:var(--ink);display:grid;place-items:center;transition:transform .25s,background .25s;box-shadow:inset 0 0 0 4px rgba(255,255,255,.08)}
+.card.back-face{background:repeating-linear-gradient(45deg,#2B2A27 0 10px,#1C1B19 10px 20px)}
+.card.open{transform:rotateY(0);color:var(--text);background:var(--c)}
+.card.done{opacity:.35;cursor:default}
+.num{aspect-ratio:1;border:1px solid #D6D3CD;border-radius:14px;background:#fff;font-size:clamp(26px,6.5vw,44px);font-weight:800;color:var(--text);cursor:pointer}
+.num.hit{background:var(--soft-2);color:var(--faint);border-color:var(--line)}
+.num.miss{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.stroop{display:grid;place-items:center;min-height:190px;border-radius:18px;background:var(--soft);margin-bottom:14px;font-size:clamp(72px,18vw,120px);font-weight:900;line-height:1}
+.cbtns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cbtns button{min-height:72px;border-radius:14px;border:3px solid var(--c);background:#fff;font-size:24px;font-weight:800;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px}
+.cbtns button i{width:26px;height:26px;border-radius:50%;background:var(--c);flex:none}
+.flash-ok{box-shadow:0 0 0 4px var(--ok) inset}
+.flash-bad{box-shadow:0 0 0 4px var(--bad) inset}
+.msg{margin:16px 0 0;padding:16px 18px;border-radius:14px;background:var(--soft);font-size:18px;display:none}
+.msg.show{display:block}
+.msg b{font-size:22px}
+.note{margin-top:22px;font-size:15.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;box-shadow:inset 4px 0 0 var(--ink),var(--shadow)}
+.note b{color:var(--text)}
+.hide{display:none!important}
+footer{background:var(--ink);color:#B9B6AF;padding:32px 0 40px;font-size:14px}
+footer a{color:#F2F1EE}
+footer p{margin:0 0 6px}
+@media(max-width:560px){.tabs button{font-size:16px;min-height:60px}.panel{padding:14px}.bar .how{font-size:15.5px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.num.miss{animation:none}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="./"><span class="brand-dot" aria-hidden="true"><i></i></span><span>顧好大腦 · 動腦遊戲<small>每天玩幾分鐘，動動腦</small></span></a>
+<a class="back" href="./">回實證地圖</a>
+</div></header>
+
+<main><div class="wrap">
+<h1>每天動動腦，玩一下</h1>
+<p class="lead">三個簡單的小遊戲，練記性、專注和反應。可以自己玩，也很適合和孫子一起比賽。</p>
+
+<div class="tabs" role="tablist">
+<button role="tab" id="t-mem" aria-selected="true" aria-controls="p-mem">記憶翻牌<small>練記性</small></button>
+<button role="tab" id="t-num" aria-selected="false" aria-controls="p-num">數字找找看<small>練專注</small></button>
+<button role="tab" id="t-col" aria-selected="false" aria-controls="p-col">顏色字<small>練反應</small></button>
+</div>
+
+<section class="panel" id="p-mem" role="tabpanel" aria-labelledby="t-mem">
+<div class="bar"><p class="how">翻開兩張牌，一樣就留著。把全部配對完成，步數越少越厲害。</p>
+<div class="lv" id="mem-lv"><button data-n="6" aria-pressed="true">簡單</button><button data-n="8" aria-pressed="false">普通</button><button data-n="10" aria-pressed="false">挑戰</button></div>
+<button class="go" id="mem-go">重新開始</button></div>
+<p class="stats"><span>步數<b id="mem-moves">0</b></span><span>配對<b id="mem-pairs">0</b></span><span>最佳<b id="mem-best">—</b></span></p>
+<div class="board" id="mem-board"></div>
+<p class="msg" id="mem-msg" role="status"></p>
+</section>
+
+<section class="panel hide" id="p-num" role="tabpanel" aria-labelledby="t-num">
+<div class="bar"><p class="how">從 1 開始，照順序一個一個點下去，越快越好。</p>
+<div class="lv" id="num-lv"><button data-n="3" aria-pressed="true">1–9</button><button data-n="4" aria-pressed="false">1–16</button><button data-n="5" aria-pressed="false">1–25</button></div>
+<button class="go" id="num-go">開始</button></div>
+<p class="stats"><span>下一個<b id="num-next">1</b></span><span>時間<b id="num-time">0.0</b> 秒</span><span>最佳<b id="num-best">—</b></span></p>
+<div class="board" id="num-board"></div>
+<p class="msg" id="num-msg" role="status"></p>
+</section>
+
+<section class="panel hide" id="p-col" role="tabpanel" aria-labelledby="t-col">
+<div class="bar"><p class="how">看字的<b>顏色</b>，不要看字寫什麼。字是藍色的，就按「藍」。一共 20 題。</p>
+<div class="lv" id="col-lv"><button data-n="0" aria-pressed="true">簡單</button><button data-n="1" aria-pressed="false">挑戰</button></div>
+<button class="go" id="col-go">開始</button></div>
+<p class="stats"><span>第<b id="col-q">0</b> / 20 題</span><span>答對<b id="col-ok">0</b></span><span>最佳<b id="col-best">—</b></span></p>
+<div class="stroop" id="col-word" aria-live="polite"><span style="font-size:22px;font-weight:500;color:var(--muted)">按「開始」</span></div>
+<div class="cbtns" id="col-btns"></div>
+<p class="msg" id="col-msg" role="status"></p>
+</section>
+
+<p class="note"><b>老實說：</b>研究顯示電腦腦力練習能讓思考分數小幅進步，但還沒有證明能預防失智。把它當成每天好玩的動腦時間就好；想顧好大腦，最有根據的還是控制血壓、顧好聽力和視力，以及運動、飲食、練腦、多和人來往一起做。<a href="./#all">看實證地圖</a></p>
+</div></main>
+
+<footer><div class="wrap">
+<p>顧好大腦 · 實證地圖的動腦遊戲。成績只存在這台裝置上，不會上傳。</p>
+<p><a href="./">回實證地圖</a> · <a href="https://ck5227.github.io/your-doctor-site/">你的醫生</a></p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const store={get(k){try{return JSON.parse(localStorage.getItem('gb-'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('gb-'+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const cheer=['太厲害了！','做得很好！','腦筋真靈光！','漂亮！'];
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const lvSel=(id,cb)=>{const el=$(id);el.onclick=e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(+b.dataset.n)};return()=>+el.querySelector('[aria-pressed=true]').dataset.n};
+
+/* tabs */
+const tabs=[['t-mem','p-mem'],['t-num','p-num'],['t-col','p-col']];
+tabs.forEach(([t,p])=>$(t).onclick=()=>{tabs.forEach(([t2,p2])=>{$(t2).setAttribute('aria-selected',t2===t);$(p2).classList.toggle('hide',p2!==p)});try{history.replaceState(null,'','#'+p.slice(2))}catch(e){}});
+const h=location.hash.slice(1);if(['num','col'].includes(h))$('t-'+h).click();
+
+/* 1. memory cards */
+const SYM=[['茶','#F6D58E'],['魚','#A9D3F2'],['花','#F5B8C8'],['山','#B8DDB0'],['月','#E2D3F5'],['米','#F3E3C3'],['雨','#B9E3E0'],['竹','#CFE8A9'],['鳥','#FAD0B0'],['福','#F7C3B5']];
+let mem={};
+const memNew=()=>{
+  const n=memLv();const cards=shuffle([...SYM.slice(0,n),...SYM.slice(0,n)].map((s,i)=>({s:s[0],c:s[1],k:s[0]})));
+  mem={cards,open:[],moves:0,pairs:0,n,lock:false};
+  const cols=n<=6?4:n<=8?4:5;
+  const b=$('mem-board');b.style.gridTemplateColumns=`repeat(${cols},minmax(0,1fr))`;b.style.maxWidth=cols===4?'560px':'680px';
+  b.innerHTML=cards.map((c,i)=>`<button class="card back-face" data-i="${i}" aria-label="第 ${i+1} 張牌，蓋著"></button>`).join('');
+  $('mem-moves').textContent=0;$('mem-pairs').textContent=`0/${n}`;$('mem-msg').className='msg';
+  const best=store.get('mem'+n);$('mem-best').textContent=best?best+' 步':'—';
+};
+const memLv=lvSel('mem-lv',()=>memNew());
+$('mem-go').onclick=memNew;
+$('mem-board').onclick=e=>{
+  const el=e.target.closest('.card');if(!el||mem.lock)return;const i=+el.dataset.i,c=mem.cards[i];
+  if(c.done||mem.open.includes(i))return;
+  el.classList.remove('back-face');el.classList.add('open');el.style.setProperty('--c',c.c);el.textContent=c.s;el.setAttribute('aria-label',`第 ${i+1} 張牌：${c.s}`);
+  mem.open.push(i);
+  if(mem.open.length<2)return;
+  mem.moves++;$('mem-moves').textContent=mem.moves;
+  const [a,b]=mem.open;const els=$('mem-board').children;
+  if(mem.cards[a].k===mem.cards[b].k){
+    mem.cards[a].done=mem.cards[b].done=true;mem.open=[];mem.pairs++;$('mem-pairs').textContent=`${mem.pairs}/${mem.n}`;
+    setTimeout(()=>{els[a].classList.add('done');els[b].classList.add('done')},350);
+    if(mem.pairs===mem.n){const best=store.get('mem'+mem.n);const nb=!best||mem.moves<best;if(nb)store.set('mem'+mem.n,mem.moves);
+      $('mem-best').textContent=(nb?mem.moves:best)+' 步';
+      $('mem-msg').innerHTML=`<b>${pick(cheer)}</b> 用了 ${mem.moves} 步配完 ${mem.n} 對。${nb?'這是你的新紀錄！':`你的最佳是 ${best} 步。`}`;$('mem-msg').className='msg show'}
+  }else{
+    mem.lock=true;
+    setTimeout(()=>{[a,b].forEach(j=>{els[j].className='card back-face';els[j].textContent='';els[j].setAttribute('aria-label',`第 ${j+1} 張牌，蓋著`)});mem.open=[];mem.lock=false},900);
+  }
+};
+memNew();
+
+/* 2. number hunt */
+let num={};let numTimer=null;
+const numDraw=(started)=>{
+  const n=numLv();const total=n*n;const order=shuffle([...Array(total)].map((_,i)=>i+1));
+  num={n,total,next:1,t0:0,running:false};
+  const b=$('num-board');b.style.gridTemplateColumns=`repeat(${n},minmax(0,1fr))`;b.style.maxWidth=n===3?'420px':n===4?'520px':'600px';
+  b.innerHTML=order.map(v=>`<button class="num" data-v="${v}" ${started?'':'disabled'}>${started?v:''}</button>`).join('');
+  $('num-next').textContent=1;$('num-time').textContent='0.0';$('num-msg').className='msg';
+  const best=store.get('num'+n);$('num-best').textContent=best?best.toFixed(1)+' 秒':'—';
+};
+const numLv=lvSel('num-lv',()=>{clearInterval(numTimer);numDraw(false);$('num-go').textContent='開始'});
+$('num-go').onclick=()=>{clearInterval(numTimer);numDraw(true);num.running=true;num.t0=performance.now();$('num-go').textContent='重新開始';
+  numTimer=setInterval(()=>{$('num-time').textContent=((performance.now()-num.t0)/1000).toFixed(1)},100)};
+$('num-board').onclick=e=>{
+  const el=e.target.closest('.num');if(!el||!num.running)return;const v=+el.dataset.v;
+  if(v===num.next){el.classList.add('hit');el.disabled=true;num.next++;$('num-next').textContent=num.next<=num.total?num.next:'完成';
+    if(num.next>num.total){clearInterval(numTimer);num.running=false;const t=(performance.now()-num.t0)/1000;$('num-time').textContent=t.toFixed(1);
+      const best=store.get('num'+num.n);const nb=!best||t<best;if(nb)store.set('num'+num.n,t);$('num-best').textContent=(nb?t:best).toFixed(1)+' 秒';
+      $('num-msg').innerHTML=`<b>${pick(cheer)}</b> 找完 1 到 ${num.total} 用了 ${t.toFixed(1)} 秒。${nb?'這是你的新紀錄！':`你的最佳是 ${best.toFixed(1)} 秒。`}`;$('num-msg').className='msg show';$('num-go').textContent='再玩一次'}
+  }else{el.classList.remove('miss');void el.offsetWidth;el.classList.add('miss')}
+};
+numDraw(false);
+
+/* 3. colour words (Stroop) */
+const COL=[['紅','#D32F2F'],['藍','#1565C0'],['綠','#2E7D32'],['黃','#E0A800']];
+let col={};
+$('col-btns').innerHTML=COL.map(([n,c],i)=>`<button data-i="${i}" style="--c:${c}" disabled><i></i>${n}</button>`).join('');
+const colLv=lvSel('col-lv',()=>{});
+const colNext=()=>{
+  if(col.q>=20){col.running=false;$('col-btns').querySelectorAll('button').forEach(b=>b.disabled=true);
+    const avg=(col.rt/20).toFixed(2);const k='col'+col.lv;const best=store.get(k);const score=col.ok*100-Math.round(col.rt/20*10);const nb=!best||score>best.score;
+    if(nb)store.set(k,{score,ok:col.ok,avg});const b2=nb?{ok:col.ok,avg}:best;$('col-best').textContent=`${b2.ok} 題`;
+    $('col-word').className='stroop';$('col-word').innerHTML='<span style="font-size:24px;font-weight:700;color:var(--text)">完成！</span>';
+    $('col-msg').innerHTML=`<b>${col.ok>=17?pick(cheer):'不錯喔，再試一次！'}</b> 20 題答對 ${col.ok} 題，平均每題 ${avg} 秒。${nb?'這是你的新紀錄！':''}`;$('col-msg').className='msg show';$('col-go').textContent='再玩一次';return}
+  col.q++;$('col-q').textContent=col.q;
+  const w=Math.floor(Math.random()*4);let c=Math.floor(Math.random()*4);
+  if(col.lv===0&&Math.random()<.4)c=w; /* easy: some words match their colour */
+  if(col.lv===1&&c===w)c=(w+1+Math.floor(Math.random()*3))%4;
+  col.ans=c;col.t=performance.now();
+  const el=$('col-word');el.className='stroop';el.textContent=COL[w][0];el.style.color=COL[c][1];
+};
+$('col-go').onclick=()=>{col={q:0,ok:0,rt:0,lv:colLv(),running:true};$('col-ok').textContent=0;$('col-msg').className='msg';
+  $('col-btns').querySelectorAll('button').forEach(b=>b.disabled=false);$('col-go').textContent='重新開始';colNext()};
+$('col-btns').onclick=e=>{
+  const b=e.target.closest('button');if(!b||!col.running)return;const i=+b.dataset.i;
+  col.rt+=(performance.now()-col.t)/1000;const right=i===col.ans;if(right){col.ok++;$('col-ok').textContent=col.ok}
+  const el=$('col-word');el.classList.add(right?'flash-ok':'flash-bad');
+  col.running=false;setTimeout(()=>{col.running=true;colNext()},right?250:600);
+};
+{const best=store.get('col0');$('col-best').textContent=best?best.ok+' 題':'—'}
+}
+</script>
+</body>
+</html>
