@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="顧好大腦動腦遊戲：記憶翻牌、數字找找看、顏色字。大字大按鈕，長輩也好上手。">
+<meta name="description" content="顧好大腦動腦遊戲：記憶翻牌、數字找找看、顏色字、菜市場算一算、找不一樣的字、跟著亮燈。大字大按鈕，長輩也好上手。">
 <title>顧好大腦動腦遊戲</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@ main{padding:36px 0 64px}
 h1{font-size:clamp(30px,4.6vw,44px);font-weight:900;letter-spacing:.02em;line-height:1.25;margin:0 0 8px}
 .lead{color:var(--muted);margin:0 0 22px;max-width:36em}
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
-.tabs button{min-height:64px;border:1px solid var(--line);background:var(--surface);border-radius:14px;font-size:18px;font-weight:700;letter-spacing:.06em;color:var(--text);cursor:pointer;box-shadow:var(--shadow);line-height:1.3;padding:8px}
+.tabs button{min-height:60px;border:1px solid var(--line);background:var(--surface);border-radius:14px;font-size:18px;font-weight:700;letter-spacing:.06em;color:var(--text);cursor:pointer;box-shadow:var(--shadow);line-height:1.3;padding:8px}
 .tabs button small{display:block;font-weight:400;font-size:13px;color:var(--faint);letter-spacing:.04em}
 .tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tabs button[aria-selected=true] small{color:#C9C6BF}
@@ -68,10 +68,33 @@ h1{font-size:clamp(30px,4.6vw,44px);font-weight:900;letter-spacing:.02em;line-he
 .note{margin-top:22px;font-size:15.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;box-shadow:inset 4px 0 0 var(--ink),var(--shadow)}
 .note b{color:var(--text)}
 .hide{display:none!important}
+.daily{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:14px 18px;margin:0 0 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.daily .streak{font-size:16px;color:var(--muted)}
+.daily .streak b{font-size:30px;font-weight:900;color:var(--text);margin:0 4px}
+.daily ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.daily li{font-size:14px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--faint)}
+.daily li.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.daily li.on::before{content:"✓ "}
+.q{font-size:clamp(22px,4.6vw,30px);font-weight:800;line-height:1.5;margin:0 0 14px}
+.basket{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.basket span{background:var(--soft);border-radius:12px;padding:8px 14px;font-size:20px;font-weight:700}
+.basket span small{font-weight:500;color:var(--muted);margin-left:6px;font-size:17px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts button{min-height:72px;border-radius:14px;border:1px solid #D6D3CD;background:#fff;font-size:28px;font-weight:800;color:var(--text);cursor:pointer}
+.opts button.right{background:#E8F3E9;border-color:var(--ok);color:var(--ok)}
+.opts button.wrong{background:#FBEDEC;border-color:var(--bad);color:var(--bad)}
+.chars button{aspect-ratio:1;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:clamp(22px,5.4vw,40px);font-weight:700;color:var(--text);cursor:pointer;padding:0}
+.chars button.found{background:#E8F3E9;border-color:var(--ok);color:var(--ok)}
+.chars button.miss{animation:shake .35s}
+.pads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:460px;margin:0 auto}
+.pads button{aspect-ratio:1;border-radius:22px;border:0;background:var(--c);opacity:.32;cursor:pointer;font-size:24px;font-weight:800;color:#fff;transition:opacity .12s,transform .12s}
+.pads button.lit{opacity:1;transform:scale(1.04)}
+.pads button:disabled{cursor:default}
+.say{text-align:center;font-size:20px;font-weight:700;margin:0 0 12px;min-height:34px}
 footer{background:var(--ink);color:#B9B6AF;padding:32px 0 40px;font-size:14px}
 footer a{color:#F2F1EE}
 footer p{margin:0 0 6px}
-@media(max-width:560px){.tabs button{font-size:16px;min-height:60px}.panel{padding:14px}.bar .how{font-size:15.5px}}
+@media(max-width:560px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{font-size:16px;min-height:60px}.panel{padding:14px}.bar .how{font-size:15.5px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.num.miss{animation:none}}
 </style>
 </head>
@@ -83,12 +106,16 @@ footer p{margin:0 0 6px}
 
 <main><div class="wrap">
 <h1>每天動動腦，玩一下</h1>
-<p class="lead">三個簡單的小遊戲，練記性、專注和反應。可以自己玩，也很適合和孫子一起比賽。</p>
+<p class="lead">六個簡單的小遊戲，練記性、專注、反應和心算。可以自己玩，也很適合和孫子一起比賽。</p>
 
+<div class="daily" id="daily"><span class="streak">已經連續玩<b id="streak">0</b>天</span><ul id="today"></ul></div>
 <div class="tabs" role="tablist">
 <button role="tab" id="t-mem" aria-selected="true" aria-controls="p-mem">記憶翻牌<small>練記性</small></button>
 <button role="tab" id="t-num" aria-selected="false" aria-controls="p-num">數字找找看<small>練專注</small></button>
 <button role="tab" id="t-col" aria-selected="false" aria-controls="p-col">顏色字<small>練反應</small></button>
+<button role="tab" id="t-mkt" aria-selected="false" aria-controls="p-mkt">菜市場算一算<small>練心算</small></button>
+<button role="tab" id="t-odd" aria-selected="false" aria-controls="p-odd">找不一樣的字<small>練眼力</small></button>
+<button role="tab" id="t-sim" aria-selected="false" aria-controls="p-sim">跟著亮燈<small>練記憶</small></button>
 </div>
 
 <section class="panel" id="p-mem" role="tabpanel" aria-labelledby="t-mem">
@@ -119,6 +146,34 @@ footer p{margin:0 0 6px}
 <p class="msg" id="col-msg" role="status"></p>
 </section>
 
+<section class="panel hide" id="p-mkt" role="tabpanel" aria-labelledby="t-mkt">
+<div class="bar"><p class="how">去菜市場買菜，算算看總共多少錢、要找多少錢。一共 10 題。</p>
+<div class="lv" id="mkt-lv"><button data-n="0" aria-pressed="true">算總共</button><button data-n="1" aria-pressed="false">算找錢</button></div>
+<button class="go" id="mkt-go">開始</button></div>
+<p class="stats"><span>第<b id="mkt-q">0</b> / 10 題</span><span>答對<b id="mkt-ok">0</b></span><span>最佳<b id="mkt-best">—</b></span></p>
+<div id="mkt-area"><p class="q" style="color:var(--muted);font-weight:500;font-size:20px">按「開始」去買菜</p></div>
+<p class="msg" id="mkt-msg" role="status"></p>
+</section>
+
+<section class="panel hide" id="p-odd" role="tabpanel" aria-labelledby="t-odd">
+<div class="bar"><p class="how">一整片字裡，有一個字長得不一樣，找到就點它。一共 8 題，越快越好。</p>
+<div class="lv" id="odd-lv"><button data-n="4" aria-pressed="true">簡單</button><button data-n="6" aria-pressed="false">普通</button><button data-n="8" aria-pressed="false">挑戰</button></div>
+<button class="go" id="odd-go">開始</button></div>
+<p class="stats"><span>第<b id="odd-q">0</b> / 8 題</span><span>時間<b id="odd-time">0.0</b> 秒</span><span>最佳<b id="odd-best">—</b></span></p>
+<div class="board chars" id="odd-board"></div>
+<p class="msg" id="odd-msg" role="status"></p>
+</section>
+
+<section class="panel hide" id="p-sim" role="tabpanel" aria-labelledby="t-sim">
+<div class="bar"><p class="how">看燈亮的順序，再照同樣的順序按一次。每過一關就多一個燈。</p>
+<div class="lv" id="sim-lv"><button data-n="900" aria-pressed="true">慢慢來</button><button data-n="600" aria-pressed="false">快一點</button></div>
+<button class="go" id="sim-go">開始</button></div>
+<p class="stats"><span>目前<b id="sim-len">0</b> 個</span><span>最佳<b id="sim-best">—</b></span></p>
+<p class="say" id="sim-say" aria-live="polite">按「開始」</p>
+<div class="pads" id="sim-pads"></div>
+<p class="msg" id="sim-msg" role="status"></p>
+</section>
+
 <p class="note"><b>老實說：</b>研究顯示電腦腦力練習能讓思考分數小幅進步，但還沒有證明能預防失智。把它當成每天好玩的動腦時間就好；想顧好大腦，最有根據的還是控制血壓、顧好聽力和視力，以及運動、飲食、練腦、多和人來往一起做。<a href="./#all">看實證地圖</a></p>
 </div></main>
 
@@ -133,13 +188,24 @@ const $=id=>document.getElementById(id);
 const store={get(k){try{return JSON.parse(localStorage.getItem('gb-'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('gb-'+k,JSON.stringify(v))}catch(e){}}};
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const cheer=['太厲害了！','做得很好！','腦筋真靈光！','漂亮！'];
+/* daily record: which games were finished today, and the streak of consecutive days */
+const GAMES=[['mem','翻牌'],['num','數字'],['col','顏色'],['mkt','算錢'],['odd','找字'],['sim','亮燈']];
+const dkey=d=>`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;
+const today=dkey(new Date());const yest=(()=>{const d=new Date();d.setDate(d.getDate()-1);return dkey(d)})();
+const drawDaily=()=>{const rec=store.get('daily')||{};const done=rec.day===today?rec.games||[]:[];
+  let st=store.get('streak')||{n:0,last:''};const n=st.last===today||st.last===yest?st.n:0;
+  document.getElementById('streak').textContent=n;
+  document.getElementById('today').innerHTML=GAMES.map(([k,l])=>`<li class="${done.includes(k)?'on':''}">${l}</li>`).join('');};
+const played=k=>{let rec=store.get('daily')||{};if(rec.day!==today)rec={day:today,games:[]};if(!rec.games.includes(k))rec.games.push(k);store.set('daily',rec);
+  let st=store.get('streak')||{n:0,last:''};if(st.last!==today){st={n:st.last===yest?st.n+1:1,last:today};store.set('streak',st)}drawDaily();};
+drawDaily();
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const lvSel=(id,cb)=>{const el=$(id);el.onclick=e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(+b.dataset.n)};return()=>+el.querySelector('[aria-pressed=true]').dataset.n};
 
 /* tabs */
-const tabs=[['t-mem','p-mem'],['t-num','p-num'],['t-col','p-col']];
+const tabs=[['t-mem','p-mem'],['t-num','p-num'],['t-col','p-col'],['t-mkt','p-mkt'],['t-odd','p-odd'],['t-sim','p-sim']];
 tabs.forEach(([t,p])=>$(t).onclick=()=>{tabs.forEach(([t2,p2])=>{$(t2).setAttribute('aria-selected',t2===t);$(p2).classList.toggle('hide',p2!==p)});try{history.replaceState(null,'','#'+p.slice(2))}catch(e){}});
-const h=location.hash.slice(1);if(['num','col'].includes(h))$('t-'+h).click();
+const h=location.hash.slice(1);if(['num','col','mkt','odd','sim'].includes(h))$('t-'+h).click();
 
 /* 1. memory cards */
 const SYM=[['茶','#F6D58E'],['魚','#A9D3F2'],['花','#F5B8C8'],['山','#B8DDB0'],['月','#E2D3F5'],['米','#F3E3C3'],['雨','#B9E3E0'],['竹','#CFE8A9'],['鳥','#FAD0B0'],['福','#F7C3B5']];
@@ -168,7 +234,7 @@ $('mem-board').onclick=e=>{
     setTimeout(()=>{els[a].classList.add('done');els[b].classList.add('done')},350);
     if(mem.pairs===mem.n){const best=store.get('mem'+mem.n);const nb=!best||mem.moves<best;if(nb)store.set('mem'+mem.n,mem.moves);
       $('mem-best').textContent=(nb?mem.moves:best)+' 步';
-      $('mem-msg').innerHTML=`<b>${pick(cheer)}</b> 用了 ${mem.moves} 步配完 ${mem.n} 對。${nb?'這是你的新紀錄！':`你的最佳是 ${best} 步。`}`;$('mem-msg').className='msg show'}
+      played('mem');$('mem-msg').innerHTML=`<b>${pick(cheer)}</b> 用了 ${mem.moves} 步配完 ${mem.n} 對。${nb?'這是你的新紀錄！':`你的最佳是 ${best} 步。`}`;$('mem-msg').className='msg show'}
   }else{
     mem.lock=true;
     setTimeout(()=>{[a,b].forEach(j=>{els[j].className='card back-face';els[j].textContent='';els[j].setAttribute('aria-label',`第 ${j+1} 張牌，蓋著`)});mem.open=[];mem.lock=false},900);
@@ -194,7 +260,7 @@ $('num-board').onclick=e=>{
   if(v===num.next){el.classList.add('hit');el.disabled=true;num.next++;$('num-next').textContent=num.next<=num.total?num.next:'完成';
     if(num.next>num.total){clearInterval(numTimer);num.running=false;const t=(performance.now()-num.t0)/1000;$('num-time').textContent=t.toFixed(1);
       const best=store.get('num'+num.n);const nb=!best||t<best;if(nb)store.set('num'+num.n,t);$('num-best').textContent=(nb?t:best).toFixed(1)+' 秒';
-      $('num-msg').innerHTML=`<b>${pick(cheer)}</b> 找完 1 到 ${num.total} 用了 ${t.toFixed(1)} 秒。${nb?'這是你的新紀錄！':`你的最佳是 ${best.toFixed(1)} 秒。`}`;$('num-msg').className='msg show';$('num-go').textContent='再玩一次'}
+      played('num');$('num-msg').innerHTML=`<b>${pick(cheer)}</b> 找完 1 到 ${num.total} 用了 ${t.toFixed(1)} 秒。${nb?'這是你的新紀錄！':`你的最佳是 ${best.toFixed(1)} 秒。`}`;$('num-msg').className='msg show';$('num-go').textContent='再玩一次'}
   }else{el.classList.remove('miss');void el.offsetWidth;el.classList.add('miss')}
 };
 numDraw(false);
@@ -209,7 +275,7 @@ const colNext=()=>{
     const avg=(col.rt/20).toFixed(2);const k='col'+col.lv;const best=store.get(k);const score=col.ok*100-Math.round(col.rt/20*10);const nb=!best||score>best.score;
     if(nb)store.set(k,{score,ok:col.ok,avg});const b2=nb?{ok:col.ok,avg}:best;$('col-best').textContent=`${b2.ok} 題`;
     $('col-word').className='stroop';$('col-word').innerHTML='<span style="font-size:24px;font-weight:700;color:var(--text)">完成！</span>';
-    $('col-msg').innerHTML=`<b>${col.ok>=17?pick(cheer):'不錯喔，再試一次！'}</b> 20 題答對 ${col.ok} 題，平均每題 ${avg} 秒。${nb?'這是你的新紀錄！':''}`;$('col-msg').className='msg show';$('col-go').textContent='再玩一次';return}
+    played('col');$('col-msg').innerHTML=`<b>${col.ok>=17?pick(cheer):'不錯喔，再試一次！'}</b> 20 題答對 ${col.ok} 題，平均每題 ${avg} 秒。${nb?'這是你的新紀錄！':''}`;$('col-msg').className='msg show';$('col-go').textContent='再玩一次';return}
   col.q++;$('col-q').textContent=col.q;
   const w=Math.floor(Math.random()*4);let c=Math.floor(Math.random()*4);
   if(col.lv===0&&Math.random()<.4)c=w; /* easy: some words match their colour */
@@ -226,6 +292,69 @@ $('col-btns').onclick=e=>{
   col.running=false;setTimeout(()=>{col.running=true;colNext()},right?250:600);
 };
 {const best=store.get('col0');$('col-best').textContent=best?best.ok+' 題':'—'}
+
+/* 4. market maths */
+const ITEMS=[['高麗菜','顆',45],['雞蛋','盒',65],['豆腐','塊',25],['香蕉','把',40],['地瓜','斤',30],['虱目魚','尾',120],['豬肉','斤',160],['蔥','把',20],['番茄','斤',55],['青江菜','把',25],['蘋果','顆',35],['鮮奶','瓶',90],['饅頭','個',15],['豆漿','瓶',30]];
+let mkt={};
+const mktLv=lvSel('mkt-lv',()=>{});
+const mktNext=()=>{
+  if(mkt.q>=10){mkt.running=false;played('mkt');const k='mkt'+mkt.lv;const best=store.get(k);const nb=best==null||mkt.ok>best;if(nb)store.set(k,mkt.ok);
+    $('mkt-best').textContent=(nb?mkt.ok:best)+' 題';$('mkt-area').innerHTML='<p class="q">買完菜了！</p>';
+    $('mkt-msg').innerHTML=`<b>${mkt.ok>=8?pick(cheer):'不錯喔，再買一次！'}</b> 10 題答對 ${mkt.ok} 題。${nb?'這是你的新紀錄！':''}`;$('mkt-msg').className='msg show';$('mkt-go').textContent='再玩一次';return}
+  mkt.q++;$('mkt-q').textContent=mkt.q;
+  const n=mkt.lv?2+Math.floor(Math.random()*2):2;const pickd=shuffle([...ITEMS]).slice(0,n);
+  const total=pickd.reduce((a,b)=>a+b[2],0);let pay=0,ans=total,q;
+  if(mkt.lv){pay=[100,200,500,1000].find(v=>v>total);ans=pay-total;q=`總共 ${total} 元，你付 ${pay} 元，要找多少錢？`}else q='總共多少錢？';
+  const set=new Set([ans]);const near=[5,10,15,20,25,30];while(set.size<4){const d=near[Math.floor(Math.random()*near.length)]*(Math.random()<.5?-1:1);if(ans+d>0)set.add(ans+d)}
+  mkt.ans=ans;mkt.lock=false;
+  $('mkt-area').innerHTML=`<div class="basket">${pickd.map(([a,u,p])=>`<span>${a}<small>${p} 元／${u}</small></span>`).join('')}</div><p class="q">${q}</p><div class="opts">${shuffle([...set]).map(v=>`<button data-v="${v}">${v} 元</button>`).join('')}</div>`;
+};
+$('mkt-go').onclick=()=>{mkt={q:0,ok:0,lv:mktLv(),running:true};$('mkt-ok').textContent=0;$('mkt-msg').className='msg';$('mkt-go').textContent='重新開始';mktNext()};
+$('mkt-area').onclick=e=>{const b=e.target.closest('.opts button');if(!b||!mkt.running||mkt.lock)return;mkt.lock=true;
+  const right=+b.dataset.v===mkt.ans;if(right){mkt.ok++;$('mkt-ok').textContent=mkt.ok;b.classList.add('right')}else{b.classList.add('wrong');$('mkt-area').querySelector(`[data-v="${mkt.ans}"]`).classList.add('right')}
+  setTimeout(mktNext,right?600:1400)};
+{const best=store.get('mkt0');$('mkt-best').textContent=best!=null?best+' 題':'—'}
+
+/* 5. odd one out (look-alike characters) */
+const PAIRS0=[['大','太'],['王','玉'],['白','百'],['木','本'],['問','間'],['天','夫'],['田','由'],['牛','午'],['今','令'],['休','体']];
+const PAIRS1=[['日','曰'],['未','末'],['己','已'],['土','士'],['人','入'],['刀','力'],['千','干'],['鳥','烏']];
+let odd={};let oddTimer=null;
+const oddLv=lvSel('odd-lv',()=>{clearInterval(oddTimer);odd.running=false;$('odd-board').innerHTML='';$('odd-go').textContent='開始';const b=store.get('odd'+oddLv());$('odd-best').textContent=b?b.toFixed(1)+' 秒':'—'});
+const oddRound=()=>{
+  if(odd.q>=8){clearInterval(oddTimer);odd.running=false;played('odd');const t=(performance.now()-odd.t0)/1000;$('odd-time').textContent=t.toFixed(1);
+    const k='odd'+odd.n;const best=store.get(k);const nb=!best||t<best;if(nb)store.set(k,t);$('odd-best').textContent=(nb?t:best).toFixed(1)+' 秒';
+    $('odd-msg').innerHTML=`<b>${pick(cheer)}</b> 8 題找完，用了 ${t.toFixed(1)} 秒。${nb?'這是你的新紀錄！':`你的最佳是 ${best.toFixed(1)} 秒。`}`;$('odd-msg').className='msg show';$('odd-go').textContent='再玩一次';return}
+  odd.q++;$('odd-q').textContent=odd.q;
+  const [a,b]=odd.pool[odd.order[odd.q-1]];const flip=Math.random()<.5;const base=flip?b:a,diff=flip?a:b;
+  const n=odd.n,total=n*n;odd.target=Math.floor(Math.random()*total);
+  const el=$('odd-board');el.style.gridTemplateColumns=`repeat(${n},minmax(0,1fr))`;el.style.maxWidth=n===4?'420px':n===6?'560px':'640px';
+  el.innerHTML=[...Array(total)].map((_,i)=>`<button data-i="${i}">${i===odd.target?diff:base}</button>`).join('');
+};
+$('odd-go').onclick=()=>{clearInterval(oddTimer);{const n=oddLv();const pool=n===4?PAIRS0:n===6?[...shuffle([...PAIRS0]).slice(0,5),...shuffle([...PAIRS1]).slice(0,3)]:PAIRS1;odd={q:0,n,pool,running:true,t0:performance.now(),order:shuffle([...pool.keys()]).slice(0,8)}}$('odd-msg').className='msg';$('odd-go').textContent='重新開始';
+  oddTimer=setInterval(()=>{$('odd-time').textContent=((performance.now()-odd.t0)/1000).toFixed(1)},100);oddRound()};
+$('odd-board').onclick=e=>{const b=e.target.closest('button');if(!b||!odd.running)return;
+  if(+b.dataset.i===odd.target){b.classList.add('found');odd.running=false;setTimeout(()=>{odd.running=true;oddRound()},350)}
+  else{b.classList.remove('miss');void b.offsetWidth;b.classList.add('miss')}};
+{const b=store.get('odd4');$('odd-best').textContent=b?b.toFixed(1)+' 秒':'—'}
+
+/* 6. follow the lights (Simon) */
+const PADS=[['紅','#D32F2F',330],['藍','#1565C0',392],['綠','#2E7D32',494],['黃','#E0A800',587]];
+$('sim-pads').innerHTML=PADS.map(([n,c],i)=>`<button data-i="${i}" style="--c:${c}" disabled aria-label="${n}">${n}</button>`).join('');
+let ac=null;const beep=f=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.18,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.35);o.start();o.stop(ac.currentTime+.36)}catch(e){}};
+let sim={};
+const simLv=lvSel('sim-lv',()=>{});
+const pads=()=>[...$('sim-pads').children];
+const flash=(i,ms)=>new Promise(r=>{const b=pads()[i];b.classList.add('lit');beep(PADS[i][2]);setTimeout(()=>{b.classList.remove('lit');setTimeout(r,ms*.35)},ms*.65)});
+const simPlay=async()=>{sim.input=false;pads().forEach(b=>b.disabled=true);$('sim-say').textContent='看好喔…';$('sim-len').textContent=sim.seq.length;
+  await new Promise(r=>setTimeout(r,600));for(const i of sim.seq){if(sim.stop)return;await flash(i,sim.ms)}
+  sim.pos=0;sim.input=true;pads().forEach(b=>b.disabled=false);$('sim-say').textContent='換你按！'};
+$('sim-go').onclick=()=>{if(sim.seq)sim.stop=true;sim={seq:[Math.floor(Math.random()*4)],ms:simLv(),stop:false};$('sim-msg').className='msg';$('sim-go').textContent='重新開始';setTimeout(()=>{sim.stop=false;simPlay()},50)};
+$('sim-pads').onclick=async e=>{const b=e.target.closest('button');if(!b||!sim.input)return;const i=+b.dataset.i;b.classList.add('lit');beep(PADS[i][2]);setTimeout(()=>b.classList.remove('lit'),220);
+  if(i!==sim.seq[sim.pos]){sim.input=false;pads().forEach(x=>x.disabled=true);played('sim');const got=sim.seq.length-1;const best=store.get('sim')||0;const nb=got>best;if(nb)store.set('sim',got);
+    $('sim-best').textContent=Math.max(got,best)+' 個';$('sim-say').textContent='按錯了！';
+    $('sim-msg').innerHTML=`<b>${got>=5?pick(cheer):'再試一次！'}</b> 你記住了 ${got} 個燈的順序。${nb&&got>0?'這是你的新紀錄！':''}`;$('sim-msg').className='msg show';$('sim-go').textContent='再玩一次';return}
+  sim.pos++;if(sim.pos===sim.seq.length){sim.input=false;$('sim-say').textContent='答對了！';sim.seq.push(Math.floor(Math.random()*4));setTimeout(simPlay,700)}};
+{const b=store.get('sim');$('sim-best').textContent=b?b+' 個':'—'}
 }
 </script>
 </body>
