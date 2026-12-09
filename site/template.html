@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="失智預防實證地圖：常聽到的防失智方法，依研究證據判決與可信度排好。繁體中文衛教，不能取代醫師診斷。">
-<title>顧好大腦實證地圖</title>
+<meta name="description" content="想預防失智，哪些方法真的有效？控制血壓、助聽器、運動、銀杏、魚油、B群、阿斯匹靈…常聽到的方法都拿去和研究對質，用白話標出判決與可信度。醫師整理的繁體中文衛教。">
+<title>預防失智哪些方法有效？顧好大腦實證地圖</title>
+<link rel="canonical" href="https://ck5227.github.io/dementia-shorts/evidence/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="顧好大腦 · 實證地圖">
+<meta property="og:title" content="預防失智哪些方法有效？顧好大腦實證地圖">
+<meta property="og:description" content="常聽到的防失智方法，依研究證據判決與可信度排好：值得做的、別為了防失智去吃的，一目了然。">
+<meta property="og:url" content="https://ck5227.github.io/dementia-shorts/evidence/">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalWebPage","name":"顧好大腦 · 實證地圖","headline":"預防失智哪些方法有效？","url":"https://ck5227.github.io/dementia-shorts/evidence/","inLanguage":"zh-TW","about":{"@type":"MedicalCondition","name":"失智症"},"audience":{"@type":"PeopleAudience","audienceType":"長輩與照顧者"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -170,6 +179,9 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 .box ul{list-style:none;padding:0;margin:0}
 .box li{display:grid;grid-template-columns:8.4em minmax(0,1fr);gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
 .box li:last-child{border-bottom:0}
+.idx{margin-top:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px}
+.idx ul{columns:2 320px;column-gap:32px;margin:6px 0 14px;padding-left:18px;font-size:15px}
+.idx li{break-inside:avoid;margin:0 0 6px}
 .xlink{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:40px;padding:18px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
 .xlink p{margin:0;flex:1 1 260px}
 .btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;padding:0 22px;border-radius:12px;background:var(--ink);color:#fff;min-height:48px;letter-spacing:.1em;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
@@ -233,6 +245,7 @@ summary{cursor:pointer;font-weight:700;font-size:15px;letter-spacing:.04em;paddi
 <div class="box"><h3>可信度</h3><ul id="scale"></ul></div>
 </div>
 <p class="note">「只看到有關」的研究（追蹤很多人、沒有分組比較）不能證明是它造成的，所以星星通常比較少。本站內容由 AI 協助整理並經獨立查核，不是逐頁由醫師簽核；就醫決定請和你的醫師討論。</p>
+<details class="idx"><summary>所有研究的單篇網頁（依日期）</summary><ul>__INDEX__</ul></details>
 <div class="xlink"><p><b>記性變差、常忘東忘西？</b>先看看該不該就醫、醫師會考慮哪些原因。</p><a class="btn" href="https://ck5227.github.io/your-doctor-site/symptom.html?slug=memory-loss">看「記憶力變差」</a></div>
 </section>
 </div></main>
@@ -303,7 +316,7 @@ const card=s=>{const i=vi(s.verdict),ct=s.kind==='court';return `<article class=
 <div class="g2"><div><h4>${ct?'被告主張':'誰、多少人'}</h4><p>${esc(s.who)}</p><h4>${ct?'呈堂證據':'做了什麼'}</h4><p>${esc(s.how)}</p></div><div><h4>要注意</h4><ul>${s.caveats.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
 ${s.pro?`<details><summary>給醫療專業人員：原始數字與證據等級</summary><div class="pro">${esc(s.pro)}</div></details>`:''}
 </details>
-<div class="src"><span>出處：${esc(s.source)}</span>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">看 1 分鐘影片</a>`:''}${s.link?`<a href="${esc(s.link)}" target="_blank" rel="noopener">原始論文</a>`:''}</div>
+<div class="src"><span>出處：${esc(s.source)}</span><a href="s/${esc(s.id)}.html">單篇網頁</a>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">看 1 分鐘影片</a>`:''}${s.link?`<a href="${esc(s.link)}" target="_blank" rel="noopener">原始論文</a>`:''}</div>
 </article>`};
 const render=()=>{
   const q=document.getElementById('q').value.trim().toLowerCase();

@@ -100,9 +100,54 @@ for x in out:
 
 F = json.load(open(os.path.join(SITE, 'frontier.json'), encoding='utf-8'))
 data = json.dumps({"updated": max(s['date'] for s in out), "studies": out, "frontier": F, "top": META.get("top", []), "do": META.get("do", []), "skip": META.get("skip", [])}, ensure_ascii=False).replace('</', '<\\/')
-html = open(os.path.join(SITE, 'template.html'), encoding='utf-8').read().replace('__DATA__', data)
+import html as _h
+index = ''.join(f'<li><a href="s/{x["id"]}.html">{_h.escape(x["title"])}</a>（{x["verdict"]}）</li>' for x in sorted(out, key=lambda z: z['date'], reverse=True))
+html = open(os.path.join(SITE, 'template.html'), encoding='utf-8').read().replace('__DATA__', data).replace('__INDEX__', index)
 os.makedirs(os.path.join(ROOT, 'evidence'), exist_ok=True)
 open(os.path.join(ROOT, 'evidence', 'index.html'), 'w', encoding='utf-8').write(html)
-import shutil
+import shutil, html as H, datetime
 shutil.copyfile(os.path.join(SITE, 'games.html'), os.path.join(ROOT, 'evidence', 'games.html'))
+
+# ---- Search-engine pages: one static page per study, plus sitemap.xml ----
+BASE = 'https://ck5227.github.io/dementia-shorts/evidence/'
+VMAP = {'可能有害': ('⚠', 't5'), '沒有幫助': ('✕', 't4'), '還不確定': ('△', 't3'), '好像有幫助': ('○', 't2'), '有幫助': ('◎', 't1')}
+KINDZ = {'new': '最新研究', 'classic': '經典研究', 'court': '爭議醫學法庭', 'brief': '文獻速報', 'landmark': '經典研究（網站整理）'}
+tpl = open(os.path.join(SITE, 'study.html'), encoding='utf-8').read()
+sdir = os.path.join(ROOT, 'evidence', 's')
+shutil.rmtree(sdir, ignore_errors=True)
+os.makedirs(sdir)
+e = H.escape
+for x in out:
+    url = f'{BASE}s/{x["id"]}.html'
+    desc = f'判決：{x["verdict"]}（可信度 {x["stars"]}/5 星）。{x["summary"]}'[:150]
+    sym, cls = VMAP.get(x['verdict'], ('△', 't3'))
+    court = x['kind'] == 'court'
+    links = ''.join(f'<a href="{e(u)}" rel="noopener">{t}</a>' for u, t in ((x.get('url'), '看 1 分鐘影片'), (x.get('link'), '原始論文')) if u)
+    ld = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": x['title'], "headline": x['title'],
+          "description": desc, "url": url, "inLanguage": "zh-TW", "datePublished": x['date'], "dateModified": x['date'],
+          "audience": {"@type": "PeopleAudience", "audienceType": "長輩與照顧者"},
+          "isPartOf": {"@type": "WebSite", "name": "顧好大腦 · 實證地圖", "url": BASE},
+          "about": {"@type": "MedicalCondition", "name": "失智症"}}
+    if x.get('url'):
+        ld["video"] = {"@type": "VideoObject", "name": x['title'], "url": x['url']}
+    page = (tpl.replace('{{TITLE}}', e(x['title'])).replace('{{DESC}}', e(desc)).replace('{{URL}}', url)
+            .replace('{{JSONLD}}', json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
+            .replace('{{TOPIC}}', e(x['topic'])).replace('{{VCLASS}}', cls).replace('{{VSYM}}', sym)
+            .replace('{{VERDICT}}', e(x['verdict'])).replace('{{STARS}}', str(x['stars']))
+            .replace('{{STARSTR}}', '★' * x['stars'] + '☆' * (5 - x['stars']))
+            .replace('{{KIND}}', KINDZ.get(x['kind'], '')).replace('{{DATE}}', e(x['date']))
+            .replace('{{SUMMARY}}', e(x['summary'])).replace('{{TODO}}', e(x['todo']))
+            .replace('{{WHO_H}}', '被告主張' if court else '誰、多少人').replace('{{WHO}}', e(x['who']))
+            .replace('{{HOW_H}}', '呈堂證據' if court else '做了什麼').replace('{{HOW}}', e(x['how']))
+            .replace('{{CAVEATS}}', ''.join(f'<li>{e(c)}</li>' for c in x['caveats']))
+            .replace('{{PRO}}', f'<h2>給醫療專業人員</h2><div class="pro">{e(x["pro"])}</div>' if x.get('pro') else '')
+            .replace('{{SOURCE}}', e(x['source'])).replace('{{LINKS}}', links))
+    open(os.path.join(sdir, f'{x["id"]}.html'), 'w', encoding='utf-8').write(page)
+
+today = datetime.date.today().isoformat()
+urls = [(BASE, today, '1.0'), (BASE + 'games.html', today, '0.6')] + [(f'{BASE}s/{x["id"]}.html', x['date'], '0.8') for x in out]
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+sm += [f'<url><loc>{u}</loc><lastmod>{d}</lastmod><priority>{p}</priority></url>' for u, d, p in urls]
+sm.append('</urlset>')
+open(os.path.join(ROOT, 'evidence', 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(sm) + '\n')
 print(f'evidence/index.html: {len(out)} studies ({sum(1 for x in out if x["kind"] in ("brief","landmark"))} site-only), updated {max(s["date"] for s in out)}')
