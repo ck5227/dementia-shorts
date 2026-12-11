@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "series": "court",
+  "court_episode": 12,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "沒有糖尿病，吃二甲雙胍能抗老、防失智嗎？",
+  "title_en": "Can Metformin Slow Aging and Prevent Dementia in People Without Diabetes?",
+  "youtube_title": "爭議醫學法庭｜沒糖尿病吃二甲雙胍，能抗老防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "沒有糖尿病，吃降血糖藥「二甲雙胍」（英文 metformin，很多糖尿病人每天在吃的藥）能抗老、防失智嗎？判決：還不確定（證據很少）。美國 2,280 位血糖偏高的人，當年抽籤分三組：一組吃二甲雙胍、一組先吃假藥、一組改變飲食和運動（約 3 年後公布分組，吃藥組繼續吃、假藥組停掉）；十多年後測記性和反應，三組分數幾乎一樣。同一批人追蹤二十多年的新報告（還沒給其他專家檢查過）看到吃藥組失智好像比較少，但得失智的人很少，還不能下結論；而且這些人後來七成得了糖尿病。這個說法的證據：★☆☆☆☆（很少）。\n你可以做：這是降血糖藥，別自己買來吃，先問醫師，尤其正在吃其他藥的人；65 歲以上、腎不好、常喝酒、要做打顯影劑的檢查（像電腦斷層）或手術的人更要小心。血壓高就照醫師的方法控制好（有研究支持）。\n\n【給醫療專業人員 For professionals】\n被告主張：metformin（二甲雙胍）有抗發炎、類似熱量限制的作用，部分動物研究顯示可延壽（結果不一致）；有人主張沒有糖尿病也可服用以抗老、預防失智。\n證據 1｜Luchsinger JA, Diabetes Care 2017;40(7):958-965（DPP/DPPOS，隨機分配後長期追蹤，美國）：2,280 位糖耐量異常、過重者（生活型態 749、metformin 776、安慰劑 755），於隨機分配後約 12 年與 14 年（DPPOS 第 8、10 年）測認知，評估時平均約 63 歲。蒙眼的藥物／安慰劑階段於 2001 年 7 月結束（約 3 年），其後 metformin 組開放標示續用、安慰劑組停用；作者將本分析定位為觀察性；第 8 年 51.8% 已發生糖尿病。metformin 組平均暴露 8.72 年（安慰劑組 1.43 年）。SEVLT、DSST、流暢度與綜合 z 分數三組皆無差異（綜合 z 第 8 年 P=0.86、第 10 年 P=0.99）；累積 metformin 年數與認知無關（P=0.76）。限制：無基線認知、認知非原主要結果、未以失智為結果。經費 NIDDK 等 NIH；DPP 另有 Bristol-Myers Squibb、Parke-Davis 經費，Lipha（Merck-Santé）提供藥物。DOI 10.2337/dc16-2376\n證據 1b｜Wander PL, Luchsinger JA 等（DPP Research Group），medRxiv 2026-08-07，DOI 10.64898/2026.08.05.26359234（預印本，未經同儕審查）：隨機分配後 22–24 年（2022–2024）對 1,483 人（中位年齡 74 歲）判定失智／MCI。三組整體分布無顯著差異（p=0.45；校正後 0.34、0.31）。失智：metformin vs 安慰劑 OR 0.40（0.17–0.97）、vs 生活型態 OR 0.38（0.16–0.89），未校正多重比較，失智病例少。SEVLT β=0.58（0.09–1.1），d=0.1；DSST 軌跡無差異；與失憶型 MCI 無關。metformin 暴露：metformin 組 15.5 年、安慰劑組（試驗外）4.5 年；72% 已發生糖尿病（安慰劑 75%、metformin 68%）。作者結論：需要更長追蹤與更多失智病例確認。經費 NIA U19 AG078558、NIDDK 等；Merck KGaA 提供 DPPOS 藥物。\n證據 2｜Luchsinger JA, J Alzheimers Dis 2016;51(2):501-514（先導 RCT，雙盲，美國單中心）：80 位失憶型 MCI、過重、無治療中糖尿病者（後期放寬為 HbA1c ≤6.9% 且未用藥者可納入）（平均約 65 歲），metformin 最多 2 g/日 12 個月。主要結果 SRT 總回憶：摘要 9.7 vs 5.3 字（p=0.02），Table 3 為 9.5 vs 5.4（p=0.05），文中數字不一致；另一主要結果 ADAS-Cog 無差異（p=0.34）；FDG-PET、血漿 Aβ42 無差異。7.5% 因腸胃症狀無法耐受，僅 10% 達最高劑量。NIA、ADDF 經費；藥物由 Merck Santé 提供。DOI 10.3233/JAD-150493\n證據 3｜觀察性研究（僅糖尿病人）：Zhang J-H, Front Neurosci 2022（摘要稱 28 篇觀察性研究）：失智未校正 HR 0.64（0.59–0.69），校正後 HR 0.90（0.84–0.96）；阿茲海默症校正後 HR 1.10（0.95–1.28）。DOI 10.3389/fnins.2022.984559。Kato S, Diabetes Obes Metab 2026;28(1):256-264（網絡統合分析，67 篇、約 409 萬人，多為資料庫研究）：metformin 與失智風險無顯著關聯。DOI 10.1111/dom.70182\n進行中：MAP（NCT04098666，失憶型 MCI）、MET-FINGER（生活型態 ± metformin）尚無結果；目前沒有已完成、以失智發生為預先設定主要結果、且經同儕審查的 metformin 隨機試驗。\n安全性：美國仿單加框警語為乳酸中毒（危險因子含腎功能不全、65 歲以上、顯影劑檢查、手術、大量飲酒、肝功能不全）；eGFR < 30 禁用；常見腹瀉、噁心。DPPOS 中每多用 1 年 B12 缺乏 OR 1.13（1.06–1.20）（Aroda VR, J Clin Endocrinol Metab 2016, DOI 10.1210/jc.2015-3754）。\n\n證據等級 GRADE（本頻道評估「沒有糖尿病的人吃二甲雙胍能抗老、防失智」）：極低 Very low → 1 星。理由：沒有以失智為結果的完成試驗（間接性）；最大隨機試驗認知無差異，且無基線認知（間接性）；MCI 試驗僅 80 人、結果不一致（不精確、偏誤風險）；2026 年 DPPOS 預印本失智 OR 0.40，但未經審查、病例少、未校正多重比較、整體分布不顯著，且七成已發生糖尿病（不精確、間接性）；正面關聯只見於糖尿病人的觀察性研究，校正後大幅縮小（干擾、不一致）。\n\nIn a US trial, 2,280 adults with high blood sugar had been assigned to metformin, placebo, or a lifestyle program; 12–14 years later, memory and speed scores were about the same across groups (Diabetes Care 2017). A newer, not-yet-peer-reviewed analysis at 22–24 years hinted at less dementia with metformin, but cases were few (medRxiv 2026). A pilot trial in 80 people with mild memory problems had mixed results (J Alzheimers Dis 2016). No completed trial has shown that metformin prevents dementia.\n\n來源 Source:\nLuchsinger JA, et al. Diabetes Care. 2017;40(7):958-965. DOI 10.2337/dc16-2376\nWander PL, et al. medRxiv. 2026 (preprint). DOI 10.64898/2026.08.05.26359234\nLuchsinger JA, et al. J Alzheimers Dis. 2016;51(2):501-514. DOI 10.3233/JAD-150493\nZhang J-H, et al. Front Neurosci. 2022;16:984559. DOI 10.3389/fnins.2022.984559\nKato S, et al. Diabetes Obes Metab. 2026;28(1):256-264. DOI 10.1111/dom.70182\nAroda VR, et al. J Clin Endocrinol Metab. 2016;101(4):1754-1761. DOI 10.1210/jc.2015-3754\nmetformin（二甲雙胍）美國 FDA 核准仿單（DailyMed，setid 4a0166c7-7097-4e4a-9036-6c9a60d08fc6）\n替代做法（高血壓者把血壓控制好）：Williamson JD, JAMA 2019;321(6):553-561（SPRINT MIND，9,361 人），DOI 10.1001/jama.2018.21442：強化降壓組失智 HR 0.83（0.67–1.04，未達顯著），輕度認知障礙 HR 0.81（0.69–0.95）。He J, Nat Med 2025（中國農村群集隨機試驗 33,995 人、48 個月），DOI 10.1038/s41591-025-03616-8：強化降壓組失智約少 15%。\n\n完整整理與更多研究：https://ck5227.github.io/dementia/s/2026-12-11-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #二甲雙胍 #Metformin #抗老 #失智預防 #阿茲海默症 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "二甲雙胍",
+    "Metformin",
+    "抗老",
+    "長壽藥",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "降血糖藥",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "吃二甲雙胍抗老",
+  "web_topic": "抗老療法",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "降血糖藥二甲雙胍\n沒糖尿病也吃\n能抗老、防失智？",
+      "en": "Can metformin, a diabetes drug,\nslow aging and prevent dementia\nin people without diabetes?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "網傳：糖尿病老藥\n能抗發炎、延長壽命\n沒糖尿病也吃來防失智",
+      "en": "Claim: an old diabetes drug\nfights inflammation, adds years\nso non-diabetics take it too",
+      "secs": 7
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "美國 2,280 人血糖偏高\n抽籤分吃藥、假藥等三組\n十多年後測記性",
+      "en": "2,280 US adults, high blood\nsugar, 3 groups: drug, fake pill\nMemory tested 12 years later",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：還不確定",
+      "bars_title": "十多年後的記性、反應測驗",
+      "zh": "吃藥組和假藥組\n記性分數幾乎一樣\n防失智還沒被證實",
+      "en": "12 years on: memory and speed\nscores about the same\nDementia prevention: unproven",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "意外發現 A surprise",
+      "bars_title": "二十多年後的新分析（還要再研究）",
+      "zh": "吃藥組得失智\n好像比較少\n得病的人少，專家還沒檢查",
+      "en": "22+ years on: maybe less\ndementia with the drug\nFew cases; not yet checked",
+      "secs": 8
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 常拉肚子、想吐\n• 吃久可能缺維生素B12\n• 腎不好、常喝酒更危險",
+      "en": "• Upset stomach, diarrhea\n• May lower vitamin B12\n• Kidney disease, alcohol: risky",
+      "secs": 8
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 1,
+      "zh": "別自己買來吃，先問醫師\n血壓高，聽醫師的控制好\n這點有研究支持",
+      "en": "Ask a doctor before taking it\nHigh blood pressure? Treat it\nThat one has research behind it",
+      "source": "Diabetes Care 2017 · medRxiv 2026",
+      "secs": 9
+    }
+  ]
+}
