@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-12",
  "items": [
   {
    "id": "ono-2020",
@@ -136,6 +136,27 @@
    "sources": [
     "https://www.neurologylive.com/view/mevidalen-misses-primary-endpoint-phase-2-alzheimer-trial",
     "https://ctv.veeva.com/study/a-study-of-mevidalen-ly3154207-in-participants-with-alzheimers-disease"
+   ]
+  },
+  {
+   "id": "vy7523",
+   "name": "VY7523（Voyager，打點滴）",
+   "target": "tau（抗體，想擋住 tau 壞蛋白在腦中擴散）",
+   "stage": "第 1 期（登錄為第 1/2 期），已停止開發",
+   "status": "failed",
+   "headline": "安全性沒問題，但腦部 tau 壞蛋白的累積沒有變慢，公司停止開發",
+   "plain": "每個月打一次點滴的抗體，想擋住一種叫 tau 的壞蛋白。這是只有 56 位早期病人的小型試驗，主要是看安不安全。結果沒有看到明顯的安全問題，脊髓液（從腰部抽的水）裡的一種 tau 少了 7 成以上；但用腦部掃描看，tau 壞蛋白累積的速度沒有變慢，所以公司決定不再開發。公司這次沒有公布記性方面的結果。",
+   "facts": [
+    "第 1 期多次遞增劑量試驗，隨機雙盲、和假藥比較，56 位早期阿茲海默症（輕度認知障礙或輕度失智）病人，分 3 個劑量組，每月靜脈輸注（低劑量組最多 6 個月、最高劑量組最多 12 個月；登錄 NCT06874621）；2026 年 12 月 10 日公布初步結果",
+    "主要安全性終點達成：耐受性良好，沒有觀察到 ARIA（類澱粉蛋白相關影像異常），也沒有抗藥抗體",
+    "脊髓液中含微管結合區的 tau（MTBR-tau）下降超過 70%；但關鍵次要終點（tau PET 顯示的病理 tau 累積變慢）未達成",
+    "公司停止 VY7523 開發，改以 tau 基因沉默療法 VY1706 為優先；詳細結果將在之後的醫學會議發表"
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001640266/000119312526492671/d70198d8k.htm",
+    "https://stockhouse.com/news/press-releases/2026/12/10/voyager-reports-topline-data-from-vy7523-multiple-ascending-dose-trial-in",
+    "https://www.psychiatrictimes.com/view/vy7523-for-alzheimer-disease-fails-to-meet-key-secondary-endpoint-development-discontinued",
+    "https://www.neurologylive.com/view/voyager-discontinues-anti-tau-agent-vy7523-after-missing-key-secondary-end-point"
    ]
   }
  ],

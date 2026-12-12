@@ -51,7 +51,8 @@
     "2026-11-10-classic",
     "landmark-who-guidelines",
     "2026-12-03",
-    "landmark-latam-fingers"
+    "landmark-latam-fingers",
+    "landmark-active-brains"
    ],
    "note": "幾樣一起做、有人帶"
   },
@@ -136,12 +137,13 @@
   {
    "title": "控制血壓",
    "strength": "證據最強",
-   "plain": "大型分組試驗直接看到失智變少：農村由村醫幫忙控制血壓，4 年後失智比較少；村醫繼續幫忙到第 7 年，失智也還是比較少（會議報告，還沒正式刊登）。另一個大型試驗看到輕度認知退化變少。",
+   "plain": "大型分組試驗直接看到失智變少：農村由村醫幫忙控制血壓，4 年後失智比較少；村醫繼續幫忙到第 7 年，失智也還是比較少（會議報告，還沒正式刊登）。另一個大型試驗看到輕度認知退化變少。不過，有糖尿病的人把血壓上面的數字壓到 120 以下，和壓到 140 以下相比（兩組都有在控制血壓），4 年內失智和輕度退化幾乎一樣多；要壓多低，請和醫師討論。",
    "ids": [
     "2026-11-20-classic",
     "landmark-crhcp-7y",
     "2026-11-02-classic",
-    "landmark-bp-drugs-ipd"
+    "landmark-bp-drugs-ipd",
+    "landmark-bproad-cog"
    ],
    "todo": "在家量血壓並記下來，回診給醫師看；降血壓藥照醫師說的按時吃，不要自己停。"
   },
@@ -165,7 +167,8 @@
     "2026-11-10-classic",
     "2026-12-03",
     "landmark-latam-fingers",
-    "landmark-who-guidelines"
+    "landmark-who-guidelines",
+    "landmark-active-brains"
    ],
    "todo": "規律運動、均衡飲食、多動腦、多和人來往，並把血壓、血糖、膽固醇顧好。"
   }
