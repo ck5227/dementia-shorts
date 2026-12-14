@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://brain.tox.tw/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
-<url><loc>https://brain.tox.tw/games.html</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
+<url><loc>https://brain.tox.tw/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+<url><loc>https://brain.tox.tw/games.html</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
 <url><loc>https://brain.tox.tw/s/2026-11-02-classic.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/2026-11-02.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/2026-11-03-classic.html</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
@@ -52,6 +52,7 @@
 <url><loc>https://brain.tox.tw/s/landmark-life.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-look-ahead.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-mind-diet.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+<url><loc>https://brain.tox.tw/s/landmark-rrad.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-sleep-whitehall.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-social-isolation.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-whims.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
