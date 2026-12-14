@@ -45,3 +45,8 @@
 ## 2026-12-08 每週查核
 - 查 2026-11-24 至 12-08 新藥消息（公司新聞稿、Eisai 新聞列表、FDA/EMA、ClinicalTrials.gov）：無需新增或更新的重大消息，只更新 as_of。
 - 獨立查核員（Fable）重核 ONO-2020（Business Wire 轉載 https://finance.yahoo.com/healthcare/articles/ono-pharma-announces-efficacy-signals-233000880.html ）與 context 皮下劑型（https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-home-starting-dose-alzheimers-disease-treatment ），通過。
+
+## 2026-12-15 每週查核
+- 查 2026-12-01 至 12-15 新藥消息（WebSearch：第 2/3 期結果、FDA/EMA/台灣核准與給付、停止開發）：ONO-2020（12-03）與 VY7523（12-10）已於 12-12 收錄；其餘無需新增或更新的重大消息，只更新 as_of。
+- 未收：Annovis buntanetap 12-03 發表帕金森病族群事後分析（非阿茲海默症病人的主要結果）；Leqembi 德國健保價格（12-08，國外給付、與台灣讀者關係小）。
+- 兩輪獨立查核員（Fable）各自搜尋（第二輪僅快速搜尋），未發現漏掉的重大消息。

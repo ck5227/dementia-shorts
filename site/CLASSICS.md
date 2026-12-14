@@ -48,3 +48,4 @@
 28. 助聽器與失智 ASPREE 目標試驗模擬（Neurology 2026）　已補（2026-12-08，landmark-hearing-aid-aspree）
 29. BPROAD 認知與腦部結果（BMJ 2026）：糖尿病者強化降壓 <120 vs <140　已補（2026-12-12，landmark-bproad-cog）
 30. Active Brains（Lancet Prim Care 2026）：英國數位多重生活型態介入　已補（2026-12-12，landmark-active-brains）
+31. rrAD（JAMA Neurol 2026）：運動與強化降壓降脂 2×2 試驗，2 年認知　已補（2026-12-15，landmark-rrad）
