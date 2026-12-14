@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "series": "court",
+  "court_episode": 13,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "吃薑黃素，能顧記憶、防失智嗎？",
+  "title_en": "Can Curcumin (Turmeric) Supplements Protect Memory and Prevent Dementia?",
+  "youtube_title": "爭議醫學法庭｜吃薑黃素能顧記憶、防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "吃薑黃素保健品能顧記憶、防失智嗎？判決：還不確定（證據很少）。研究都很小：美國 40 人吃一年半，其中一項記性測驗好一點，但產品由廠商提供；澳洲 96 人吃一年，大多沒差別；36 位失智長輩吃 24 週也沒差別。沒有任何研究看過「會不會比較少得失智」。這個說法的證據：★☆☆☆☆（很少）。\n你可以做：別花大錢買，先問醫師，尤其正在吃其他藥的人；說「好吸收」的薑黃素曾有傷肝的報告，尿像茶色、皮膚或眼睛變黃要馬上停、去看醫師。血壓高就照醫師的方法控制好（有研究支持）。\n\n【給醫療專業人員 For professionals】\n被告主張：curcumin（薑黃素）具抗發炎、抗氧化、抗類澱粉蛋白作用，AD 小鼠模式中改善記憶；坊間主張長期服用可預防認知退化與失智。\n證據 1｜Small GW, Am J Geriatr Psychiatry 2018;26(3):266-277（雙盲 RCT，美國 UCLA，18 個月）：隨機 46 人、分析 40 人（51–84 歲，非失智，40% 為 MCI），吸收加強型 curcumin 90 mg 每日兩次（N=21）vs 安慰劑（N=19）。兩個主要結果中，只有 SRT Consistent Long-Term Retrieval 組間達邊緣顯著（ES 0.68，p=0.05）；BVMT-R 僅薑黃素組組內改善，組間不顯著（Recall p=0.5、Delay p=0.08）；注意力（次要）組間 ES 0.67，p=0.04。腸胃副作用 4 vs 2 人。產品、安慰劑、血中濃度檢驗經費與作者差旅費由產品製造商提供；另有基金會與 NIH 經費。DOI 10.1016/j.jagp.2017.10.010\n證據 2｜Rainey-Smith SR, Br J Nutr 2016;115(12):2106-2113（雙盲 RCT，澳洲，12 個月）：招募 160 人，分析 96 人（40–90 歲社區長者），薑黃素萃取物 1500 mg/日。MoCA 有時間×組別交互作用（F=3.85，P<0.05），係安慰劑組 6 個月時下降所致，排除 6 個月資料後消失（F=1.36，P=0.25），且安慰劑組基線 MoCA 較高；其餘臨床與認知指標皆無差異。23 人因疑似不良反應退出（薑黃素組 21、安慰劑組 2，多為腸胃）；僅分析依規定服用者 96 人。產品與安慰劑由製造商免費提供；經費來自基金會。DOI 10.1017/S0007114516001203\n證據 3｜Ringman JM, Alzheimers Res Ther 2012;4(5):43（雙盲 RCT，美國，24 週）：隨機 38 人、36 位輕至中度 AD 實際服藥（安慰劑、薑黃素類萃取物 2 g/日、4 g/日各 12 人），完成 30 人（平均 73.5 歲）。ADAS-Cog、NPI、ADCS-ADL、MMSE 無差異（MMSE 合併薑黃素組有變差趨勢，P=0.08）。薑黃素組 5/24 退出（3 人腸胃症狀）。血中原型 curcumin 很低（約 7.76 ng/mL），腦脊髓液測不到。產品由製造商提供。DOI 10.1186/alzrt146\n證據 4｜系統性回顧結論相反：Yu L, J Prev Alzheimers Dis 2025;12(8):100248（10 篇人體研究、531 人）：整體認知 SMD 0.14（−0.78 至 1.07），不顯著；工作記憶與處理速度次分析顯著；薑黃素組不良事件較多。DOI 10.1016/j.tjpad.2025.100248。Wang W, Front Nutr 2025;12:1549509（9 篇 RCT、501 人，族群含 AD、思覺失調症、經前症候群、化療後認知障礙、過重等）：整體認知 SMD 0.82（0.19–1.45），I²=88.7%；AD 次組不顯著。DOI 10.3389/fnut.2025.1549509\n目前沒有任何以失智發生為主要結果的薑黃素隨機試驗。\n安全性：美國 NIH NCCIH（2025）：吸收加強型 curcumin 可能傷肝，已有肝損傷報告；可能引起噁心、胃不適、腹瀉；服用任何藥物者使用草本產品前應先諮詢醫療人員。\n\n證據等級 GRADE（本頻道評估「吃薑黃素保健品能顧記憶、防失智」）：極低 Very low → 1 星。理由：沒有以失智發生為結果的試驗（間接性）；試驗小、退出多（不精確、偏誤風險）；唯一明顯正面的試驗僅 40 人、兩個主要結果只有一個達邊緣顯著，且由廠商提供產品與部分經費；其他試驗無差異；兩篇 2025 統合分析結論相反，正面者異質性高且混合非失智族群（不一致）。\n\nSmall trials of curcumin supplements show mixed results: 40 US adults had slightly better memory scores after 18 months (maker supplied the pills), while 96 Australian older adults (1 year) and 36 people with Alzheimer's (24 weeks) showed no clear benefit. No trial has tested whether curcumin prevents dementia. Better-absorbed forms have been linked to reports of liver injury.\n\n來源 Source:\nSmall GW, et al. Am J Geriatr Psychiatry. 2018;26(3):266-277. DOI 10.1016/j.jagp.2017.10.010\nRainey-Smith SR, et al. Br J Nutr. 2016;115(12):2106-2113. DOI 10.1017/S0007114516001203\nRingman JM, et al. Alzheimers Res Ther. 2012;4(5):43. DOI 10.1186/alzrt146\nYu L, et al. J Prev Alzheimers Dis. 2025;12(8):100248. DOI 10.1016/j.tjpad.2025.100248\nWang W, et al. Front Nutr. 2025;12:1549509. DOI 10.3389/fnut.2025.1549509\nNIH NCCIH. Turmeric (updated April 2025). https://www.nccih.nih.gov/health/turmeric\n替代做法（高血壓者把血壓控制好）：Williamson JD, JAMA 2019;321(6):553-561（SPRINT MIND，9,361 人），DOI 10.1001/jama.2018.21442：強化降壓組失智 HR 0.83（0.67–1.04，未達顯著），輕度認知障礙 HR 0.81（0.69–0.95）。He J, Nat Med 2025（中國農村群集隨機試驗 33,995 人、48 個月），DOI 10.1038/s41591-025-03616-8：強化降壓組失智約少 15%。\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-14-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #薑黃素 #薑黃 #Curcumin #失智預防 #阿茲海默症 #保健食品 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "薑黃素",
+    "薑黃",
+    "Curcumin",
+    "Turmeric",
+    "保健食品",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "記憶力",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "吃薑黃素",
+  "web_topic": "保健品",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "薑黃素保健品\n吃了能顧記憶、\n防失智？",
+      "en": "Can curcumin pills\nfrom turmeric protect memory\nand prevent dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "網傳：咖哩裡的薑黃素\n能消炎、清腦中垃圾\n吃了能顧記憶",
+      "en": "Claim: the yellow in curry\nfights inflammation, clears\nbrain junk, guards memory",
+      "secs": 7
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "研究都很小：\n美國 40 人吃一年半\n澳洲 96 人吃一年",
+      "en": "Only small trials:\n40 US adults for 18 months\n96 Australians for 1 year",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：還不確定",
+      "bars_title": "吃一年到一年半，記性測驗",
+      "zh": "美國：記性好一點\n（產品由廠商提供）\n澳洲：大多沒差別",
+      "en": "US: memory a bit better\n(maker supplied the pills)\nAustralia: mostly no change",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "意外發現 A surprise",
+      "bars_title": "吃下去有多少進身體？（還要再研究）",
+      "zh": "失智長輩一天吃到4克\n血裡只有一點點\n大腦周圍的水裡測不到",
+      "en": "Up to 4 g a day in dementia:\nvery little in the blood\nnone found in brain fluid",
+      "secs": 8
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 可能肚子痛、拉肚子\n• 說好吸收的可能傷肝\n• 尿像茶、皮膚黃：快停",
+      "en": "• Stomach upset, diarrhea\n• Boosted forms may harm liver\n• Tea-colored urine? Stop",
+      "secs": 8
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 1,
+      "zh": "別花大錢買，先問醫師\n血壓高，聽醫師控制好\n這點有研究支持",
+      "en": "Don't overspend; ask a doctor\nHigh blood pressure? Treat it\nThat one has research behind it",
+      "source": "Am J Geriatr Psychiatry 2018 · Br J Nutr 2016",
+      "secs": 9
+    }
+  ]
+}
