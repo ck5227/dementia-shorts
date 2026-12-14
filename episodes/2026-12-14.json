@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "episode": 21,
+  "title_zh": "有糖尿病，血壓降得更低，比較不會失智嗎？",
+  "title_en": "Diabetes: Does Lower Blood Pressure Help Prevent Dementia?",
+  "youtube_title": "有糖尿病，血壓降到 120 以下比較不會失智？｜1 萬 2 千人分兩組比約 4 年 #Shorts #失智預防",
+  "youtube_description": "有糖尿病、血壓又高，把血壓（上面那個數字）的目標訂在 120 以下，而不是 140 以下，比較不會失智嗎？答案：還不確定。中國 1 萬 2 千多人抽籤分兩組，比較約 4 年，失智或腦力變差：每 1000 人 120 人 vs 126 人，只差 6 人，可能只是巧合。同一批人裡，目標訂得低的那組心臟病、中風等合起來算比較少，但血壓太低的不舒服（例如頭暈）比較多。\n你可以做：血壓藥照醫師說的吃；血壓目標要降多低，跟你的醫師討論，不要自己加藥；常頭暈要告訴醫師。可信度：★★★☆☆ 還算可靠。\n\n【給醫療專業人員 For professionals】\n研究：BPROAD 試驗預先指定的認知次要結果分析（多中心、開放標籤、結果評估者盲化的隨機對照試驗），中國 7 個地區 145 個臨床中心。BPROAD 共 12,821 位 ≥50 歲、第 2 型糖尿病、收縮壓升高且心血管風險增加者；其中基線無可能失智的 12,434 人納入本認知分析：強化組 6,219 人（目標收縮壓 <120 mm Hg）、標準組 6,215 人（目標 <140 mm Hg），治療最長 5 年。基線平均 63.7 歲，女性 5,567 人（44.8%）。1 年時平均收縮壓 121.6 vs 133.2 mm Hg。每年評估認知，中位追蹤 3.8 年。\n主要認知結果（全因失智或輕度認知障礙 MCI 合併）：747 人（3.69/100 人年）vs 783 人（3.89/100 人年）；HR 0.96（95% CI 0.86–1.06），P=0.38，未達統計顯著。以人數換算：約 12.0% vs 12.6%（每 1000 人 120 vs 126）。\nMRI 子研究（基線 862 人、結束時 605 人；428 vs 434）：強化組白質病灶體積增加較少，組間差 −0.09 asinh 轉換 cm³（95% CI −0.15 至 −0.02），P=0.01；此為影像指標，非臨床結果。\nBPROAD 主試驗（NEJM 2025，12,821 人，中位追蹤 4.2 年）：主要心血管複合結果（非致死中風、非致死心肌梗塞、心衰竭治療或住院、心血管死亡）393 vs 492 人，HR 0.79（95% CI 0.69–0.90），P<0.001；嚴重不良事件相近，但有症狀低血壓與高血鉀在強化組較多。\n證據等級 GRADE（強化降壓預防失智／MCI）：中等 Moderate（★★★☆☆）。理由：大型隨機試驗、結果評估者盲化；但開放標籤（病人與醫師知道組別，結果評估者不知道）、追蹤僅約 4 年（對失智預防偏短）、合併結果包含 MCI（失智與 MCI 各自人數摘要未列）、對象為中國心血管高風險第 2 型糖尿病人，外推性有限；因不精確（CI 同時容納少 14% 與多 6%）與追蹤時間短降一級。先前 SPRINT MIND（JAMA 2019，非糖尿病者）：可能失智 HR 0.83（0.67–1.04）未達顯著，MCI HR 0.81（0.69–0.95）減少。\n\nIn the BPROAD trial (12,434 adults ≥50 with type 2 diabetes in China; median 3.8 years), targeting systolic BP <120 vs <140 mm Hg did not significantly reduce dementia or MCI (747 vs 783 events; HR 0.96, 95% CI 0.86–1.06). Intensive treatment slowed white matter lesion growth on MRI and, in the main trial, reduced major cardiovascular events (HR 0.79), with more symptomatic hypotension and hyperkalaemia.\n\n來源 Source: BMJ, 2026 (published Nov 12) · Wang W, Xu Y, Xu F, et al; BPROAD Research Group. Effect of intensive blood pressure control on cognitive outcomes and brain structures in adults with type 2 diabetes: prespecified analysis of secondary outcomes of BPROAD randomised controlled trial. BMJ 2026;395:e101209. DOI: 10.1136/bmj-2026-101209 · PMID 43020520 · NCT03808311｜主試驗：Bi Y, et al. N Engl J Med 2025;392:1155–1167. DOI: 10.1056/NEJMoa2412006\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-14.html\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #血壓 #高血壓 #糖尿病 #阿茲海默 #長輩健康 #dementia #bloodpressure #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "血壓",
+    "高血壓",
+    "糖尿病",
+    "降血壓",
+    "阿茲海默症",
+    "長輩健康",
+    "dementia prevention",
+    "blood pressure",
+    "diabetes",
+    "Shorts"
+  ],
+  "web_chip": "糖尿病血壓降更低",
+  "web_topic": "血壓",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日一問 Today's question",
+      "zh": "有糖尿病\n血壓降到 120 以下\n比較不會失智嗎？",
+      "en": "Diabetes: does pushing\nblood pressure under 120\nprevent dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "中國 1 萬 2 千多人\n有糖尿病，血壓也高\n平均 64 歲",
+      "en": "12,434 people in China\nDiabetes and high blood pressure\nAverage age 64",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "抽籤分兩組降血壓\n一組目標：120 以下\n一組目標：140 以下",
+      "en": "Two groups, picked by lot\nGroup 1 goal: under 120\nGroup 2 goal: under 140",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：還不確定",
+      "bars_title": "約 4 年內失智或腦力變差\n（每 1000 人）",
+      "unit": "人",
+      "bars": [
+        {
+          "name": "目標 120 以下\nGoal: under 120",
+          "value": 120
+        },
+        {
+          "name": "目標 140 以下\nGoal: under 140",
+          "value": 126
+        }
+      ],
+      "zh": "只差 6 人\n可能只是巧合",
+      "en": "Only 6 fewer —\ncould be chance",
+      "secs": 10
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 只看約 4 年，時間短\n• 降更低：心臟病中風較少\n• 但頭暈等不舒服較多",
+      "en": "• Only about 4 years\n• Fewer heart/stroke events\n• More low-pressure side effects",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 3,
+      "zh": "血壓藥照醫師說的吃\n要降多低，問你的醫師\n常頭暈，要告訴醫師",
+      "en": "Take BP pills as prescribed\nAsk your doctor how low to go\nDizzy often? Tell your doctor",
+      "source": "BMJ, 2026 · BPROAD trial",
+      "secs": 10
+    }
+  ]
+}
