@@ -1,0 +1,23 @@
+{
+  "videoId": "ypLpb8t-xco",
+  "url": "https://youtube.com/shorts/ypLpb8t-xco",
+  "uploadedAt": "2026-12-15T10:43:48+08:00",
+  "requested": {
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "embeddable": true,
+    "license": "youtube",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-15T11:30:00.000Z"
+  },
+  "returned": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-15T11:30:00Z",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
