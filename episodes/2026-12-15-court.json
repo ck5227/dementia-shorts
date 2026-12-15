@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-15",
+  "series": "court",
+  "court_episode": 14,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "168 斷食、輕斷食，能顧大腦、防失智嗎？",
+  "title_en": "Can Intermittent Fasting (16:8 or 5:2) Protect the Brain and Prevent Dementia?",
+  "youtube_title": "爭議醫學法庭｜168斷食、輕斷食能顧大腦防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "168 斷食（一天只在 8 小時內吃）、輕斷食（一週 2 天吃很少）能顧大腦、防失智嗎？判決：還不確定（證據很少）。研究都很小、很短，最主要的兩個：美國 40 位 55–70 歲、身體處理糖分比較差的人，一週 2 天吃很少、試 8 週，和「只吃得健康」那組比，大部分記性和思考測驗差不多；中國 46 位記性開始變差的長輩，每天早上 8 點到下午 5 點吃完、試 12 週，測驗分數進步的幅度比照常吃的那組多不到 2 分（滿分 30）。還沒有正式發表的研究在長輩身上試過 168 對記性的影響，也沒有研究看過「會不會比較少得失智」。這個說法的證據：★☆☆☆☆（很少）。\n你可以做：想試斷食，先問醫師，尤其正在吃其他藥的人；吃血糖藥或打胰島素的人，斷食時血糖可能太低。血壓高就照醫師的方法控制好（有研究支持）。\n\n【給醫療專業人員 For professionals】\n被告主張：間歇性斷食（16:8、5:2）誘發代謝轉換與自噬，可讓大腦變年輕、防失智（多為動物證據）。\n證據 1｜Kapogiannis D, Cell Metab 2024;36(8):1668-1678.e5（開放標籤 RCT，美國 NIA，8 週）：55–70 歲、胰島素阻抗、認知正常（排除第二型糖尿病與低血糖病史）；隨機 46 人，完成 40 人（各 20）。5:2（每週連續 2 天共 480 kcal）vs 每天健康飲食（HL）。主要結果為神經元胞外囊泡胰島素訊號，認知為次要結果。全體合併後執行功能綜合分數（F=9.78，P=0.003）與流暢度（P=0.006）隨時間改善；組內僅 IF 組顯著（HL 組 P=0.39、0.52）；組間交互作用不顯著（P=0.10、0.07）。組間有差的子測驗：Unstructured Task P=0.02、Set Shifting P=0.004、long delay cued recall P=0.048；未校正多重比較，部分改善來自練習效應。BrainAGE IF 減 2.63 年（P=0.05）、HL 減 2.42 年（P 小於 0.001），組間無差異（無不介入對照）；Aβ42、Aβ40、p181-Tau 無變化。IF 組便祕 15%、軟便 10%。NIA 院內經費，無利益衝突。DOI 10.1016/j.cmet.2024.05.017\n證據 2｜Wang J, BMC Geriatr 2025;25(1):1063（評估者盲性前導 RCT，成都，12 週）：輕度認知障礙 46 人（平均 74.2 歲，排除糖尿病），15:9 限時進食（8:00–17:00，不限熱量）vs 照常飲食，各 23 人。MoCA 變化組間差 β=1.70（95% CI 0.46–2.94，P=0.007）（斷食組 18.35→19.57，對照組 19.04→18.57）；AVLT-H 再認 β=2.44（0.63–4.24）；體重、腰圍、小腿圍無差異。作者：樣本小，需謹慎解讀。大學與學會研究經費，無利益衝突。DOI 10.1186/s12877-025-06788-7\n其他小型 RCT 結果不一致：Keawtep 2024（停經後肥胖女性 92 人，每週 2 天斷食 3 個月，單獨斷食組認知未優於對照）DOI 10.1186/s12966-024-01580-z；McLeod 2026（成年女性 43 人，16:8 四週，記憶與注意力無差異）DOI 10.1016/j.actpsy.2026.107510；Mela 2025（肥胖 96 人，隔日斷食組認知改善最多）DOI 10.1136/gutjnl-2025-335353。回顧：Senderovich 2023 只有 9 篇低品質 RCT（DOI 10.1159/000530269）；Lu 2023 統合 11 篇 RCT（熱量限制＋斷食）SMD 0.22（0.09–0.34）（DOI 10.1080/1028415X.2022.2068876）。沒有以失智發生為結果的斷食試驗。\n安全性：Corley 2018 Diabet Med（第二型糖尿病 41 人，12 週）：即使減藥，斷食仍增加低血糖（RR 2.05，1.17–3.52）DOI 10.1111/dme.13595；ADA 2026 照護標準：用胰島素或促胰島素分泌劑者斷食期間應有醫療監測 DOI 10.2337/dc26-S005；Lowe 2020 JAMA Intern Med（TREAT，16:8，18–64 歲）四肢瘦體組織指數組間差 −0.16 kg/m²（P=.005）DOI 10.1001/jamainternmed.2020.4153，長輩試驗未見差異，證據不一致。兩個主要認知試驗都排除糖尿病患者。\n替代做法：SPRINT MIND（JAMA 2019，DOI 10.1001/jama.2018.21442）強化降壓失智 HR 0.83（0.67–1.04，未達顯著）、輕度認知障礙 HR 0.81（0.69–0.95）；He 2025 Nat Med（33,995 人，48 個月，DOI 10.1038/s41591-025-03616-8）強化降壓失智約少 15%。\n\nGRADE：極低 Very low → 1 星。理由：無失智發生結果，只有 8–12 週認知分數（間接）；試驗各 40–46 人（不精確）；開放標籤、次要結果、未校正多重比較、對照組照常飲食（偏誤）；各小型試驗結果不一（不一致）。\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-15-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #間歇性斷食 #168斷食 #輕斷食 #失智預防 #阿茲海默症 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "間歇性斷食",
+    "168斷食",
+    "輕斷食",
+    "5:2斷食",
+    "限時進食",
+    "intermittent fasting",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "記憶力",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "168斷食",
+  "web_topic": "生活習慣",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "168斷食、輕斷食\n能顧大腦、\n防失智？",
+      "en": "Can 16:8 or 5:2 fasting\nprotect the brain\nand prevent dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "網傳：一天只在8小時內吃\n或一週2天吃很少\n身體清垃圾，大腦變年輕",
+      "en": "Claim: eat within 8 hours,\nor eat little 2 days a week,\nto clean cells, keep brain young",
+      "secs": 7
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "美國40人：每週2天少吃\n中國46人：9小時內吃完\n都只試 2 到 3 個月",
+      "en": "US, 40 people: 2 low-food days\nChina, 46: eat within 9 hours\nBoth ran only 2-3 months",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：還不確定",
+      "bars_title": "斷食 2 到 3 個月，記性與思考測驗",
+      "zh": "研究都很小、很短\n有的測驗好一點點\n沒研究能不能防失智",
+      "en": "All studies small and short\nSome scores a bit better\nDementia prevention not tested",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "意外發現 A surprise",
+      "bars_title": "美國研究：斷食組 比 只吃得健康組（還要再研究）",
+      "zh": "掃描看大腦的年紀\n兩組變年輕的差不多\n失智有關的檢查沒變",
+      "en": "Brain scans looked younger\nby about the same in both\nAlzheimer's tests: no change",
+      "secs": 8
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 吃血糖藥：血糖可能太低\n• 糖尿病的人沒參加研究\n• 可能少掉一些肌肉",
+      "en": "• Diabetes meds: sugar may drop\n• Trials left out diabetics\n• May lose some muscle",
+      "secs": 8
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 1,
+      "zh": "想試斷食，先問醫師\n血壓高，聽醫師控制好\n這點有研究支持",
+      "en": "Ask a doctor before fasting\nHigh BP? Follow your doctor\nThat one has research behind it",
+      "source": "Cell Metab 2024 · BMC Geriatr 2025",
+      "secs": 9
+    }
+  ]
+}
