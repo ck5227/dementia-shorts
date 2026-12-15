@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-16",
+  "episode": 23,
+  "title_zh": "更年期用女性荷爾蒙，老了比較不會失智嗎？",
+  "title_en": "Hormones at Menopause: Less Dementia Later?",
+  "youtube_title": "更年期用女性荷爾蒙，能防失智嗎？答案：沒有幫助｜13 個研究、約 35 萬女性一起看 #Shorts #失智預防",
+  "youtube_description": "更年期前後開始用女性荷爾蒙，老了比較不會失智嗎？答案：沒有幫助。整理 13 個研究、約 35 萬名女性（其中 5 個直接看失智）：45 到 60 歲開始使用的人，以後變失智的機會跟沒有使用的人差不多，沒有比較少。\n你可以做：不要為了防失智而用女性荷爾蒙；要不要用（例如為了熱潮紅），先問醫師。可信度：★★★☆☆ 還算可靠。\n\n【給醫療專業人員 For professionals】\n研究：系統性回顧與統合分析（PROSPERO CRD420251010663；MEDLINE、Web of Science、EMBASE、Cochrane CENTRAL，搜尋至 2025-04-03，2026-09-08 更新）。納入 45–60 歲或停經 5 年內開始全身性 MHT（雌激素單方或合併黃體素、使用 ≥1 年）、對照為 placebo 或未使用 MHT 的 RCT 與觀察性研究，結果為失智／阿茲海默症或整體認知。共 13 篇、353,711 人（有子宮者 298,611）；丹麥 1、英國 2、芬蘭 1、澳洲 1、美國 8。設計：2 篇 RCT 資料（WHIMS-Y、KEEPS-Cog）、2 篇 RCT 結束後追蹤、3 篇全國巢式病例對照、6 篇前瞻世代；失智結果全部來自觀察性研究（登錄資料涵蓋 14–23 年；UK Biobank 平均追蹤 13.3 年）。另向原作者取得 6 篇未發表資料。\n主要結果（有子宮女性，隨機效應）：全因失智 HR 1.04（95% CI 0.87–1.23；3 篇；N=187,396；I² 95.7%）；阿茲海默症 HR 1.08（0.97–1.21；5 篇；N=250,870；I² 84.5%）。含無子宮女性：失智 HR 1.01（0.84–1.22），阿茲海默症 HR 1.02（0.89–1.17）；排除嚴重偏誤研究後阿茲海默症 HR 1.03（0.85–1.26）。各研究方向不一：丹麥失智 HR 1.26（1.17–1.35），UK Biobank 失智 HR 0.88（0.81–0.96）。整體認知（8 篇，無法合併）結果不一致，多數無差異（KEEPS-Cog RCT、WHIMS-Y RCT 均無顯著差異）。本回顧未整理不良事件。\n證據等級 GRADE（原作者評定）：「無明確關聯」為中等 Moderate。偏誤風險：1 篇低、10 篇中度、2 篇嚴重。限制：失智結果僅來自觀察性研究、異質性很高、部分資料未發表、多為高收入國家白人健康女性、部分研究使用的結合型雌激素現已少用（現多用經皮雌二醇＋微粒化黃體素）。共同作者 Pourhadi 為納入的丹麥研究作者。作者結論：沒有證據顯示更年期前後開始 MHT 能預防失智，不應為此開立。背景：WHIMS（65 歲以上才開始）口服 CEE＋MPA 可能失智 HR 2.05（1.21–3.48），非本回顧納入研究。\n\nA systematic review and meta-analysis of 13 studies (353,711 women) found no clear association between starting menopausal hormone therapy at age 45–60 and later dementia (HR 1.04, 95% CI 0.87–1.23) or Alzheimer's disease (HR 1.08, 0.97–1.21); moderate certainty per the authors. MHT should not be prescribed to prevent dementia.\n\n來源 Source: Alzheimer's & Dementia, 2026 (published online Dec 8, 2026) · Law SYR, Mukadam N, Pourhadi N, et al. Menopausal hormone therapy at age 45 to 60 years old, future dementia or cognitive decline: Systematic review and meta-analysis. Alzheimers Dement. 2026;22(12):e72067. DOI: 10.1002/alz.72067 · PMID 43150906\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-16.html\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #更年期 #女性荷爾蒙 #荷爾蒙療法 #阿茲海默 #長輩健康 #dementia #menopause #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "更年期",
+    "女性荷爾蒙",
+    "荷爾蒙療法",
+    "阿茲海默症",
+    "長輩健康",
+    "女性健康",
+    "dementia prevention",
+    "menopause",
+    "hormone therapy",
+    "Shorts"
+  ],
+  "web_chip": "更年期用荷爾蒙",
+  "web_topic": "藥物與疫苗",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日一問 Today's question",
+      "zh": "更年期用女性荷爾蒙\n老了比較不會\n失智嗎？",
+      "en": "Hormones at menopause:\nless dementia\nlater in life?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "整理 13 個研究\n約 35 萬名女性\n歐洲、美國、澳洲",
+      "en": "13 studies put together\nAbout 350,000 women\nEurope, the US, Australia",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "45 到 60 歲時\n開始用女性荷爾蒙的人\n跟沒使用的人比一比",
+      "en": "Women who began hormones\nat age 45 to 60, compared\nwith women who did not",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：沒有幫助",
+      "bars_title": "比的是：多年後變失智的機會\n有使用和沒使用的人",
+      "zh": "兩組差不多\n沒有比較少",
+      "en": "About the same —\nno less dementia",
+      "secs": 10
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 各研究結果差很多\n• 沒有分兩組做試驗\n• 多是西方人，台灣未必同",
+      "en": "• Results varied a lot\n• Not a two-group trial\n• Mostly Western women",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 3,
+      "zh": "不要為了防失智\n而用女性荷爾蒙\n要不要用，先問醫師",
+      "en": "Don't take hormones\njust to prevent dementia\nAsk your doctor first",
+      "source": "Alzheimers Dement, 2026 · 13 studies",
+      "secs": 10
+    }
+  ]
+}
