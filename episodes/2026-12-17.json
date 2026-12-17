@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-17",
+  "episode": 24,
+  "title_zh": "開始吃降膽固醇藥，10 年後比較不會失智嗎？",
+  "title_en": "Starting a Cholesterol Pill: Less Dementia 10 Years Later?",
+  "youtube_title": "開始吃降膽固醇藥，能防失智嗎？答案：沒有幫助｜美國 92 萬人的病歷：10 年內失智沒有比較少 #Shorts #失智預防",
+  "youtube_description": "開始吃降膽固醇藥，10 年後比較不會失智嗎？答案：沒有幫助。美國約 92 萬名 60 歲以上男性退伍軍人（沒有心臟病、糖尿病），用病歷比較「開始吃」和「沒有吃」的人：估計 10 年內每 1000 人約 94 人和 96 人變成失智，兩組差不多，吃藥沒有比較少，也沒有比較多。\n你可以做：不必為了防失智而開始吃降膽固醇藥；醫師為了心臟血管開的藥，照常吃，想停藥或換藥先問醫師。可信度：★★☆☆☆ 參考就好（看病歷的研究，不是抽籤分組的試驗）。\n\n【給醫療專業人員 For professionals】\n研究：目標試驗模擬（target trial emulation），使用美國退伍軍人事務部（VA）全國電子病歷。納入：≥60 歲男性，無失智、心血管疾病、慢性腎臟病、糖尿病，且過去 1 年未使用 statin。比較策略：開始任一種 statin 並持續使用（直到出現禁忌症或嚴重疾病）vs 不開始 statin。結果：任何失智診斷；以 pooled logistic regression 校正基線與隨時間變化的共變項，估計 10 年風險。\n人數：statin 開始者 81,599 人、未開始者 843,615 人（共 925,214 人）；年齡中位數 64.3 歲（IQR 61.2–70.3），11.7% 為黑人。\n主要結果：10 年失智風險 statin 9.4%（95% CI 8.5–9.9）vs 未用 9.6%（8.9–10.3）；風險差 −0.2%（95% CI −0.9 至 0.4）；風險比 0.98（95% CI 0.89–1.15）。依年齡、種族、衰弱程度分組結果相近。風險比信賴區間上限 1.15，無法完全排除小幅增加；本研究只看失智診斷，未評估認知測驗分數。摘要未報告各組實際失智人數與不良事件（畫面長條圖用的是模型估計的 10 年風險，換算每 1000 人）。\n證據等級 GRADE（本頻道評定）：低 Low（觀察性資料，雖用目標試驗模擬，仍可能有未測量的干擾與診斷誤分類），2 顆星；AAN 證據分級 Class III。限制：只有男性退伍軍人；排除已有心血管疾病、糖尿病、慢性腎臟病者，結果不能直接套用到這些人；失智診斷來自病歷。背景：先前隨機試驗（HPS、PROSPER，Cochrane 2016）同樣顯示晚年使用 statin 不能預防失智，且認知未變差；本頻道 EP14 已介紹。\n\nUsing US Veterans Affairs health records, this target trial emulation of 925,214 men aged 60+ without cardiovascular disease or diabetes found similar estimated 10-year dementia risk with statin initiation vs no initiation (9.4% vs 9.6%; risk difference −0.2%, 95% CI −0.9 to 0.4; risk ratio 0.98, 95% CI 0.89–1.15). Low certainty (observational).\n\n來源 Source: Neurology, 2026 (published online Nov 18, 2026) · Szmulewicz AG, Robb W, Wise JK, et al. Statins for the Prevention of Dementia Among Older Male United States Veterans: A Target Trial Emulation. Neurology. 2026;107(12):e218765. DOI: 10.1212/WNL.0000000000218765 · PMID 43050640\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-17.html\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #膽固醇 #降膽固醇藥 #史他汀 #長輩健康 #阿茲海默 #dementia #statins #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "膽固醇",
+    "降膽固醇藥",
+    "史他汀",
+    "失智症",
+    "長輩健康",
+    "dementia prevention",
+    "statins",
+    "cholesterol",
+    "Shorts"
+  ],
+  "web_chip": "開始吃降膽固醇藥",
+  "web_topic": "藥物與疫苗",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日一問 Today's question",
+      "zh": "開始吃降膽固醇藥\n10 年後比較\n不會失智嗎？",
+      "en": "Starting a cholesterol pill:\nless dementia\n10 years later?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "美國約 92 萬名男性\n60 歲以上退伍軍人\n算 10 年內誰失智",
+      "en": "About 920,000 US men\nVeterans age 60 and up\nWho got dementia in 10 years",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "開始吃降膽固醇藥的人\n跟沒有吃的人比一比\n都沒有心臟病、糖尿病",
+      "en": "Men who started the pill\nvs men who did not\nNo heart disease, no diabetes",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：沒有幫助",
+      "bars_title": "10 年內變成失智\n（每 1000 人約幾人）",
+      "zh": "兩組差不多\n沒有比較少，也沒比較多",
+      "en": "About the same:\nnot less, and not more",
+      "secs": 10,
+      "unit": "人",
+      "bars": [
+        {
+          "name": "開始吃藥\nStarted pill",
+          "value": 94
+        },
+        {
+          "name": "沒有吃\nNo pill",
+          "value": 96
+        }
+      ]
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 只看男性退伍軍人\n• 只看病歷，不是抽籤\n• 有心臟病的人沒算進來",
+      "en": "• Only male veterans\n• Records, not a random trial\n• Heart patients not included",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 2,
+      "zh": "不用為防失智開始吃藥\n醫師開的，照常吃\n要停藥，先問醫師",
+      "en": "No need to start it for dementia\nTake what your doctor gave\nAsk before you stop",
+      "source": "Neurology, 2026 · US veterans",
+      "secs": 10
+    }
+  ]
+}
