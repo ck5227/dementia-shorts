@@ -1,0 +1,21 @@
+{
+  "videoId": "LY1cI-Sd2WI",
+  "url": "https://youtube.com/shorts/LY1cI-Sd2WI",
+  "uploadedAt": "2026-12-17T09:28:59+08:00",
+  "requested": {
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "embeddable": true,
+    "license": "youtube",
+    "privacyStatus": "public"
+  },
+  "returned": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
