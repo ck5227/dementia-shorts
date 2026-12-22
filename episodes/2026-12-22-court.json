@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-22",
+  "series": "court",
+  "court_episode": 19,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "打點滴排重金屬，能防失智嗎？",
+  "title_en": "Can Chelation IV Drips That Flush Metals Prevent Dementia?",
+  "youtube_title": "爭議醫學法庭｜打點滴排重金屬能防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "打點滴排重金屬（螯〔ㄠˊ〕合療法），能防失智嗎？判決：可能有害。點滴能不能防失智，沒有任何把人分兩組比較的研究測過；最新、設計較嚴謹的澳洲研究，讓 81 位記性剛開始退化或早期失智的長輩吃一種排「鐵」的藥（口服藥，不是點滴）或假藥一年，吃藥那組記性與思考測驗退步得更快；美國 2003–2005 年通報 3 人打了螯合點滴後心跳停止死亡（2 位是小孩），其中一位 53 歲婦人就是為了排重金屬。「能防失智」這個說法的證據：★☆☆☆☆（還很初步）。\n你可以做：為了防失智，不要自費打排重金屬點滴或買排毒產品；真的懷疑重金屬中毒，先問醫師、驗血確認，正在吃其他藥的人更要先問。血壓高就照醫師的方法控制好（有研究支持）。記性變差，先去看醫師，不要因此延誤。\n\n【給醫療專業人員 For professionals】\n被告主張：鉛、汞、鋁等重金屬與鐵、銅等金屬累積會損傷大腦、促成阿茲海默症；以螯合療法（多為 EDTA 靜脈點滴，亦有口服螯合劑或宣稱具螯合作用的保健品）排出金屬，可預防失智、改善記憶。\n證據 1（最新、雙盲、phase 2；間接：口服處方排鐵藥，非 EDTA 點滴）｜Deferiprone 試驗（Ayton S, JAMA Neurol 2025;82(1):11-18）：澳洲 9 個中心 phase 2 雙盲 RCT，81 位 >54 歲、類澱粉確認的輕度認知障礙或早期 AD（MMSE ≥20），2:1 分派 deferiprone 15 mg/kg 每天兩次（53 人）或安慰劑（28 人），12 個月。主要結果 NTB 綜合 z 分數變化：deferiprone −0.80（95% CI −0.98 to −0.62）vs 安慰劑 −0.30（−0.54 to −0.06），交互作用 β −0.50（−0.80 to −0.20），即退步加快（主要來自執行功能測驗）。海馬迴鐵（QSM）下降（β −0.68，−1.27 to −0.09），額葉體積流失增加（探索性）。嗜中性白血球減少 4 人（7.5%）。退出：deferiprone 20/53（37.7%）、安慰劑 7/28（25.0%）。經費：澳洲 NHMRC、維多利亞州政府；廠商 ApoPharma 提供藥品、安慰劑與部分經費，其員工對設計與執行提供建議並審閱稿件；作者含 ApoPharma 前總裁與前員工。限制：樣本小、藥物組退出率高。DOI 10.1001/jamaneurol.2024.3733（NCT03234686）\n證據 2｜Cochrane 回顧（Sampson EL, Cochrane 2014;CD005380）：文獻搜尋至 2010 年，只有兩個試驗。clioquinol vs 安慰劑 36 人，第 24 週 ADAS-Cog 差異達顯著（7.37，95% CI 1.51–13.24），第 36 週不顯著（6.36，−0.50 to 13.23），兩組基線不平衡；1 人出現可逆的視力與辨色障礙，三期試驗已放棄；PBT2 vs 安慰劑 78 人，12 週 NTB 綜合與記憶無差異（兩項執行功能子測驗改善），安全性良好。作者結論：需要更大的試驗。經費：摘要未載明。DOI 10.1002/14651858.CD005380.pub5\n證據 3｜PBT2 IMAGINE（Villemagne VL, Alzheimers Dement (N Y) 2017;3:622-635）：40 人完成 12 個月雙盲期（PBT2 25、安慰劑 15），認知與功能無顯著差異；由開發公司 Prana Biotechnology 贊助，另有澳洲 NHMRC 部分補助；作者含該公司員工。DOI 10.1016/j.trci.2017.10.001\n證據 4｜Desferrioxamine（Crapper McLachlan DR, Lancet 1991;337:1304-8）：48 位臨床診斷為很可能的 AD（probable AD），單盲，肌肉注射 125 mg 每天兩次、每週 5 天、24 個月 vs 口服卵磷脂或不治療；日常生活能力退步較慢（p=0.03）。單盲、小型，未找到後續較大型重複試驗。經費：摘要未載明。DOI 10.1016/0140-6736(91)92978-b\n證據 5｜D-penicillamine（排銅）（Squitti R, Eur J Clin Invest 2002;32:51-9）：34 位 AD，6 個月雙盲安慰劑對照，每組只有 9 人完成；氧化壓力指標下降，但認知退步速度無差異。經費：摘要未載明。DOI 10.1046/j.1365-2362.2002.00933.x\n間接證據（EDTA 點滴，非失智）｜TACT2（Lamas GA, JAMA 2024;332(10):794-803）：959 位糖尿病合併心肌梗塞病史，40 次每週 EDTA 點滴 vs 安慰劑；主要心血管事件 35.6% vs 35.7%（HR 0.93，95% CI 0.76–1.16）；血中鉛中位數由 9.03 降到 3.46 μg/L，但心血管事件沒有減少。未測認知。NIH 經費。DOI 10.1001/jama.2024.11463\n預防｜未找到以未失智者為對象、以失智發生或認知為結果的螯合療法隨機試驗；也未找到 EDTA 點滴治療失智的隨機對照試驗。\n安全性｜CDC MMWR 2006;55(8):204-7：2003–2005 年 3 例螯合療法相關低血鈣心跳停止死亡：2 歲女童因鉛中毒住院、被誤給 Na2EDTA（給藥數小時後才被發現）、5 歲自閉症男童在診所接受 Na2EDTA 點滴，以及 53 歲女性在自然療法診所接受 700 mg EDTA 點滴「排除體內重金屬」；至少兩例為 Na2EDTA。螯合劑也會增加鋅、鈣等礦物質排出。https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5508a3.htm\n替代做法｜SPRINT MIND（JAMA 2019;321:553-561，DOI 10.1001/jama.2018.21442）強化降壓失智 HR 0.83（0.67–1.04，未達顯著）、輕度認知障礙 HR 0.81（0.69–0.95），經費 NIH；He J, Nat Med 2025（33,995 人，48 個月，DOI 10.1038/s41591-025-03616-8）強化降壓失智 RR 0.85（0.76–0.95；經費：摘要未載明）。螯合療法本身的正當用途是經檢驗確診的重金屬中毒（例如鉛中毒），須由醫師治療。\n\nGRADE（本頻道評估「螯合療法能預防失智、改善失智者記性」）：極低 Very low → 1 星。理由：預防失智沒有任何試驗（間接性）；EDTA 點滴沒有失智試驗；其他螯合劑試驗都很小（34–81 人）、結果不一致（不一致、不精確），唯一正面的是 1991 年 48 人單盲試驗且未被重複；最新的雙盲試驗反而退步加快。判決「可能有害」的依據：該雙盲試驗的認知退步加快與嗜中性白血球減少，以及 CDC 通報的 EDTA 點滴相關死亡。\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-22-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #螯合療法 #排重金屬 #失智預防 #阿茲海默症 #自費療程 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "螯合療法",
+    "排重金屬",
+    "EDTA",
+    "chelation therapy",
+    "排毒",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "記憶力",
+    "自費療程",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "打點滴排重金屬",
+  "web_topic": "抗老療法",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "打點滴排重金屬\n能防失智嗎？",
+      "en": "IV drips that flush out\nmetals: can they\nprevent dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "有人說：金屬傷大腦\n打點滴排出來能防失智\n這叫「螯合療法」",
+      "en": "Claim: metals hurt the brain\nFlush them out with a drip\nIt is called chelation",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "澳洲81位記性退化長輩\n吃排「鐵」的藥或假藥一年\n（是吃的藥，不是點滴）",
+      "en": "Australia: 81 people with\nearly Alzheimer's took an\niron-removing pill or dummy",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：可能有害",
+      "bars_title": "一年後，記性與思考測驗",
+      "zh": "吃排鐵藥那組\n退步得比較快\n約是假藥組的2倍多",
+      "en": "The pill group got worse\nfaster: more than twice\nthe drop of the dummy group",
+      "secs": 10
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 美國有3人打點滴後死亡\n• 其他研究太小，看不出來\n• 點滴防失智：沒研究過",
+      "en": "• US: 3 deaths linked to drips\n• Other studies: too small\n• Drips vs dementia: untested",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 1,
+      "zh": "排金屬點滴，先別打\n怕重金屬中毒？先問醫師\n血壓高，聽醫師的控制好",
+      "en": "Skip metal-flushing drips\nWorried about metals? Ask\nHigh blood pressure? Treat it",
+      "source": "JAMA Neurol 2025 · CDC MMWR 2006",
+      "secs": 10
+    }
+  ]
+}
