@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "series": "court",
+  "court_episode": 20,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "吃微量鋰，能防失智嗎？",
+  "title_en": "Can a Tiny Dose of Lithium Prevent Dementia?",
+  "youtube_title": "爭議醫學法庭｜吃微量鋰能防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "吃微量鋰（網路賣的乳清酸鋰保健品），能防失智嗎？判決：還不確定。最新的美國研究，讓 80 位記性開始退化的長輩每天吃低劑量的處方鋰藥或假藥 2 年，事先定好的 6 項主要結果都沒有明顯差別；網路賣的鋰保健品，防失智的效果目前只在老鼠身上看過，還沒有在人身上測過。「能防失智」這個說法的證據：★☆☆☆☆（還很初步）。\n你可以做：鋰保健品先別自己買來吃；想吃，先問醫師，尤其正在吃其他藥的人（鋰和某些降血壓藥、利尿劑、消炎止痛藥一起吃，血中的鋰可能變高）。血壓高就照醫師的方法控制好（有研究支持）。記性變差，先去看醫師。\n\n【給醫療專業人員 For professionals】\n被告主張：大腦內源性鋰不足促成阿茲海默症；補充微量鋰（以乳清酸鋰 lithium orotate 保健品為主，或飲用含鋰的水）可預防失智、保護記憶。\n證據 1（最新、雙盲；間接：處方 lithium carbonate，非保健品）｜LATTICE（Gildengers AG, JAMA Neurol 2026;83(4):310-319）：美國匹茲堡單一中心 pilot 雙盲 RCT，≥60 歲輕度認知障礙，83 人隨機分派、80 人開始治療（鋰 41、安慰劑 39），低劑量 lithium carbonate 每天服用 2 年。6 項事先指定的共同主要結果（CVLT-II 延遲回憶、BVMT-R、PACC、海馬迴體積、皮質灰質體積、BDNF）皆未達預設顯著門檻。CVLT-II 每年退步：安慰劑 1.42 分 vs 鋰 0.73 分（差 0.69 分/年，95% CI 0.01–1.37，P = .05）。嚴重不良事件 12/41（29%）vs 9/39（23%），皆未判定確定與治療相關；腹瀉 29% vs 15%、疲倦 29% vs 15%、顫抖 24% vs 15%、肌酸酐上升 29% vs 31%。完成者平均每天 195 mg、血中濃度平均 0.17 mEq/L。作者定位為可行性試驗。經費：美國國家老化研究所（NIA/NIH）補助（PubMed 登錄 P30 AG066468、R01 AG083874）。DOI 10.1001/jamaneurol.2026.0072（NCT03185208）。貝氏再分析（da Silva AMP, Am J Geriatr Psychiatry 2026, DOI 10.1016/j.jagp.2026.06.014）結論為 inconclusive，僅語文延遲回憶有訊號、需大型試驗驗證。\n證據 2｜Forlenza OV, Br J Psychiatry 2019;215(5):668-674：巴西 61 位失憶型輕度認知障礙，lithium carbonate（目標血中濃度 0.25–0.5 mEq/L）vs 安慰劑雙盲 2 年，再單盲追蹤 24 個月；作者報告安慰劑組認知與功能退步、鋰組 2 年內穩定。單一中心、小型。利益揭露：無。DOI 10.1192/bjp.2019.76（NCT01055392）\n證據 3｜Nunes MA, Curr Alzheimer Res 2013;10(1):104-7：阿茲海默症病人每天 300 μg 微劑量鋰 15 個月，治療組 MMSE 未下降、對照組下降；摘要未載明人數與經費，小型研究。DOI 10.2174/1567205011310010014\n統合分析｜Pereira da Silva AM, Am J Geriatr Psychiatry 2026;34(3):371-385：6 個 RCT、394 人，作者結論「無一致的認知或功能益處」（MMSE MD −1.61，95% CI −4.11 to 0.88；ADAS-Cog MD −1.82，−3.05 to −0.60，兩者異質性高）。DOI 10.1016/j.jagp.2025.10.001。Campedelli L, J Alzheimers Dis 2026;114(2):569-592：3 個 RCT 共 229 人 SMD −0.41（−0.81 to −0.02）；4 個世代研究 HR 0.63（0.52–0.78），作者指出觀察性資料無法推論因果、需大型長期 RCT；作者聲明無利益衝突，摘要未載明經費。DOI 10.1177/13872877261488808\n觀察性（飲水）｜Kessing LV, JAMA Psychiatry 2017;74(10):1005-1010：丹麥 73,731 位失智者 vs 733,653 位對照，飲水鋰與失智呈非線性關聯（>15.0 µg/L 相對 2.0–5.0 µg/L：IRR 0.83，0.81–0.85；5.1–10.0 µg/L：IRR 1.22，1.19–1.25）；觀察性研究；摘要未載明經費。DOI 10.1001/jamapsychiatry.2017.2362\n動物與機轉（背景）｜Aron L, Nature 2025;645:712-721：MCI 者腦中鋰濃度較低；小鼠飲食缺鋰加速類澱粉與 tau 病變與認知退化，乳清酸鋰可預防小鼠病變與記憶喪失；作者聲明無利益衝突，摘要未載明經費。DOI 10.1038/s41586-025-09335-x。乳清酸鋰的人體失智試驗截至 2026 年 12 月僅有登記、尚無結果（例如 NCT07947953、NCT07459959、NCT07940335）。\n安全性｜美國 FDA lithium carbonate 仿單加框警語：鋰中毒與血中濃度密切相關，可能在接近治療濃度時發生；利尿劑、NSAID、RAS 拮抗劑（ACEI/ARB）、metronidazole 可升高血鋰；與血清素類藥物併用增加血清素症候群風險；需監測甲狀腺與腎功能。乳清酸鋰保健品病例：Pauzé DK, J Med Toxicol 2007;3(2):61-2（18 歲女性一次吞 18 錠，噁心、輕微顫抖）。DOI 10.1007/BF03160910\n替代做法｜SPRINT MIND（JAMA 2019;321:553-561，DOI 10.1001/jama.2018.21442）強化降壓輕度認知障礙 HR 0.81（0.69–0.95）、失智 HR 0.83（0.67–1.04，未達顯著）；He J, Nat Med 2025（33,995 人，48 個月，DOI 10.1038/s41591-025-03616-8）強化降壓失智 RR 0.85（0.76–0.95；經費：摘要未載明）。\n\nGRADE（本頻道評估「吃微量鋰保健品能防失智」）：極低 Very low → 1 星。理由：保健品形式（乳清酸鋰）在人身上沒有任何失智或認知試驗，只有動物研究（間接性）；處方低劑量鋰的試驗都很小（61–83 人）、結果不一致，最新的雙盲試驗主要結果皆未達顯著（不一致、不精確）；且這些試驗對象是已有記性退化者，不是預防；飲水鋰的研究為觀察性且呈非線性關聯。判決「還不確定」。\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-24-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #鋰 #乳清酸鋰 #失智預防 #阿茲海默症 #保健食品 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "鋰",
+    "微量鋰",
+    "乳清酸鋰",
+    "lithium orotate",
+    "lithium",
+    "保健食品",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "記憶力",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "吃微量鋰",
+  "web_topic": "保健品",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "吃微量鋰\n能防失智嗎？",
+      "en": "Can a tiny dose of\nlithium prevent dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "有人說：大腦缺鋰會失智\n老鼠補鋰後記性變好\n網路開始賣鋰保健品",
+      "en": "Claim: low lithium in the\nbrain leads to dementia\nMice did better with it",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "美國80位記性退化長輩\n吃低劑量鋰或假藥2年\n（醫師開的藥，非保健品）",
+      "en": "US: 80 older adults with\nmemory loss took low-dose\nlithium or dummy pills, 2 yrs",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：還不確定",
+      "bars_title": "2年內，記性與大腦檢查",
+      "zh": "記性、大腦等6項檢查\n都沒有明顯比較好\n要更大的研究才知道",
+      "en": "None of 6 memory and brain\nchecks was clearly better\nBigger studies are needed",
+      "secs": 10
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 鋰保健品：人體還沒驗證\n• 吃太多會中毒、傷腎\n• 和一些血壓藥、止痛藥衝突",
+      "en": "• Supplements: no human proof\n• Too much can poison you\n• Bad mix: some BP, pain meds",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 1,
+      "zh": "鋰保健品，先別自己吃\n想吃，先問醫師或藥師\n血壓高，照醫師說的控制",
+      "en": "Don't self-start lithium pills\nWant to try? Ask your doctor\nHigh blood pressure? Treat it",
+      "source": "JAMA Neurol 2026 · Nature 2025",
+      "secs": 10
+    }
+  ]
+}
