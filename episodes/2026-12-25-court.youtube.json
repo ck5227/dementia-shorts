@@ -1,0 +1,21 @@
+{
+  "videoId": "DCWygJcMV4w",
+  "url": "https://youtube.com/shorts/DCWygJcMV4w",
+  "uploadedAt": "2026-12-25T21:27:10+08:00",
+  "requested": {
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "embeddable": true,
+    "license": "youtube",
+    "privacyStatus": "public"
+  },
+  "returned": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false
+  }
+}
