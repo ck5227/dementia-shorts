@@ -50,3 +50,6 @@
 30. Active Brains（Lancet Prim Care 2026）：英國數位多重生活型態介入　已補（2026-12-12，landmark-active-brains）
 31. rrAD（JAMA Neurol 2026）：運動與強化降壓降脂 2×2 試驗，2 年認知　已補（2026-12-15，landmark-rrad）
 32. 新型皮蛇疫苗（Shingrix）與失智：護理之家長輩目標試驗模擬（Ann Intern Med 2026）　已補（2026-12-20，landmark-shingrix-snf）
+33. 加拿大安大略皮蛇疫苗自然實驗（Lancet Neurol 2026）　已補（2026-12-26，landmark-shingles-canada）
+34. ESPRIT 認知分析（Hypertension 2026）：強化降壓 <120 vs <140 與 MMSE　已補（2026-12-26，landmark-esprit-cog）
+35. 長期身體活動與失智：NHS／HPFS 追蹤最久 37 年（Lancet Public Health 2026）　已補（2026-12-26，landmark-activity-nhs）
