@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://brain.tox.tw/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
-<url><loc>https://brain.tox.tw/games.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+<url><loc>https://brain.tox.tw/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+<url><loc>https://brain.tox.tw/games.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
 <url><loc>https://brain.tox.tw/s/2026-11-02-classic.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/2026-11-02.html</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/2026-11-03-classic.html</loc><lastmod>2026-11-03</lastmod><priority>0.8</priority></url>
@@ -47,6 +47,7 @@
 <url><loc>https://brain.tox.tw/s/2026-12-25-court.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-achieve.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-active-brains.html</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+<url><loc>https://brain.tox.tw/s/landmark-activity-nhs.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-adapt.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-air-pollution.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-aspree-dementia.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
@@ -55,6 +56,7 @@
 <url><loc>https://brain.tox.tw/s/landmark-brain-training.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-crhcp-7y.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-do-health.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+<url><loc>https://brain.tox.tw/s/landmark-esprit-cog.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-hearing-aid-aspree.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-hope3-cog.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-hyvet-cog.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
@@ -62,6 +64,7 @@
 <url><loc>https://brain.tox.tw/s/landmark-latam-fingers.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-look-ahead.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-rrad.html</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://brain.tox.tw/s/landmark-shingles-canada.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-shingrix-snf.html</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-sleep-whitehall.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
 <url><loc>https://brain.tox.tw/s/landmark-social-isolation.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
