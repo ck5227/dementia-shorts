@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-28",
+  "episode": 27,
+  "classic": true,
+  "title_zh": "每天吃維他命 E，能防失智嗎？",
+  "title_en": "Can daily vitamin E pills prevent dementia?",
+  "youtube_title": "每天吃維他命 E，能防失智嗎？｜7 千多人吃 5 年的經典研究 #Shorts #失智預防",
+  "youtube_description": "每天吃維他命 E（或礦物質「硒」），能不能防失智？答案：沒有幫助。美國、加拿大 7,540 位 60 歲以上男性分組每天吃約 5 年，追蹤到 2015 年：失智每 1000 人，吃維他命 E 39 人、吃假藥 46 人，差距可能只是巧合；吃硒（41 人）、兩種一起吃（50 人）也沒有比較少。\n你可以做：不必為了防失智買維他命 E 或硒；正在吃的，先問醫師。另外，同一個 3 萬多人的大研究發現，吃維他命 E 的男性攝護腺癌稍微變多。可信度：★★☆☆☆ 參考就好。\n\n【給醫療專業人員 For professionals】\n研究：PREADViSE，為 SELECT（硒與維他命 E 預防攝護腺癌試驗）的附屬研究；2002 年 5 月起為雙盲隨機安慰劑對照試驗，四組：維他命 E 400 IU/日、硒 200 µg/日、兩者合併、安慰劑。SELECT 中所用劑型為 all rac-α-tocopheryl acetate 與 L-selenomethionine。2002–2008 年於美國、加拿大、波多黎各 130 個 SELECT 據點收案 7,540 位無失智男性（≥62 歲，黑人 ≥60 歲；平均 67.5 歲；黑人 10.0%、西班牙裔 6.7%）。2008 年 9 月 SELECT 因無效（futility）停藥，平均服用 5.4±1.2 年；2009 年 9 月至 2015 年 5 月轉為世代追蹤（電話認知篩檢），7,540 人中 3,786 人進入追蹤期。失智以兩階段認知篩檢＋病歷共識判定，或 AD8 等功能資料判定。\n主要結果（modified ITT，n=7,338）：失智 325 人（4.4%），四組無差異。安慰劑 85/1,830（4.62%）；維他命 E 71/1,799（3.95%），HR 0.88（95% CI 0.64–1.20）；硒 78/1,881（4.15%），HR 0.83（0.61–1.13）；合併 91/1,828（4.98%），HR 1.00（0.74–1.35）（HR 已校正人口學與基線共病；數字取自全文表 3、4，摘要中硒與合併組的 CI 下限分別印為 0.60、0.75）。只限追蹤期 3,786 人或只限病歷確認個案的敏感性分析亦無差異。\n證據等級 GRADE（維他命 E／硒補充預防失智）：低 Low。理由：單一試驗；收案只達原計畫 75%、信賴區間寬（不精確，無法排除小幅效益）；約一半受試者未進入延長追蹤，個案判定多依賴篩檢與實際就醫紀錄，可能漏判；只納入男性、服用時間約 5 年。Cochrane 系統性回顧（Rutjes 2018，CD011906）同樣評為「低確定性證據顯示沒有效果」。\n後續與安全性：Cochrane（Farina 2017，CD002854）：MCI 患者服用維他命 E 3 年，進展為阿茲海默失智沒有差異（RR 1.03，95% CI 0.79–1.35，1 個試驗 n=516，中等品質）。SELECT 延長追蹤（Klein, JAMA 2011）：維他命 E 組攝護腺癌增加（HR 1.17，99% CI 1.004–1.36；每 1000 人年絕對增加 1.6 例）。\n\nPREADViSE (n=7,540 men, age ≥60; vitamin E 400 IU/d, selenium 200 µg/d, both, or placebo for ~5.4 years, then cohort follow-up to 2015): dementia incidence did not differ (vitamin E HR 0.88, 95% CI 0.64–1.20; selenium HR 0.83, 0.61–1.13; combination HR 1.00, 0.74–1.35). Certainty low.\n\n來源 Source: JAMA Neurology, 2017;74(5):567–573 · Kryscio RJ, Abner EL, Caban-Holt A, et al. Association of Antioxidant Supplement Use and Dementia in the Prevention of Alzheimer's Disease by Vitamin E and Selenium Trial (PREADViSE). DOI: 10.1001/jamaneurol.2016.5778 · PMID 28319243 · NCT00040378\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-28-classic.html\n本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#失智預防 #維他命E #硒 #保健食品 #阿茲海默 #長輩健康 #經典研究 #dementia #vitaminE #brainhealth #Shorts",
+  "tags": [
+    "失智預防",
+    "維他命E",
+    "硒",
+    "保健食品",
+    "阿茲海默症",
+    "長輩健康",
+    "經典研究",
+    "PREADViSE",
+    "dementia prevention",
+    "vitamin E",
+    "selenium",
+    "Shorts"
+  ],
+  "web_chip": "吃維他命E",
+  "web_topic": "保健品",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "經典研究 · Classic study",
+      "zh": "每天吃維他命 E\n能防失智嗎？",
+      "en": "Can a daily vitamin E pill\nprevent dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "研究怎麼做 Who & how",
+      "zh": "美國、加拿大\n7,540 位男性\n60 歲以上，沒有失智",
+      "en": "7,540 men in the US & Canada\nAge 60+, no dementia\nAverage age 67.5",
+      "secs": 8
+    },
+    {
+      "kind": "method",
+      "label": "他們做了什麼 What they did",
+      "zh": "分 4 組，每天吃：\n維他命 E、硒（礦物質）\n兩種都吃或假藥，約 5 年",
+      "en": "4 groups, pills every day:\nvitamin E, selenium, both,\nor dummy pills, ~5 years",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "結果 What happened",
+      "answer": "答案：沒有幫助",
+      "bars_title": "2002 到 2015 年間變成失智\n每 1000 人",
+      "unit": "人",
+      "bars": [
+        {
+          "name": "維他命 E\nVitamin E",
+          "value": 39
+        },
+        {
+          "name": "假藥\nDummy pill",
+          "value": 46
+        }
+      ],
+      "zh": "差距可能只是巧合\n硒、兩種一起吃也沒用",
+      "en": "The gap could be chance\nSelenium or both: no better",
+      "secs": 10
+    },
+    {
+      "kind": "caveat",
+      "label": "要注意 Keep in mind",
+      "zh": "• 只有男性\n• 停藥後一半的人沒再追蹤\n• 吃 E 的人，攝護腺癌稍多",
+      "en": "• Men only\n• Half left after pills stopped\n• Vit E: more prostate cancer",
+      "secs": 9
+    },
+    {
+      "kind": "takeaway",
+      "label": "你今天可以做 Try this",
+      "stars": 2,
+      "zh": "不必為了防失智\n買維他命 E 或硒\n正在吃的，先問醫師",
+      "en": "No need to buy vitamin E\nor selenium for your brain\nTaking them? Ask your doctor",
+      "source": "JAMA Neurology, 2017 · PREADViSE trial",
+      "secs": 10
+    }
+  ]
+}
