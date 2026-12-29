@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-29",
+  "series": "court",
+  "court_episode": 23,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "玩腦力訓練 App，能變聰明、防失智嗎？",
+  "title_en": "Can Brain-Training Apps Make You Sharper and Prevent Dementia?",
+  "youtube_title": "爭議醫學法庭｜玩腦力訓練App能變聰明、防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "玩腦力訓練 App、電腦遊戲，能變聰明、防失智嗎？判決：還不確定。整理 8 個研究、1183 位健康長輩用電腦練 3 到 6 個月：練完當下整體腦力只好一點點，記性測驗幾乎一樣，一年後看不出差別；目前找到唯一追蹤 20 年看失智的美國研究，練「反應速度」的人比沒練的人少一點，但可能是巧合；有回來加練的人比較少，還要再研究。美國 FTC 2016 年也曾指一款腦力訓練 App 的防失智廣告沒有科學根據。這個說法的證據：★★☆☆☆（參考就好）。\n你可以做：App 當娛樂可以，別為了防失智花大錢。血壓高就照醫師的方法控制好（有研究支持）。記性變差，先去看醫師。\n\n【給醫療專業人員 For professionals】\n被告主張：商業「腦力訓練」遊戲／App（電腦、平板、手機）每天數分鐘，可提升整體認知與日常表現、延緩老化相關認知退化、預防失智。\n證據 1（主要）｜Gates NJ, Cochrane Database Syst Rev 2020;2:CD012277（DOI 10.1002/14651858.CD012277.pub3）：認知正常、≥80% 為 65 歲以上者，電腦化認知訓練（CCT）≥12 週；8 RCT、1183 人，介入 12–26 週（5 個為 12–13 週）；偏誤風險中等，所有結果證據品質低或極低。對主動對照：介入結束時整體認知 SMD −0.31（95% CI −0.57 to −0.05；2 研究、232 人），結束後 12 個月 SMD −0.21（−0.66 to 0.24；1 研究、77 人）；情節記憶 SMD 0.06（−0.14 to 0.26；4 研究、439 人）；工作記憶 SMD −0.17（−0.36 to 0.02）。無生活品質、日常功能資料。作者結論：效益小、臨床重要性不明，未見 12 個月後持續。\n證據 2｜Gates NJ, Cochrane 2019;3:CD012279（DOI 10.1002/14651858.CD012279.pub2）：輕度認知障礙 8 RCT、660 人（12 週–18 個月），證據品質極低，沒有任何試驗報告失智發生。中年版 CD012278（DOI 10.1002/14651858.CD012278.pub2）：僅 1 研究（6742 位 50 歲以上，6 個月），證據品質低。\n證據 3（遷移）｜Owen AM, Nature 2010;465:775-8（DOI 10.1038/nature09042）：11,430 位線上參與者訓練 6 週，所有受訓作業都進步，但未受訓作業（即使高度相關）無遷移效果（一般成人，非長輩專屬）。Simons DJ, Psychol Sci Public Interest 2016;17:103-186（DOI 10.1177/1529100616661983）：檢視腦力訓練公司引用的研究，受訓作業進步證據多，遠遷移與日常認知改善證據少。\n證據 4（政府機關）｜美國 FTC 2016-01-05 新聞稿：Lumos Labs（Lumosity）就「可延緩老化相關認知退化、預防輕度認知障礙、失智與阿茲海默症」等廣告未具科學根據之指控和解，支付 200 萬美元退款（5,000 萬美元判決因財務狀況暫緩），並須通知自動續訂用戶。https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program （和解；公司對指控既未承認也未否認）\n證據 5（本頻道搜尋到唯一以失智發生為結果的試驗）｜ACTIVE 20 年，Coe NB, Alzheimers Dement (N Y) 2026;12:e70197（DOI 10.1002/trc2.70197）：四組 RCT（記憶、推理、反應速度、無接觸對照；6 週內最多 10 次課程，第 11、35 個月各最多 4 次加強課），連結 Medicare 1999–2019，n = 2021（約原試驗 73%），平均約 73–74 歲。20 年內曾被診斷失智：對照 239/491（48.7%）、速度訓練全組 223/512（43.6%），adjusted HR 0.87（0.72–1.05）；記憶 HR 0.85（0.70–1.02）、推理 HR 0.88（0.73–1.07），皆未顯著。次族群：速度＋加強課 105/264，adjusted HR 0.75（0.59–0.95）；速度無加強課 HR 1.01（0.81–1.27）。作者自陳隨機後選擇偏誤與多重發表之第一型錯誤風險；一位作者擔任速度訓練軟體公司顧問並持股。10 年分析（Edwards JD 2017, DOI 10.1016/j.trci.2017.09.002；N = 2802，260 例）速度訓練 HR 0.71（0.50–0.998）。加強課只在完成至少 8 次初始課程者（n = 1370）中再隨機分配；同組內有無加強課之比較 adjusted HR 0.81（0.66–1.00），落在界線上。經費：美國國家衛生院（NIA、NINR；R01 AG056486 及 ACTIVE 各中心 U01 計畫），非廠商出資；論文聲明資助者未參與設計、分析與撰寫。\n替代做法｜SPRINT MIND（JAMA 2019;321:553-561，DOI 10.1001/jama.2018.21442）強化降壓輕度認知障礙 HR 0.81（0.69–0.95）、失智 HR 0.83（0.67–1.04，未達顯著）；He J, Nat Med 2025（中國農村 33,995 人，48 個月，DOI 10.1038/s41591-025-03616-8）強化降壓失智 RR 0.85（0.76–0.95）。\n\nGRADE（本頻道評估「玩腦力訓練 App 能讓長輩變聰明、防失智」）：低 Low → 2 星。理由：有 RCT 與 Cochrane 回顧，但偏誤風險中等、研究小且短（多為 12–13 週）、效果小且不持久、臨床意義不明；失智結果僅 ACTIVE 單一試驗，全組比較未達顯著，顯著者為加強課次族群；所測為特定反應速度練習，不等於市售各式 App（間接性）。判決「還不確定」。\n\n完整整理與更多研究：https://brain.tox.tw/s/2026-12-29-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品；引用之政府公告以原文為準。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #腦力訓練 #大腦訓練 #失智預防 #記憶力 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "腦力訓練",
+    "大腦訓練",
+    "腦力訓練App",
+    "益智遊戲",
+    "brain training",
+    "cognitive training",
+    "記憶力",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "玩腦力訓練App",
+  "web_topic": "生活習慣",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "玩腦力訓練App\n能變聰明、防失智？",
+      "en": "Can brain-training apps make\nyou sharper and stop dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "網傳：每天玩幾分鐘\n大腦像肌肉越練越強\n能顧記性、防失智",
+      "en": "Claim: a few minutes a day\nmakes your brain stronger\nand keeps dementia away",
+      "secs": 7
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "整理8個研究、1183人\n多是65歲以上健康長輩\n用電腦練3到6個月",
+      "en": "8 studies, 1,183 healthy\npeople, mostly 65+, trained\non computers for 3-6 months",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：還不確定",
+      "bars_title": "練3到6個月後的腦力測驗",
+      "zh": "練完當下只好一點點\n記性測驗幾乎一樣\n一年後看不出差別",
+      "en": "Right after: a tiny gain\nMemory tests: about the same\nA year later: no clear gain",
+      "secs": 9
+    },
+    {
+      "kind": "result",
+      "label": "意外發現 A surprise",
+      "bars_title": "20年內被診斷失智（每100人）",
+      "unit": "人",
+      "bars": [
+        {
+          "name": "練反應速度\nSpeed training",
+          "value": 44
+        },
+        {
+          "name": "沒練\nNo training",
+          "value": 49
+        }
+      ],
+      "zh": "美國2千位長輩追20年\n練的人少一點，可能是巧合\n加練的人較少，還要再研究",
+      "en": "US: 2,000 seniors, 20 years\nTrained group: may be chance\nExtra sessions: fewer; unproven",
+      "secs": 9
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 多數研究只練3個月\n• 20年研究有人持公司股票\n• 美國政府說一款廣告誇大",
+      "en": "• Most studies: only 3 months\n• 20-yr study: author owns stock\n• FTC said one app overclaimed",
+      "secs": 8
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 2,
+      "zh": "App當娛樂可以\n別為了防失智花大錢\n血壓高，照醫師說的控制",
+      "en": "Fun is fine; don't pay big\nto prevent dementia\nHigh blood pressure? Treat it",
+      "source": "Cochrane 2020 · ACTIVE 2026",
+      "secs": 9
+    }
+  ]
+}
