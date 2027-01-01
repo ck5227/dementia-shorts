@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-01",
+  "series": "court",
+  "court_episode": 26,
+  "watermark": "爭議醫學法庭 · 顧好大腦",
+  "publish_time": "19:30",
+  "title_zh": "吃益生菌顧腸道，也能顧記憶、防失智嗎？",
+  "title_en": "Can Probiotics for Your Gut Protect Memory and Prevent Dementia?",
+  "youtube_title": "爭議醫學法庭｜吃益生菌能顧記憶、防失智？判決出爐 #Shorts #爭議醫學法庭",
+  "youtube_description": "吃益生菌能顧記憶、防失智嗎？判決：還不確定。日本 130 位記性開始變差的長輩，每天吃一包益生菌或假藥半年，腦力測驗總分沒有差別，只有一個小項目比較好；很多小研究合起來分數好像進步一點，但研究小、時間短、有些有廠商參與，也還沒有分組比較的研究看過能不能防失智。這個說法的證據：★☆☆☆☆（還很初步）。\n你可以做：為了顧記憶買益生菌，先別花大錢；想吃，先問醫師，尤其正在吃其他藥、重病或抵抗力差的人。血壓高就照醫師的方法控制好（有研究支持）。記性變差，先去看醫師。\n\n【給醫療專業人員 For professionals】\n被告主張：腸腦軸（gut–brain axis）——腸道菌相影響神經發炎與大腦；補充益生菌可改善記憶、預防失智。\n證據 1（主要；針對疑似輕度認知障礙長者，人數最多、時間最長的單一菌株假藥對照試驗）｜Asaoka D, J Alzheimers Dis 2022;88(1):75-95：日本隨機雙盲安慰劑對照，130 位 65–88 歲疑似輕度認知障礙者（MMSE 22–26、CDR 0.5），Bifidobacterium breve MCC1274 每日 2×10^10 CFU 或安慰劑（玉米澱粉）24 週；全分析集 115 人。主要結果 ADAS-Jcog 總分組間無顯著差異；次要結果 MMSE 總分亦無差異；僅 ADAS-Jcog「定向感」子項（p = 0.021）與第 16 週 MMSE「複誦」子項顯著（多個子項、未校正多重比較）；VSRAD 腦萎縮分數安慰劑組惡化、益生菌組有抑制趨勢；整體腸道菌相無明顯改變；無與產品相關不良事件。經費：JSPS KAKENHI；菌株製造商提供樣品，4 位作者任職該公司。DOI 10.3233/JAD-220148（UMIN000031507）\n證據 2｜Kobayashi Y, Benef Microbes 2019：同菌株，121 位記憶抱怨長者隨機 12 週（117 人完成），兩組分數都上升，組間無顯著差異（主要結果未達標）；僅事後分層的低基線次族群在即時記憶與 MMSE 有差異；多位作者任職菌株製造商。DOI 10.3920/bm2018.0170\n證據 3｜Xiao J, J Alzheimers Dis 2020：同菌株，80 位 50–76 歲（平均 61 歲；納入條件 50–79 歲）疑似 MCI，16 週，RBANS 總分差 11.3 分（95% CI 6.7–15.8）；由菌株製造商出資，通訊作者任職該公司；2025 年刊出更正（DOI 10.1177/13872877251407772）。DOI 10.3233/JAD-200488\n證據 4｜Seo EH, J Alzheimers Dis 2026：韓國 87 位早期認知障礙者，多菌株益生菌 vs 安慰劑 24 週；血漿 pTau181 下降（p < 0.001）、CDR-SB 改善（p = 0.010）、部分視覺空間測驗改善；MMSE、語文記憶、執行功能組間無差異；經費 Korea Health Industry Development Institute。DOI 10.1177/13872877261477084\n統合分析｜Zhang M, Ageing Res Rev 2027（10 RCT、739 位 MCI／AD）：SMD 0.50（95% CI 0.19–0.81），I2 76%，預測區間 −0.57 至 1.57，作者評 GRADE very low；DOI 10.1016/j.arr.2026.103442。Ma M, PLoS One 2025（10 篇、778 位認知障礙者）：SMD 0.52（0.07–0.98），I2 = 88.5%，超過 12 週的試驗 SMD 0.17（−0.07 to 0.42，不顯著）；DOI 10.1371/journal.pone.0321567。Peng 2025, Gen Hosp Psychiatry（15 RCT、994 人）：≥12 週 SMD 0.73（0.30–1.16），與 Ma 對「吃久是否較有效」結論相反。Sánchez Aldana, Clin Nutr ESPEN 2026（9 個 MCI RCT、673 人）：SMD 0.48（0.29–0.67），I2 32.3%，作者評 GRADE moderate（僅限短期認知分數）。Wiegers, Benef Microbes 2025（20 RCT，長者）：SMD 0.19（−0.13 to 0.52），不顯著。Calzada-Gonzales N, BMC Complement Med Ther 2025（系統性回顧納入 34 RCT、2,390 人，含年輕健康人與其他疾病）：MMSE 12 週 MD 4.23（2.77–5.68；僅 2 篇、160 人）、8 週 MD −0.02（−0.69 to 0.65；2 篇、146 人）；MoCA MD 1.21（0.06–2.36；3 篇、148 人），GRADE 皆 low；DOI 10.1186/s12906-025-05149-6。幾乎所有試驗為數週至 6 個月（僅 1 個 28 人、無假藥對照的小試驗為 12 個月），菌株與劑量各異，無任何試驗以失智發生為結果。\n安全性｜美國 NIH NCCIH：健康人使用歷史長、看似安全，但詳細安全性研究少；重病或免疫功能低下者風險較高；2023 年 FDA 警告早產兒使用益生菌可能發生嚴重感染。\n替代做法｜SPRINT MIND（JAMA 2019;321:553-561，DOI 10.1001/jama.2018.21442）強化降壓輕度認知障礙 HR 0.81（0.69–0.95）、失智 HR 0.83（0.67–1.04，未達顯著）；He J, Nat Med 2025（中國農村 33,995 人，48 個月，DOI 10.1038/s41591-025-03616-8）強化降壓失智 RR 0.85（0.76–0.95）。\n\nGRADE（本頻道評估「吃益生菌能顧記憶、防失智」）：極低 Very low → 1 星。理由：試驗小而短（多數 ≤130 人、6 個月內），有些有菌株廠商參與；結果不一致（日本兩個較大的同菌株試驗主要結果陰性，統合分析異質性高、預測區間跨過零，對『吃久是否較有效』結論相反）；各統合分析對認知分數的自評確定性從 very low（Zhang 2027）到 moderate（Sánchez Aldana 2026，MCI 短期認知分數）不等，且 Wiegers 2025 合併結果不顯著；「防失智」本身沒有任何試驗（間接性），故整體評為極低；菌株、劑量各不相同；只看量表分數，沒有任何試驗看失智是否發生。判決「還不確定」。\n\n完整整理與更多研究：https://brain.tox.tw/s/2027-01-01-court.html\n本頻道只評論說法與研究證據，不針對任何個人、機構、品牌或商品。本影片為衛教資訊，不取代個人醫療建議。\nFor education only; not medical advice.\n\n#爭議醫學法庭 #益生菌 #腸腦軸 #失智預防 #記憶力 #保健食品 #長輩健康 #Shorts",
+  "tags": [
+    "爭議醫學法庭",
+    "益生菌",
+    "腸腦軸",
+    "腸道菌",
+    "probiotics",
+    "比菲德氏菌",
+    "保健食品",
+    "記憶力",
+    "失智",
+    "失智預防",
+    "阿茲海默症",
+    "長輩健康",
+    "dementia prevention",
+    "Shorts"
+  ],
+  "web_chip": "吃益生菌",
+  "web_topic": "保健品",
+  "slides": [
+    {
+      "kind": "hook",
+      "kicker": "今日被告 Today's defendant",
+      "zh": "吃益生菌顧腸道\n也能顧記憶、防失智？",
+      "en": "Can gut probiotics\nprotect memory, stop dementia?",
+      "secs": 6
+    },
+    {
+      "kind": "study",
+      "label": "被告主張 The claim",
+      "zh": "網路說：腸和腦互相影響\n補好菌，腸道變健康\n大腦就不容易退化",
+      "en": "Claim: gut and brain are linked\nGood bacteria help the gut,\nso the brain stays sharp",
+      "secs": 7
+    },
+    {
+      "kind": "method",
+      "label": "呈堂證據 The evidence",
+      "zh": "日本130位記性變差長輩\n每天吃一包益生菌或假藥\n吃半年，分組比較",
+      "en": "Japan: 130 older adults\nwith slipping memory took a\nprobiotic or fake for 6 months",
+      "secs": 8
+    },
+    {
+      "kind": "result",
+      "label": "判決 Verdict",
+      "answer": "答案：還不確定",
+      "bars_title": "半年後，腦力測驗總分",
+      "zh": "吃益生菌和吃假藥\n總分沒有差別\n只有一小項比較好",
+      "en": "After 6 months: probiotic\nvs fake, no overall difference\nOnly one small part better",
+      "secs": 9
+    },
+    {
+      "kind": "result",
+      "label": "意外發現 A surprise",
+      "bars_title": "10個小研究合起來看",
+      "zh": "分數好像進步一點\n但研究小、結果不一樣\n還要再研究",
+      "en": "10 small studies combined:\nscores a bit better, but short\nand mixed. Needs more study",
+      "secs": 8
+    },
+    {
+      "kind": "caveat",
+      "label": "要小心 Watch out",
+      "zh": "• 研究短，沒看防失智\n• 有些研究有廠商參與\n• 重病、抵抗力差要小心",
+      "en": "• Months only; none on dementia\n• Makers funded or joined some\n• Very sick? Ask before using",
+      "secs": 8
+    },
+    {
+      "kind": "takeaway",
+      "label": "你可以這樣做 Try this",
+      "stars": 1,
+      "zh": "為顧記憶，先別花大錢\n要吃，先問醫師或藥師\n血壓高，照醫師說的控制",
+      "en": "Don't spend big for memory\nThinking of it? Ask a doctor\nHigh blood pressure? Treat it",
+      "source": "J Alzheimers Dis 2022 · PLoS One 2025",
+      "secs": 9
+    }
+  ]
+}
