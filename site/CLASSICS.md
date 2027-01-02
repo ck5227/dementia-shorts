@@ -53,3 +53,4 @@
 33. 加拿大安大略皮蛇疫苗自然實驗（Lancet Neurol 2026）　已補（2026-12-26，landmark-shingles-canada）
 34. ESPRIT 認知分析（Hypertension 2026）：強化降壓 <120 vs <140 與 MMSE　已補（2026-12-26，landmark-esprit-cog）
 35. 長期身體活動與失智：NHS／HPFS 追蹤最久 37 年（Lancet Public Health 2026）　已補（2026-12-26，landmark-activity-nhs）
+36. EVOKE／EVOKE+（Lancet 2026）：口服 semaglutide 用於早期阿茲海默症　已補（2027-01-02，landmark-evoke-semaglutide）

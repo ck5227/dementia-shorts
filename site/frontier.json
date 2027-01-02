@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2027-01-02",
  "items": [
   {
    "id": "ono-2020",
@@ -94,12 +94,14 @@
     "POLARIS-AD 第 3 期，1,535 人、13 國，隨機雙盲安慰劑對照，2022 年 12 月開始",
     "整體族群未與安慰劑分開（CDR-SB 差 0.11 分，P = .4015）",
     "預先設定的單一治療族群（604 人，基線未用乙醯膽鹼酶抑制劑或 memantine）：30 mg 組第 52 週 CDR-SB 較安慰劑少退步 0.44 分（P = .0266），公司稱減緩 31%",
-    "因副作用停藥 5.2%（安慰劑 1.7%），腹瀉、頭暈較多；於 CTAD 2026 公布"
+    "因副作用停藥 5.2%（安慰劑 1.7%），腹瀉、頭暈較多；於 CTAD 2026 公布",
+    "2026 年 12 月 21 日，合作藥廠復星醫藥宣布行使 AR1001 全球權利選擇權（擴及美國、歐洲、日本；將在 30 天內先付頭期款中的 2,000 萬美元，其餘金額未公開）；新聞稿只提單一治療族群的結果，沒有提到整體族群未達標"
    ],
    "sources": [
     "https://via.ritzau.dk/pressemeddelelse/15292840/aribio-co-ltd?lang=en",
     "https://classic.clinicaltrials.gov/show/NCT05531526",
-    "https://www.psychiatrictimes.com/view/mixed-results-from-phase-3-data-for-ar1001-in-alzheimer-disease"
+    "https://www.psychiatrictimes.com/view/mixed-results-from-phase-3-data-for-ar1001-in-alzheimer-disease",
+    "https://www.biospace.com/press-releases/fosun-pharma-delivers-notice-to-exercise-exclusive-global-option-for-ar1001-an-investigational-oral-therapy-for-alzheimers-disease"
    ]
   },
   {
@@ -160,5 +162,5 @@
    ]
   }
  ],
- "context": "目前已核准、可延緩早期阿茲海默症的藥物，都是針對類澱粉蛋白的抗體（lecanemab、donanemab），台灣也已核准上市。只適用於經類澱粉蛋白 PET 或腦脊髓液檢查確認的輕度認知障礙或輕度失智病人。需要定期打點滴（lecanemab 在美國另有可在家皮下注射的劑型），並要定期做腦部 MRI，監測類澱粉蛋白相關影像異常（ARIA，腦水腫或微出血）；帶有 APOE ε4 基因的人風險較高。2026 年的研究焦點轉向 tau 與合併治療。"
+ "context": "目前已核准、可延緩早期阿茲海默症的藥物，都是針對類澱粉蛋白的抗體（lecanemab、donanemab），台灣也已核准上市。只適用於經類澱粉蛋白 PET 或腦脊髓液檢查確認的輕度認知障礙或輕度失智病人。需要定期打點滴（lecanemab 在美國另有可在家皮下注射的劑型），並要定期做腦部 MRI，監測類澱粉蛋白相關影像異常（ARIA，腦水腫或微出血）；帶有 APOE ε4 基因的人風險較高。2026 年 12 月食藥署說明：到 12 月上旬，兩款藥共接獲 65 件疑似副作用通報（donanemab〔欣智樂〕49 件、lecanemab〔樂意保〕16 件），其中 donanemab 有 2 件死亡通報：1 件資料不足，還無法判斷和用藥有沒有關係；1 件剛通報，還在評估。這些是懷疑和藥有關就通報的個案，不等於確定是藥造成；我們也不知道兩款藥各有多少人在用，所以不能用件數比較哪一款比較安全。2026 年的研究焦點轉向 tau 與合併治療。"
 }
